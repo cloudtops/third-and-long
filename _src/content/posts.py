@@ -28,6 +28,4067 @@
 
 POSTS = [
     dict(
+        slug="bake-or-shake-week-13",
+        kind="Bake or Shake",
+        title="Bake or Shake",
+        sub="He Has Risen!",
+        author="Nate Kjormoe",
+        date="Week 13",
+        team="buccaneers",
+        card_band=830,
+        body=[
+            {"img": [("mayfield-week-13.jpg", "Baker Mayfield stretching the ball over a pile of Chargers defenders on fourth and goal", "48% 6%")]},
+
+            "REJOICE, MY FRIENDS! THE LORD HAS ANSWERED OUR PRAYERS!",
+
+            "After weeks of pain, suffering, and questioning my choice to "
+            "start a sports column, we finally have ourselves a legitimate "
+            "fucking BAKE!",
+
+            "Now, before you get too excited, yes, I&rsquo;m aware it was "
+            "against the Chargers. And yes, I&rsquo;m aware the Chargers "
+            "are an abomination of a football team. But after the season "
+            "we&rsquo;ve endured, I&rsquo;ll take what I can fucking get.",
+
+            "Last week I predicted a get-right game for our boy, and unlike "
+            "my prediction against Chicago, this one actually came to "
+            "fruition.",
+
+            "Baker finished the game going 19/27 for 234 passing yards, a "
+            "70.4% completion rate, 1 passing touchdown, 1 interception, 20 "
+            "rushing yards, and a rushing touchdown. Nothing particularly "
+            "groundbreaking, but a good, efficient performance from our "
+            "boy.",
+
+            "And honestly, with the season Baker&rsquo;s had, this is kind "
+            "of groundbreaking&hellip;",
+
+            "Now, do you remember last week when I spent a good portion of "
+            "my column shitting on Tampa&rsquo;s offensive line? Well, my "
+            "friends, Baker was sacked a whopping ZERO times this week. "
+            "Apparently, the boys up front read my column and took it "
+            "personally. You&rsquo;re welcome, Baker. But isn&rsquo;t it "
+            "just baffling how, when the offensive line actually blocks, "
+            "Baker is able to get it done? Weird how that shit works, "
+            "ain&rsquo;t it?",
+
+            "But what really solidified this week&rsquo;s BAKE for me was "
+            "Baker&rsquo;s performance in the 4th quarter.",
+
+            "With Tampa holding onto a 13-9 lead, Baker orchestrated a "
+            "beautiful touchdown drive, one that only the great Baker "
+            "Mayfield could. Three third-down conversions through the air "
+            "to Egbuka, followed by a 16-yard scramble on 3rd and 10. And "
+            "how does our glorious leader cap off this drive?",
+
+            "By launching his 215-pound body over a pile of grown-ass men "
+            "on 4th and goal for a touchdown.",
+
+            "THAT&rsquo;S MY FUCKING QUARTERBACK.",
+
+            "These are the moments that made me fall in love with Baker "
+            "Mayfield. The willingness to put his body on the line, the "
+            "competitive nature, and the ability to make plays when his "
+            "team needs him most. Mind you, this is a man who has been "
+            "battling injuries for the better part of the season.",
+
+            "But does that stop this man from putting his beautiful body on "
+            "the line? Not a tidily widily gosh darn chance. (My mom said I "
+            "swear too much in my column. That line&rsquo;s for you, Mom.)",
+
+            "Now, was this an MVP-caliber performance? No. But Baker "
+            "accounted for both of Tampa&rsquo;s touchdowns, played "
+            "efficient football, and put the game away when given the "
+            "opportunity.",
+
+            "For once, I don&rsquo;t need to reference a football game from "
+            "1945. I don&rsquo;t need to write an essay about offensive "
+            "coordinator turnover. And I certainly don&rsquo;t need to "
+            "explain why completing zero passes is actually a good thing.",
+
+            "I can just sit here, crack a beer, and appreciate a good "
+            "performance from my favorite quarterback.",
+
+            "God, I&rsquo;ve missed this feeling.",
+
+            "And sometimes a great player going through a slump needs to "
+            "play an inferior team to get dat mind right. Unfortunately, "
+            "Perkins School for the Blind had a scheduling conflict, so the "
+            "NFL gave Baker the next best thing&hellip; the Los Angeles "
+            "fucking Chargers.",
+
+            "I foresee a stronger, high-scoring BAKE this upcoming Sunday "
+            "against the Ravens!",
+
+            "But without further ado, my dear readers, for week 13, we "
+            "FINALLY have ourselves a well-deserved BAKE.",
+
+            "<em>Ya boi, Nathanael Kjormoe</em>",
+
+            "<em>Ed. Note: The Church of Baker Mayfield will be resuming "
+            "its regularly scheduled services this Sunday. Thank you all "
+            "for your patience during these trying times.</em>",
+        ],
+    ),
+    dict(
+        slug="state-of-the-football-week-13",
+        kind="State of the Football",
+        title="State of the Football",
+        sub="Week 13",
+        author="Adam Long",
+        date="Week 13",
+        body=[
+            {"img": [("devito-patriots-tunnel.jpg", "Tommy DeVito running onto the field through the pyrotechnics in Foxborough", "70% 50%")]},
+
+            "Welcome one and welcome all to another edition of State of the "
+            "Football! Lots to discuss this week so without further ado, "
+            "let&rsquo;s jump right in.",
+
+            "Thursday night saw a marquee matchup between the Rams and "
+            "Chiefs at SoFi. Not a ton of fireworks to be had in this one, "
+            "as both of these defenses are really starting to hit their "
+            "stride late in the year and have both of these teams in prime "
+            "position to make a postseason run. Kansas City&rsquo;s offense "
+            "was able to do just a little bit more than LA&rsquo;s, as "
+            "their skill position availability was the real deciding "
+            "factor. The Rams have completely switched from a "
+            "one-dimensional passing attack to a one-dimensional rushing "
+            "attack, and although they have been getting solid production "
+            "from the RB tandem of Blake Corum and Kyren Williams, this "
+            "offense does not have the explosive factor as previous years "
+            "without Adams and Nacua. The Chiefs are in contention for the "
+            "#1 seed in the AFC with a 9-3 record, buoyed by their "
+            "stringent defense and a return to form from QB Patrick Mahomes "
+            "II.",
+
+            "The story of most of this week was weather. A fierce rainstorm "
+            "swept through the eastern half of the nation on Sunday, "
+            "drenching most of the morning and afternoon games. Cincinnati "
+            "QB Joe Burrow was a victim of the weather this week, as he and "
+            "the Bengals took another hit by getting blown out by their "
+            "division rival Cleveland Browns. The Browns lost their "
+            "starting quarterback last week, and I immediately declared "
+            "them dead in the water. Then QB Shedeur Sanders came in and "
+            "played the best football of his young career, feeding his "
+            "playmakers and putting the Browns in a strong position to make "
+            "a real push for the AFC North crown. With the best roster in "
+            "the division, the Browns can absolutely make it to the "
+            "postseason if Sanders continues to stack solid performances. "
+            "The loss of reigning DROTY LB Carson Schwesinger for the "
+            "season hurts, but this defense is still nails. The Bengals, "
+            "who were my #1 team a few weeks ago, have regressed "
+            "significantly, and their inability to run the football in any "
+            "meaningful capacity really hurts their postseason chances.",
+
+            "The Lions got an important win over the Falcons on Sunday, as "
+            "all wins are, but this is probably one that Detroit just wants "
+            "to forget and move on from. The good: the defense is terrific, "
+            "limiting superhuman Falcons&rsquo; RB Bijan Robinson to 1.2 "
+            "YPC, 18 yards on 15 carries. They allowed 12 points to the "
+            "Andy Dalton-led Atlanta offense, forcing the Red Rifle into "
+            "throwing two interceptions. This win helps the Lions keep pace "
+            "with Chicago and Minnesota in their division, and Detroit "
+            "holds a 9-3 record. The bad: the offense sputtered. "
+            "MVP-candidate RB Jahmyr Gibbs was held in check by this Falcon "
+            "defense, despite scoring a touchdown, and ended up getting "
+            "carted off the field late with a scary lower-body injury. "
+            "Gibbs&rsquo; outlook is good though, and appears to be "
+            "day-to-day as Detroit gears up for Tennessee. The ugly: OT "
+            "Penei Sewell went down as well with a sprained MCL, he will "
+            "miss the remainder of the regular season but has a chance to "
+            "return for the postseason. Not much to be said about Atlanta "
+            "here, as their season is over.",
+
+            "In a very strong Game of the Week contender (lol), the "
+            "Buccaneers secured their fourth win over the Chargers. I have "
+            "written it what seems like 1,000,000 times this season, but "
+            "Justin Herbert is completely broken. The fact that the "
+            "preseason darling Chargers have now won just one game through "
+            "13 weeks with their franchise QB on the field for 11 games is "
+            "truly shocking. Herbert has been terrible, but the rest of the "
+            "team has been horrific as well, and LA brass has already begun "
+            "the tremors, parting ways with OC Mike McDaniel yesterday. HC "
+            "Jim Harbaugh appears to be going the way of the dinosaurs as "
+            "well as soon as the offseason hits. For Tampa, a win here "
+            "surprisingly keeps them only two games back of their division "
+            "lead at a 4-8 record. The real positive for the Bucs, aside "
+            "from those incredible creamsicle uniforms, was a solid outing "
+            "from QB Baker Mayfield, who has had a very disappointing "
+            "season to say the least. Mayfield was very solid in this one, "
+            "his performance epitomized by a perfectly placed dot to RB "
+            "Bucky Irving in the corner of the end zone.",
+
+            "Green Bay got a double-digit win over the New Orleans Saints "
+            "despite surrendering 246 rushing yards to NOLA&rsquo;s one-two "
+            "punch of Travis Etienne Jr. and Audric Estime, who both "
+            "eclipsed the century mark. With the Saints trotting out backup "
+            "QB Spencer Rattler, this should&rsquo;ve been a field day for "
+            "the Green Bay defense, but they looked completely lost against "
+            "the run. Couple this with their still-unaddressed anemia in "
+            "their own run game, and things are not looking favorable in an "
+            "outdoor postseason game if they do end up making it to the "
+            "dance. QB Jordan Love and the Packer passing attack was as "
+            "advertised, though, and WR Matthew Golden and WR Christian "
+            "Watson both went over 100 yards and each scored a touchdown. A "
+            "win is a win, so I can&rsquo;t be too hard on Green Bay here, "
+            "but with their inadequacies it is hard to picture them truly "
+            "contending. The Saints are dead in the water and HC Kellen "
+            "Moore will likely be replaced in the offseason.",
+
+            "In what was my most anticipated game this week, the Jaguars "
+            "traveled to rainy Chicago to take on the Bears. Despite taking "
+            "an early lead of 9-0, a combination of the weather and the "
+            "injury bug limiting their depth killed the Jags in this one, "
+            "surrendering 27 unanswered points to Chicago and losing by 18 "
+            "points. Bears&rsquo; QB Caleb Williams was off the mark early "
+            "before settling down and throwing three touchdown passes in a "
+            "rout, including two 40+ yard touchdowns to WR Rome Odunze. The "
+            "continued emergence of Odunze as Williams&rsquo; go-to guy is "
+            "very encouraging for Bears&rsquo; fans, as the former "
+            "first-round wideout had been relatively underwhelming until "
+            "this season. This current iteration of the Monsters of the "
+            "Midway terrorized Jacksonville QB Trevor Lawrence, who was "
+            "absolutely dreadful in this game, completing less than 50% of "
+            "his passes and throwing three interceptions. The hype on the "
+            "Bears has never been higher, winners of seven straight and in "
+            "sole possession of first place in the vaunted NFC North. The "
+            "hype on the Jaguars has subsided, but this is still a good "
+            "team that can make noise in the playoffs if they can get some "
+            "guys back from injury.",
+
+            "I now find myself in the unfortunate predicament of having to "
+            "talk about my own Washington Commanders losing to the "
+            "previously one-win Tennessee Titans. I don&rsquo;t have a lot "
+            "to say. This team isn&rsquo;t good, and despite winning four "
+            "of their last five games before Sunday, the holes in the "
+            "roster are glaring and this team would&rsquo;ve almost "
+            "certainly been routed in the first round if they did end up "
+            "sneaking into the playoffs. QB Jayden Daniels went down AGAIN "
+            "in the first quarter, and looks like he will end up missing "
+            "more time this season with a sprained ankle. I can&rsquo;t "
+            "keep talking about this or I&rsquo;ll punch a hole through my "
+            "computer, so let&rsquo;s flip to the Titans. I have been "
+            "officially vindicated in my support for QB Cam Ward. <a "
+            "href=\"/posts/cam-ward-experience\">Don&rsquo;t believe "
+            "me?</a> Through the last six weeks, Ward has been playing at a "
+            "legit MVP level. Fourth overall pick WR Carnell Tate looked "
+            "like prime Jerry Rice, scoring from 83 yards out on the first "
+            "play of the game and adding 104 more yards on five more "
+            "catches. It is terrifying for the rest of the league to think "
+            "of the possibility of Ward throwing to Tate and Jeremiah "
+            "Smith. Luckily for us, Tennessee is playing too well to grab "
+            "the #1 pick, but the future is glaringly bright in Nashville.",
+
+            "In a matchup of two playoff-bound NFC teams, the "
+            "league-leading 49ers kept the upstart Giants at bay, grinding "
+            "out a 10 point victory by way of QB Brock Purdy&rsquo;s four "
+            "touchdown passes. I have flip-flopped around a great deal this "
+            "year, but I think I am ready to cast my ballot for Purdy as "
+            "the league&rsquo;s Most Valuable Player. He has been "
+            "essentially perfect this year, and HC Kyle Shanahan has "
+            "finally found his guy. I predicted Purdy would struggle "
+            "against this NYG pass rush, but he was ridiculously efficient "
+            "in this game despite taking three sacks. The 49ers now pace "
+            "the entire league at 11-1, and are firmly in control of the "
+            "NFC West, ahead by four games with five left to play. I think "
+            "if there was any year for Shanahan&rsquo;s club to get over "
+            "the hump, this is the year. The Giants could afford this loss, "
+            "especially considering how the rest of their division fared, "
+            "and are now comfortably in the driver&rsquo;s seat for their "
+            "first division crown in 15 years.",
+
+            "Speaking of NFC East teams, the Cardinals finally won a game "
+            "at home against the Eagles. Arizona QB Kedon Slovis might be "
+            "the guy, as he completed nearly 75% of his passes for 300+ "
+            "yards and three touchdowns. Despite getting success on the "
+            "ground from RB Saquon Barkley for what feels like the first "
+            "time this season, the Eagles were unable to put enough "
+            "together offensively to make up for their putrid defense. It "
+            "is so strange how a defense that was so unstoppable just two "
+            "short years ago has transformed into one of the league&rsquo;s "
+            "worst. QB Joe Milton III is a competent backup, and should be "
+            "a nice complement to Jalen Hurts for years to come if the "
+            "Super Bowl MVP quarterback decides to return to Philly. His "
+            "offense is averaging 38.5 points in two starts, eye-popping "
+            "numbers for a player who a lot of us have high expectations "
+            "for based on his intangibles. This was an exciting game, but "
+            "had no real playoff implications for two teams firmly outside "
+            "of the hunt.",
+
+            "Denver welcomed Miami to Mile High, where Sean Payton and Co. "
+            "were eager to put a whooping on the Dolphins, the memory of "
+            "their 70-20 loss still fresh in their minds from 2023. The "
+            "Broncos were also playing with extra fire due to the tragic "
+            "passing of defensive line coach Jamar Cain, who by all "
+            "accounts was a tremendous football educator and a wonderful "
+            "human being. All of us at 3rd &amp; Long are wishing nothing "
+            "but the best to everyone whose lives he touched during his "
+            "time on this mortal coil. The game was a blowout in every "
+            "metric, QB Bo Nix put together one of the best games of his "
+            "career as Denver rolled to a 31 point victory that was never "
+            "close. For Dolphins fans, this is a welcome loss. This team "
+            "could not be ethically tanking any better, and have shown the "
+            "fire that you want from a young team week in and week out for "
+            "basically the whole season. This game was not that, but a "
+            "better chance to draft either Smith or Drew Mestemaker is a "
+            "win for the Fins. Denver improves to 9-3 after getting "
+            "embarrassed by the Steelers last week, and really needed a "
+            "get-back game like this as they look to defend the AFC&rsquo;s "
+            "#1 seed.",
+
+            "In Minnesota, the trade for QB Kirk Cousins is finally looking "
+            "the way Vikings fans were praying it would. WR Justin "
+            "Jefferson had 200+ yards and a touchdown in this beatdown over "
+            "the Panthers, and finally looks again like the future Hall of "
+            "Famer we all know he is after a few years in quarterback "
+            "purgatory. The Vikings got one of their first wins of the "
+            "season due to the strength of their offense, which makes this "
+            "team even scarier heading into January. If Minnesota can get a "
+            "little more consistent running the football, there is no "
+            "reason Cousins and this defense can not bring a Lombardi to "
+            "the Twin Cities. The Panthers continue to be one of the most "
+            "oscillatory teams in football, blowing out Tampa Bay last week "
+            "and getting embarrassed this week. I will declare QB Bryce "
+            "Young innocent in this one, as he is still growing, and it "
+            "would be unfair to crucify him due to a poor performance "
+            "against the league&rsquo;s second-best defense. "
+            "Carolina&rsquo;s patchwork secondary could not stop Jefferson "
+            "and the Vikings, but Carolina will still end up making the "
+            "playoffs due to the weakness of their division.",
+
+            "In what was certainly the upset of the week, QB Tommy DeVito "
+            "resuscitated the New England Patriots in a statement win over "
+            "the rival Buffalo Bills. The Bills are now 10-2, with both of "
+            "their losses on the season coming against New England. "
+            "Something is broken in Buffalo, as QB Josh Allen looks "
+            "pedestrian at best and the defense and run game needs to carry "
+            "this team to wins. Not something I ever expected to write. The "
+            "more exciting part of this game&rsquo;s outcome though is that "
+            "the Patriots are still a very competitive team and will likely "
+            "make the playoffs after being written off by everyone "
+            "following the injury to QB Drake Maye. Tommy Cutlets has been "
+            "balling out, leading this team to two straight wins in "
+            "Maye&rsquo;s stead. RB Rhamondre Stevenson has 200+ yards and "
+            "four touchdowns in the last two games, and Vrabel has this "
+            "team gelling at the right time. I&rsquo;m not necessarily "
+            "predicting a return to the Super Bowl for the Patriots, but I "
+            "do think that will be a very tough out come January.",
+
+            "Sunday night football saw the red-hot Houston Texans visiting "
+            "the red-hot Pittsburgh Steelers, who have emerged as a much "
+            "better team from the smoke and rubble that former QB Aaron "
+            "Rodgers left in his departure. Both defenses were suffocating "
+            "on Sunday night, as there were only 20 total points scored "
+            "until Steelers K Chris Boswell hit the game winner as time "
+            "expired. Fun fact for all you Steelers fans out there, Chris "
+            "Boswell is now officially the leading scorer in franchise "
+            "history, a truly historic mark for one of the NFL&rsquo;s most "
+            "storied teams. Congrats, Chris! The Steelers were able to move "
+            "the ball just enough to outlast QB CJ Stroud and the Texans, "
+            "who finally got a stellar performance from their defense but "
+            "were unable to capitalize on opportunities offensively. The "
+            "Texans fall to 5-7, and with the Patriots regaining their "
+            "footing, the chances for a playoff berth for DeMeco "
+            "Ryans&rsquo; club seem slim. Pittsburgh improves to 8-4 and "
+            "holds the lead in a very competitive AFC North, although "
+            "Cleveland and Cincinnati are right on their heels.",
+
+            "Finally, Monday night was a fun one, at least for the first "
+            "half. The Cowboys came to town to take on the champs after an "
+            "11-day break following their heartbreaker against Philly on "
+            "Thanksgiving. Despite opening the game with a long touchdown "
+            "from QB Dak Prescott to WR CeeDee Lamb, this one was all "
+            "Seattle. The Seahawks finally got a clean game from QB Sam "
+            "Darnold, and were able to move the ball efficiently and "
+            "capitalize off of good field position to put the game out of "
+            "reach early. Seattle rode a 30-10 halftime lead to a "
+            "comfortable 36-10 win at home, improving to 7-5 and keeping "
+            "pace with the Rams to keep their postseason hopes alive. It "
+            "will come down to the last five weeks of the season for the "
+            "Seahawks, as they face off twice with Los Angeles in games "
+            "that will undoubtedly determine who gets a wild-card berth "
+            "into the playoffs.",
+
+            "Alrighty folks, we&rsquo;re starting to stack some pretty "
+            "solid weeks of football here now as we make the final sprint "
+            "towards Week 18. Hold onto your hats, things are about to get "
+            "pretty crazy with seeding and division winners. See you here "
+            "same time next week.",
+        ],
+    ),
+    dict(
+        slug="state-of-the-football-week-12",
+        kind="State of the Football",
+        title="State of the Football",
+        sub="Week 12",
+        author="Adam Long",
+        date="Week 12",
+        body=[
+            {"img": [("fields-giants-flip.jpg", "Giants receiver Malachi Fields upside down in the air after a hit against Indianapolis", "50% 50%")]},
+
+            "Okay, we&rsquo;re back! After a few weeks in a row of trying "
+            "to put lipstick on a pig, I finally have a terrific week of "
+            "NFL football to write about. This was one of the most insane "
+            "few days of games that I can remember, with the holidays "
+            "giving us football on Wednesday/Friday, wild storylines, and "
+            "crazy finishes all over the place. I can&rsquo;t wait another "
+            "minute. Let&rsquo;s jump right in!",
+
+            "Let&rsquo;s start off in the City of Angels, where the Los "
+            "Angeles Rams dismantled the Green Bay Packers 26-13 on "
+            "Thanksgiving Eve. A pretty paltry start to what would be a "
+            "fireworks-laden weekend, as there wasn&rsquo;t much to say "
+            "with either of these teams. Packer WR Christian Watson went "
+            "down with a concussion, and GB&rsquo;s offense was largely "
+            "unable to get anything going against a Rams pass rush that is "
+            "finally trending up. For McVay&rsquo;s Rams, they have won "
+            "five straight and are trending at exactly the right time. Week "
+            "14 against the Niners will be their real litmus test.",
+
+            "Thanksgiving began with an incredible matchup to kick off what "
+            "was arguably the best single day of quality NFL football games "
+            "in history. Due to the nature of how good these games were, "
+            "I&rsquo;m going to eschew my weekly GOTW column purely because "
+            "I cannot pick a winner. The Bears traveled to Michigan to take "
+            "on the hated Lions in a battle of 8-2 squads and for control "
+            "of the NFC North. Lions&rsquo; RB Jahmyr Gibbs is literally "
+            "running away with the Offensive Player of the Week award, and "
+            "should garner serious MVP consideration as he chases Chris "
+            "Johnson&rsquo;s single-season scrimmage yards record. Somehow, "
+            "Gibbs going for 250+ and 3 touchdowns (for the second time "
+            "this season) is not the main story, as the Iceman QB Caleb "
+            "Williams threw a death-defying scoring pass to WR Rome Odunze "
+            "as time expired to give Chicago the win. Williams is quite "
+            "simply required viewing for any football fan every single "
+            "Sunday. You are not going to find a more entertaining team in "
+            "football than Chicago.",
+
+            "After our pulses calmed down, we all settled in for what was "
+            "shaping up to be a pretty thorough trouncing of Philadelphia "
+            "by Dallas. QB Dak Prescott and friends continued to make good "
+            "on the GOTI promise, jumping out to a 31-10 lead and putting "
+            "the car in cruise control. However, nobody on the Philadelphia "
+            "sideline told former Cowboy QB Joe Milton III that the game "
+            "was over. Milton is ridiculous, as any NFL follower knows "
+            "since his pro day at the University of Tennessee, and probably "
+            "has the strongest arm in the history of the league. However, "
+            "Milton&rsquo;s dazzling athleticism hadn&rsquo;t translated to "
+            "the field throughout his young career really until Thursday, "
+            "when he arrived. Milton lit up Dallas for four touchdowns, led "
+            "his team back from the brink of defeat, and got a last second "
+            "win courtesy of Philly K Jake Elliott. An absolutely "
+            "soul-crushing defeat for the Cowboys. As much as I want to, I "
+            "won&rsquo;t pile on. There&rsquo;s enough bad vibes in "
+            "JerryWorld. Also, thanks Eagles! Don&rsquo;t look now, but "
+            "Washington is now second in the NFC East&hellip; but more on "
+            "that later.",
+
+            "After our bellies were full of turkey and stuffing and yams "
+            "(slept on), we cozied up for the marquee matchup of the day "
+            "between best friends Kansas City and Buffalo. Although this "
+            "one ended fantastically, with Buffalo winning on a last second "
+            "field goal to break a 10-10 tie, most of the game was actually "
+            "a bit of a slog to get through with the poor weather "
+            "conditions in western New York. Bills&rsquo; QB Josh Allen is "
+            "no longer on my MVP list, although the Bills cannot stop "
+            "winning. Allen is doing just enough to not lose, but the "
+            "success of this team can be attributed to both the defense and "
+            "the work of RB James Cook, who doesn&rsquo;t get the same "
+            "level of hype as a Gibbs or a Bijan but is absolutely an All "
+            "Pro level back. The Chiefs are innocent in this loss and are "
+            "still one of the league&rsquo;s best teams. Bad weather "
+            "against an opponent they have a ton of history with lately, "
+            "this one could&rsquo;ve gone either way.",
+
+            "Where do I even start with Steelers vs. Broncos. To set the "
+            "table for this one, I implore everyone to watch the full "
+            "interview of Aaron Rodgers talking about Pittsburgh HC Mike "
+            "McCarthy from last week if you haven&rsquo;t yet. Just going "
+            "to leave it at that. Now consider everything that Rodgers said "
+            "about McCarthy, how damning every specific piece of that "
+            "virulent testimony was. Now consider the fact that after "
+            "Rodgers subsequent release from the team, that QB Mason "
+            "Rudolph came in and led a spirited Steelers squad to a 27-5 "
+            "drubbing of the AFC favorite Denver Broncos to improve to 7-4 "
+            "on Friday. Didn&rsquo;t have that one on your bingo card, "
+            "didja? I didn&rsquo;t. No idea what this actually means for "
+            "either team moving forward, but holy shit is Bo Nix bad. He "
+            "has reverted to Pumpkin Mode. Or actually I guess Turkey Mode? "
+            "I don&rsquo;t know, we&rsquo;ll see if this is a trend.",
+
+            "Alright, onto Sunday! Another hilarious storyline here, as "
+            "Minnesota traveled to Atlanta. The Falcons lost badly and "
+            "essentially paid Kirk Cousins $8,000,000 to kick their ass. "
+            "Add in the fact that ol&rsquo; Kirko was thanking the Atlanta "
+            "equipment staff for baked goods that they brought him in his "
+            "postgame press conference just to rub a little more dirt in "
+            "that wound. Further driving home Atlanta&rsquo;s "
+            "embarrassment, their own QB, Michael Penix Jr., who they "
+            "replaced Cousins with, is genuinely horrible, and that&rsquo;s "
+            "enough to jump ship if you&rsquo;re a Falcons fan. Minnesota "
+            "is good, Atlanta is bad, those are the outlooks.",
+
+            "In our only overtime matchup of the week, the lowly Baltimore "
+            "Ravens nearly knocked the wind out of Houston in a much "
+            "closer-than-anticipated Sunday morning game. QB Jacoby "
+            "Brissett has this offense inspired, no one more so than WR Zay "
+            "Flowers, who looked like he was ready to fully ascend to "
+            "superstardom at the beginning of the year but has cooled off "
+            "considerably due to the Ravens&rsquo; quarterbacking carousel "
+            "and injury. Flowers was great in this one, but the real story "
+            "is Houston&rsquo;s offense. QB CJ Stroud is amazing. I&rsquo;m "
+            "a broken record at this point, you hear it from me every damn "
+            "week. Give him the MVP. I don&rsquo;t care that they&rsquo;re "
+            "5-6, if you can&rsquo;t give the award to Brian Flores, give "
+            "it to Stroud. It&rsquo;s the eye test, baby! Houston is 4-2 in "
+            "their last six games and is looking to sneak into the "
+            "postseason after a putrid start to 2026.",
+
+            "Jaguars / Titans is next, I guess they can&rsquo;t all be "
+            "winners, right? The Jaguars got it done without the services "
+            "of WR1 Parker Washington or RB1 Bhayshul Tuten, scoring 37 "
+            "points against a cheesecloth Tennessee defense. Former "
+            "Washington Commander RB Chris Rodriguez Jr. scored three "
+            "touchdowns in this one! That&rsquo;s frustrating for me, but "
+            "very encouraging if you are a Jaguars fan. Rodriguez is a "
+            "gamer, a super tough runner that I&rsquo;m very happy to see "
+            "getting success down in Florida. The sky is the limit for this "
+            "Jacksonville squad, if they can get back to full strength come "
+            "playoff time I don&rsquo;t know if I would pick anyone to beat "
+            "them outside of maybe San Francisco or Chicago. Or Buffalo. I "
+            "guess this is why I do the power rankings, huh?",
+
+            "Moving right along to an AFC East clash of the titans, where "
+            "the Super Bowl favorite New York Jets took on the other Super "
+            "Bowl favorite Miami Dolphins. Yeah, I know, not necessarily a "
+            "game you had circled on your TV guide on Sunday. This one "
+            "wasn&rsquo;t all bad though, as Geno Smith continued to show "
+            "that he might be a better quarterback than Josh Allen, "
+            "completing nearly 65% of his passes for 243 yards and a score. "
+            "The addition of WR Adonai Mitchell, who scored that touchdown "
+            "on a long Smith bomb, gives the Jets a very nice receiving "
+            "corps. I know the Jets only have four wins, but I have seen a "
+            "lot to be excited about for this team. Lord knows their "
+            "fanbase needs it. Rookie edge rusher David Bailey notched two "
+            "more sacks on Sunday, that&rsquo;s four in his last two games "
+            "and his season total now sits at 11.5, tied for the best mark "
+            "in football. An A+ first round selection for GM Darren Mougey.",
+
+            "In rainy southwestern Ohio, the Bengals grinded out an ugly "
+            "win over the Saints. The weather certainly played a "
+            "contributing factor, but Cincinnati fans are likely getting a "
+            "bit nervous after two straight subpar performances from their "
+            "high-octane passing attack. Burrow has regressed slightly from "
+            "his MVP pace as of late, but I think the Bengals are going to "
+            "be just fine. This defense is nails and can bail the offense "
+            "out in games when things aren&rsquo;t going their way, which "
+            "is a sentence that I have never written before about this "
+            "team. At the end of the day, a double-digit win is a "
+            "double-digit win, and W&rsquo;s are difficult to come by "
+            "against any team in this league. Unless you&rsquo;re playing "
+            "the Chargers.",
+
+            "Speaking of the Chargers, one of the least exciting possible "
+            "matchups actually gave us some offensive fireworks when the "
+            "Patriots flew across the country to play LA. New England "
+            "backup QB Tommy DeVito was very efficient in his first start "
+            "of the year filling in for Drake Maye, and led the Patriot "
+            "offense to 35 points in a blowout win vs. a Chargers team that "
+            "has no answers. RB Rhamondre Stevenson scored four times, and "
+            "the New England defense stifled QB DJ Uiagalelei, who himself "
+            "was serving in Justin Herbert&rsquo;s stead to much less "
+            "effect than DeVito. I don&rsquo;t think the outcome "
+            "would&rsquo;ve changed much in this one even if Herbert had "
+            "suited up, as Los Angeles was outcoached in all three phases "
+            "for the entire afternoon.",
+
+            "Another stinker on paper that was very exciting in practice "
+            "was Colts-Giants. Who knew that giving a shot to your unicorn "
+            "quarterbacking project could actually work out in your benefit "
+            "as a team with nothing to play for? Indy finally handed the "
+            "offense over to QB Anthony Richardson Sr. and the results were "
+            "immediate. Richardson is not an elite player, but he raises "
+            "the ceiling of this offense considerably even if he also "
+            "lowers their floor. The Colts were able to get RB Jonathan "
+            "Taylor cooking in this one, but eventually lost in a shootout "
+            "to the explosive New York offense. New York had four plays of "
+            "40+ yards and welcomed WR Xavier Gipson to the fold, who had a "
+            "49-yard rushing touchdown to go along with a 67-yard punt "
+            "return house call to eventually give the Giants their seventh "
+            "win of the season. New York&rsquo;s outlook is still good, but "
+            "they are preparing to face an end-of-the-year gauntlet that "
+            "will determine whether or not they can win this division for "
+            "the first time since 2011.",
+
+            "Down in the desert, the Arizona Cardinals played host to the "
+            "Washington Commanders in a very strange affair. Arizona QB "
+            "Josh Johnson, who was suiting up for his 16th NFL team, threw "
+            "three first-half interceptions and looked determined to throw "
+            "at least two more before eventually getting benched for young "
+            "QB Kedon Slovis. Slovis provided a spark at the end of this "
+            "game with a great touchdown pass to TE Trey McBride, but it "
+            "was too little too late for the Cardinals. Six forced "
+            "turnovers by Washington&rsquo;s defense and special teams was "
+            "the key to victory in this one. The emergence of the "
+            "Commanders defense recently is the story in the nation&rsquo;s "
+            "capital, as DC Daronte Jones has turned one of the worst units "
+            "in the league into a top-half group. The offense was largely "
+            "unable to generate much off of these turnovers however, and "
+            "will need to look much sharper down the stretch if they want "
+            "to actually make any noise in January. Washington has the best "
+            "turnover margin in football (+12) and takes on Tennessee next "
+            "week to get over .500 after starting the year out 1-4-1.",
+
+            "In what was one of my most anticipated games of the week, the "
+            "Seahawks went down to the Bay Area for the first time since "
+            "hoisting the Lombardi Trophy in that same stadium last "
+            "February. The San Francisco 49ers had a bitter taste in their "
+            "mouth from watching their most hated rival win a Super Bowl in "
+            "their house, but came out flat in the first half and watched "
+            "WR Jaxon Smith-Njigba and the Seahawks take a 17-3 lead into "
+            "halftime. In the second half, though, the script flipped, and "
+            "it was all 49ers the whole rest of the way, outscoring Seattle "
+            "17-0 and winning a very tight division game by three points to "
+            "get to 10-1 and cement their grip on the NFC West. Seattle is "
+            "certainly a good team with a roster capable of repeating as "
+            "league champions, but the 2026 iteration of QB Sam Darnold "
+            "lowers the ceiling of this Seahawks squad to something like "
+            "10-7 at best. Darnold has been dreadful this year, and I would "
+            "be shocked if HC Mike Macdonald did not hand the keys to the "
+            "car over to QB Drew Lock next week. San Francisco gets another "
+            "signature win and further strengthens their case as the "
+            "league&rsquo;s Super Bowl favorite.",
+
+            "Sunday night saw the most likable quarterback in the league "
+            "competing against the least likable quarterback in the league. "
+            "Safe to say that the good guys ended up winning in this one, "
+            "as Vegas and rookie QB Fernando Mendoza got their fifth win of "
+            "a very up-and-down season. I&rsquo;m not going to celebrate "
+            "Browns&rsquo; QB Deshaun Watson getting injured in the fourth "
+            "quarter, but I would like to point out as a fan that the "
+            "juxtaposition of NBC showing Mendoza praying on the sideline "
+            "immediately followed up with Watson&rsquo;s gruesome leg "
+            "injury really tickled me. I don&rsquo;t feel bad for Watson. "
+            "This injury will end his season, and likely his career. Cry me "
+            "a river. I haven&rsquo;t been shy about my feelings about "
+            "Watson this year on the football field, but this is a truly "
+            "despotic human who does not deserve to make hundreds of "
+            "millions of dollars playing a game on Sundays. "
+            "Cleveland&rsquo;s season is effectively over.",
+
+            "Finally, we go down to sunny Florida, where a Sou&rsquo;Easter "
+            "(I&rsquo;m trademarking that) drenched the field in Tampa on "
+            "Monday night. Bryce Young and the Panthers did not get the "
+            "memo that the weather was bad, scoring 38 points on their "
+            "rivals by way of WR Jalen Coker&rsquo;s nearly 200 receiving "
+            "yards (and a touchdown) and RB Chuba Hubbard&rsquo;s nearly "
+            "200 rushing yards (and three touchdowns!). The Buccaneers are "
+            "rudderless, as the regression of QB Baker Mayfield can no "
+            "longer be hand-waved away as he returns from injury. He said "
+            "as much in the post-game presser last night, although in much "
+            "more colorful language. Carolina rolled their way to a "
+            "three-game lead in the NFC South, and no one in their "
+            "below-average division will be able to catch them with six "
+            "games left to play.",
+
+            "There you have it! I had a lot of fun writing this one, thanks "
+            "for following along for yet another week of ball. I hope "
+            "everyone had a very nice Thanksgiving and was able to spend "
+            "some quality time with their loved ones over the last week or "
+            "so. Here&rsquo;s hoping we get some more weeks like this as we "
+            "head into the home stretch!",
+        ],
+    ),
+    dict(
+        slug="bake-or-shake-week-12",
+        kind="Bake or Shake",
+        title="Bake or Shake",
+        author="Nate Kjormoe",
+        date="Week 12",
+        team="buccaneers",
+        body=[
+            {"img": [("nate-smoke-week-12.jpg", "Nate Kjormoe sitting in a creamsicle Mayfield number 6 jersey and a bucket hat, cigarette going", "50% 0%")]},
+
+            "Well my friends, it&rsquo;s been a while since we last "
+            "discussed the great Baker Mayfield. Firstly, my fearless "
+            "leader and editor forgot to post my week fucking 9 Bake or "
+            "Shake&hellip;. Thanks Adam. Don&rsquo;t fret however, "
+            "it&rsquo;s on the site now if you&rsquo;d like to read. "
+            "Secondly, Baker had a much-needed bye week for week 10. And "
+            "last but not least, I just didn&rsquo;t do week 11, so I "
+            "can&rsquo;t put all the blame on Adam. But here we are my dear "
+            "readers, week 12 and oh boy, we got ourselves a hell of a "
+            "BAKE!",
+
+            "LMAO, you thought, I&rsquo;m not blind. Nope, we have "
+            "ourselves another SHAKE for my boy Baker. Man, Ima be out of a "
+            "job soon (thank fuck).",
+
+            "When I started this column I knew weeks 1-3 were bad. But I "
+            "had full confidence moving forward that Baker was going to "
+            "return from his injury and light it up like he did in 2025, "
+            "but even the three blind mice could see that has not been the "
+            "case. And it has been hard to watch, even for a die-hard "
+            "Bakerer like myself.",
+
+            "Week 12 did bring some excitement I won&rsquo;t deny it. "
+            "Honestly based on my week 8 standards, this one should be a "
+            "BAKE. But I can&rsquo;t keep lying to myself, or you. This "
+            "game against the Panthers just isn&rsquo;t going to cut it. "
+            "Now Baker&rsquo;s stat line truly isn&rsquo;t bad. My man "
+            "threw for 323 yards, going 31/46 at a 67.4% completion rate. "
+            "The boy even threw an 8-yard touchdown to the young buck "
+            "Egbuka! But Baker also had two interceptions, and they were "
+            "interceptions in critical moments too, especially the first "
+            "one&hellip; Baker was also sacked 6 times! This would sound "
+            "like a lot, unless you&rsquo;re a Seahawks fan and watched Sam "
+            "Darnold get sacked 9 times.",
+
+            "At some point Baker needs to step up and lead this team, like "
+            "he has so many times before. I know he can, he knows he can, "
+            "me and him just need to prove to everyone else he can. So "
+            "until Baker has a true BAKE, I&rsquo;m not getting cute. And "
+            "I&rsquo;m not calling 0 completion games a Bake anymore just "
+            "for kicks and gigs.",
+
+            "Now while there were some impressive plays from Baker this "
+            "game, that&rsquo;s not the focus of this column. We already "
+            "decided it was a SHAKE, so I&rsquo;d like to dive into why "
+            "this season has taken such a turn. Because there is a "
+            "difference between Baker playing poorly, and the Buccaneers "
+            "putting Baker in a position to fail.",
+
+            "There are 4 main points we should examine today. I&rsquo;ll "
+            "start with the first, offensive coordinator turnover. "
+            "Throughout Baker&rsquo;s career he has had a new offensive "
+            "coordinator almost every year. That is truly astounding "
+            "inconsistency. Based on historical data from the NFL "
+            "Occupational Mobility Report, Baker has experienced "
+            "approximately 2.4 times the average rate of offensive "
+            "coordinator turnover during his career. In 2023 Baker had Dave "
+            "Canales, 2024 Liam Coen, 2025 Josh Grizzard, and in 2026 he "
+            "has Zac Robinson. Every time Baker establishes some continuity "
+            "in Tampa, he&rsquo;s forced to adjust to a new coordinator. "
+            "And under Robinson the offense has regressed significantly. "
+            "Under Grizzard Tampa averaged 205 net passing yards per game, "
+            "but under Robinson it&rsquo;s down to 155 yards. That&rsquo;s "
+            "roughly a 25% decline in passing production, with even head "
+            "coach Todd Bowles acknowledging the passing game has gotten "
+            "worse.",
+
+            "Like Todd Bowles&rsquo; opinion even matters, man&rsquo;s "
+            "going to be out of a job after this season.",
+
+            "Following this trend of OC inconsistency, my second reason is "
+            "offensive play-calling. There&rsquo;s some clear issues with "
+            "Robinson this season. As highlighted in film analysis by James "
+            "Yarcho of Locked On Bucs, there are things like plays coming "
+            "in late, which limits Baker&rsquo;s ability to make pre-snap "
+            "adjustments. Play designs that direct Baker&rsquo;s initial "
+            "reads away from open receivers. Questionable schematic "
+            "decisions that don&rsquo;t fit with Baker&rsquo;s strengths. "
+            "And inconsistent pass protection.",
+
+            "So really, Baker&rsquo;s just being locked in a basement and "
+            "forced to eat the only thing available&hellip; SHIT.",
+
+            "The third reason, which I touched on briefly, is Baker&rsquo;s "
+            "offensive line play. Through 11 games Tampa has surrendered 37 "
+            "sacks. Yes, 37! That&rsquo;s about 3.36 sacks per game, which "
+            "ranks 29th out of 32 NFL teams for sacks allowed. What&rsquo;s "
+            "truly frustrating is that the offensive line has been "
+            "relatively healthy for the majority of the season, "
+            "they&rsquo;re just garbage.",
+
+            "Does Baker have something to contribute to the sack problem? "
+            "No, certainly not, fuck you&hellip;",
+
+            "Lastly, we have to look at Baker&rsquo;s injuries this season. "
+            "In week 3 Baker suffered a brutal thumb injury to his throwing "
+            "hand which caused him to miss 3 games. He then had a "
+            "subsequent foot sprain. And after watching Baker in this week "
+            "12 performance, I wouldn&rsquo;t be surprised if he&rsquo;s "
+            "dealing with more than just a foot and hand. But a foot and "
+            "hand are serious injuries. One affects throwing capabilities, "
+            "and the other affects mobility. Both of which are "
+            "Baker&rsquo;s calling cards.",
+
+            "So Baker is truly facing some serious adversity this year. But "
+            "he&rsquo;s fighting through as he always does, which is why I "
+            "love this man. I didn&rsquo;t even dive into the defensive "
+            "collapse or the poor WR play and availability. Both things "
+            "I&rsquo;ve touched on before.",
+
+            "So, has he had a great season? No, no he has not. Is he still "
+            "the most fun QB to watch in the league? Yes, yes he is. If you "
+            "enjoy pure chaos that is.",
+
+            "Now in week 13 Baker has a great opportunity playing the "
+            "Chargers. Possibly the worst team in the league. I foresee a "
+            "great get-right game for our boy, and from that point, there "
+            "is no limit.",
+
+            "But for week 12, we have ourselves a disappointing SHAKE.",
+
+            "<em>Ya boi, Nathanael Kjormoe</em>",
+
+            "<em>If Baker can&rsquo;t do it against the Chargers, hold onto "
+            "your butts, because we got a problem.</em>",
+        ],
+    ),
+    dict(
+        slug="state-of-the-football-week-11",
+        kind="State of the Football",
+        title="State of the Football",
+        sub="Week 11",
+        author="Adam Long",
+        date="Week 11",
+        body=[
+            {"img": [("cook-bills-miami-run.jpg", "A Buffalo ball carrier breaks into the open against Miami, the rest of the field a blur around him", "40% 50%")]},
+
+            "So, Week 11 has come and gone and no, the Los Angeles Chargers "
+            "have not built any momentum after snagging their first W of "
+            "the season last week. Conversely, the Bills and 49ers have not "
+            "lost any momentum, becoming the first teams to get to the 9-1 "
+            "mark on Sunday, both teams making good on their lofty "
+            "preseason aspirations by dominating opponents week in and week "
+            "out. Let&rsquo;s get into my recap of every single game from "
+            "Week 11.",
+
+            "First, an AFC South Texas-sized showdown on Thursday. Maybe "
+            "showdown isn&rsquo;t the right word, this game between the "
+            "Texans and the Colts was over as soon as it started. "
+            "Houston&rsquo;s defense suffocated QB Daniel Jones so brutally "
+            "that Indianapolis&rsquo; front office had no choice but to "
+            "waive him the next day. Houston rolled over their division "
+            "rival 26-3, one of the most complete victories for any team at "
+            "any point this season. Both sides of the ball were firing on "
+            "all cylinders in this one, and Houston now faces a steep, yet "
+            "not impossible climb back into postseason relevancy.",
+
+            "A windy, rainy day in Chicago saw the Bears grab their eighth "
+            "win of the season against the lowly Saints in a game that was "
+            "a lot less close than the final score would have it appear. QB "
+            "Caleb Williams was efficient in the win, getting the ball out "
+            "quickly against a New Orleans pass rush that has quietly "
+            "blossomed into one of the most effective units in football. "
+            "The bigger story in this one was Chicago&rsquo;s pass rush, "
+            "which bagged QB Tyler Shough on six separate occasions. Big "
+            "ups to newcomer DT Jeffery Simmons, who had three sacks of his "
+            "own on Sunday morning. The Bears have now won five straight "
+            "and are in a dogfight with Detroit for the division.",
+
+            "Tampa Bay and Detroit met in the Motor City, where the "
+            "Buccaneers&rsquo; vaunted defense was no match for the "
+            "firepower of Jared Goff and Co. RB Jahmyr Gibbs continued his "
+            "historic season, and he also broke the record for most "
+            "touchdowns scored in a player&rsquo;s first four seasons (64, "
+            "breaking Terrell Davis&rsquo; 61). Gibbs still has half the "
+            "season left. The Buccaneers were largely unable to get "
+            "anything going offensively against the surprisingly stout "
+            "Aidan Hutchinson-less Lion defense. The Lions improve to 8-2, "
+            "firmly in control of their own destiny in the NFC North.",
+
+            "The Carolina Panthers and Baltimore Ravens competed in an "
+            "instant classic on Sunday afternoon, a back and forth affair "
+            "that saw Bryce Young and Carolina eventually emerge victorious "
+            "by way of a 35-33 shootout victory. This was absolutely my "
+            "game of the week pick until Monday night rolled around, and a "
+            "huge shoutout to Young and the Keep Pounding Crew as Carolina "
+            "improved to 5-5 and are now two games ahead in the dumpster "
+            "fire that is the NFC South. With all NFC East teams winning "
+            "this week, the crown for worst division in football now falls "
+            "squarely on the NFC South. It&rsquo;s yours to lose, Panthers "
+            "fans!",
+
+            "The Dolphins and Bills played in an AFC East snoozefest early "
+            "on Sunday, a game where Miami QB Kyle McCord was entirely "
+            "ineffective versus a quickly improving Buffalo defense. "
+            "Bills&rsquo; QB Josh Allen has the Bills cruising, as they are "
+            "currently tied with San Francisco for the league&rsquo;s best "
+            "record at 9-1. Allen&rsquo;s penchant for turning the ball "
+            "over will likely hold him back from a second MVP award in "
+            "2026, but the gelling of the Buffalo defense will put the "
+            "Bills in their best position for a Super Bowl title in recent "
+            "memory come January. I have little to say about the Miami "
+            "Dolphins, aside from that there is no competent quarterback on "
+            "the roster. Carr, Mensah, or Mestemaker, Fins fans?",
+
+            "Dak Prescott and the Dallas Cowboys had a very fun Sunday "
+            "afternoon, beating up on the hapless Tennessee Titans en route "
+            "to putting up a 50 burger. 51-30 was the final in this one, "
+            "but Dallas should not be celebrating too hard after a win like "
+            "this. Tennessee has had one of the least explosive offenses in "
+            "the league for the last two years, and the way they let the "
+            "Titans score 30 points in this one was genuinely inexcusable. "
+            "A long touchdown from rookie WR Carnell Tate and a ridiculous "
+            "ad-lib touchdown pass from QB Cam Ward in the waning seconds "
+            "will certainly show up on the highlight reel, but these two "
+            "plays specifically are a microcosm of the Cowboy defense as a "
+            "whole. Just not good enough for professional football. Dallas "
+            "is still alive in the NFC East but has zero chance if they "
+            "can&rsquo;t fix the defense.",
+
+            "In another blowout victory, the Kansas City Chiefs gave it to "
+            "the Arizona Cardinals 34-7. QB Patrick Mahomes II and TE "
+            "Travis Kelce were partying in the end zone like it was 2023. "
+            "This team is quietly 8-2, and has now outscored their last "
+            "three opponents 104-32. Regardless of the quality of their "
+            "opponents, the Chiefs are probably the hottest team in the "
+            "league as of this moment in time and have a real shot of "
+            "getting back to the top of the mountain, especially "
+            "considering how well the defense is playing and the addition "
+            "of WR Josh Downs. For Arizona, time to see what young pieces "
+            "you have down the stretch. This team will not win another "
+            "football game this year.",
+
+            "The Battle of Pennsylvania took place at the Linc, a truly "
+            "horrid affair that saw Philly snapping their seven-game losing "
+            "skid. QB Joe Milton III got his first NFL win, and was "
+            "serviceable against a Steeler defense that is great one week "
+            "and terrible the next. Very difficult to get a read on this "
+            "club as they are 6-4, but I think they are probably the worst "
+            "team in the league with a winning record. The acquisition of "
+            "WR DK Metcalf has finally exploded spectacularly for "
+            "Pittsburgh, as he had the same number of unsportsmanlike "
+            "conduct penalties (2) as he did yards (2), and was ejected "
+            "before halftime. For Philly, nice job not going 2-15.",
+
+            "The Jets and Chargers played a pretty great game despite both "
+            "teams&rsquo; records, but ultimately it was Gang Green that "
+            "came out on top in a very topsy turvy affair. Los Angeles QB "
+            "Justin Herbert had his first not awful game of the season, "
+            "accounting for three touchdowns and zero turnovers. He was "
+            "thoroughly outdueled, however, by QB Geno Smith who led his "
+            "Jets team to their third win of the season after getting "
+            "knocked out of last week&rsquo;s contest. Smith has quietly "
+            "been excellent this season, completing nearly 70% of his "
+            "passes for 15 touchdowns and only three interceptions. "
+            "Smith&rsquo;s under-the-radar success just shows how hard it "
+            "is to build a winning team in this league, as his stats are "
+            "significantly better than someone like Josh Allen, but the "
+            "Bills&rsquo; and Jets&rsquo; records are nearly inverted.",
+
+            "A very fun AFC West matchup in Mile High, where rookie QB "
+            "Fernando Mendoza performed admirably in his second career "
+            "start. Unfortunately for Mendoza, he has had his first two "
+            "career starts against what are arguably the two best defenses "
+            "in the league. Seattle had him underwater in Week 10, but he "
+            "was able to make some strides against a very tough Denver "
+            "defense, specifically targeting RB Ashton Jeanty in relief of "
+            "All World TE Brock Bowers. Mendoza may not get many wins this "
+            "year, but he has already shown that he is absolutely the guy "
+            "in Vegas. For Denver, good teams win close games, and the "
+            "Broncos pulled away at the end to win by two touchdowns. This "
+            "very well may be the most complete team in the AFC, as long as "
+            "the offense is scoring like they have been lately.",
+
+            "In what was the most surprising result of the month, the New "
+            "York Giants toppled the red-hot Jacksonville Jaguars, just "
+            "like everybody predicted. I am finally willing to admit that "
+            "the Giants&rsquo; 6-3-1 record is no longer a fluke, as the "
+            "Jaguars looked genuinely unbeatable until Sunday. NYG QB JJ "
+            "McCarthy has been extremely effective leading this "
+            "high-powered offense, and the Giants&rsquo; investments in "
+            "their pass rush over the last half decade through the draft "
+            "are finally starting to pay significant dividends. Carter, "
+            "Reese, Thibodeaux, Reader. Add back in Brian Burns once he "
+            "returns from injury, and this is one of the most intimidating "
+            "front sevens in football.",
+
+            "Down in Mexico City, the San Francisco 49ers showed that they "
+            "are not only the league&rsquo;s best team, but are also "
+            "undoubtedly the best international team in football, beating "
+            "the piss out of the Minnesota Vikings 35-10. This was the "
+            "Vikings&rsquo; first time this season allowing more than 23 "
+            "points, as 49er QB Brock Purdy was not intimidated in the "
+            "slightest by the Purple People Eaters. He has been excellent "
+            "this season and would likely be the MVP frontrunner if not for "
+            "a man called Burrow. Regardless, a four-score victory over the "
+            "best defense in football rockets San Francisco back to the top "
+            "of my power rankings.",
+
+            "For more information on the greatest game played in the 2026 "
+            "regular season, <a "
+            "href=\"/posts/daniels-deserves-your-apology\">click here</a>.",
+
+            "What a week! I&rsquo;m on cloud nine after watching that "
+            "Monday night game. I live and breathe for upsets in this "
+            "league, and it never feels sweeter than when it&rsquo;s your "
+            "own team winning a nail-biter against a real contender. "
+            "Can&rsquo;t wait for next week!",
+        ],
+    ),
+    dict(
+        slug="daniels-deserves-your-apology",
+        kind="Game of the Week",
+        title="Jayden Daniels Deserves Your Apology",
+        sub="But he sure as hell doesn&rsquo;t need it",
+        author="Adam Long",
+        date="Week 11",
+        teams=("bengals", "commanders"),
+        records=("7-2", "3-5-1"),
+        venue="Northwest Stadium, Landover, Maryland",
+        body=[
+            {"img": [("daniels-bengals-throw.jpg", "Jayden Daniels releases a pass against Cincinnati under the lights in Landover", "50% 40%")]},
+
+            "All I&rsquo;ve heard all year is that this kid just "
+            "doesn&rsquo;t have it. I&rsquo;ve heard it all before, so let "
+            "me take the words out of your mouth for you. He&rsquo;s too "
+            "injury prone, he can&rsquo;t come up in the clutch, he "
+            "can&rsquo;t lead this team to victory. Yeah, he was great as a "
+            "rookie, but what&rsquo;s he done since then? 5-12 record last "
+            "season in a year where he missed more than half the games due "
+            "to a gruesome elbow injury? 2-4-1 record as a starter in 2026? "
+            "Yeah, he&rsquo;s washed. Yeah, he isn&rsquo;t an NFL star. "
+            "Yeah, he&rsquo;s a one-year wonder. HOW DO YOU LOOK NOW?!?!",
+
+            "Jayden Daniels just put the entire NFL on notice. He has "
+            "quietly been outstanding this season. He has committed three "
+            "turnovers on the season to twelve touchdowns, and is "
+            "completing 65% of his passes for a passer rating of just over "
+            "96. But the wins have not been piling up for the Commanders, a "
+            "season thought lost early due to coaching mishaps and a comedy "
+            "of mental errors. Now sitting at 4-5-1 after Monday "
+            "night&rsquo;s win against the vaunted Cincinnati Bengals, the "
+            "Commanders have won three of their last four games and are now "
+            "firmly in the hunt for the playoffs after starting the year "
+            "out ice cold. Aside from the rapid ascension of first year "
+            "defensive coordinator Daronte Jones into the second coming of "
+            "Brian Flores, the recent success of this football team can be "
+            "attributed in near entirety to the play of Jayden Daniels. "
+            "I&rsquo;m not sure why this is coming as a surprise to any of "
+            "you. Do you not watch this guy play? When he is on the field, "
+            "he is truly among the elite quarterbacking talents in "
+            "football.",
+
+            "The Bengals are a good team. Joe Burrow is a great "
+            "quarterback, and is likely in the fast lane for his first MVP "
+            "award and a deep playoff run. Cincinnati came to the "
+            "nation&rsquo;s capital not expecting a fight, and that "
+            "complacency is exactly what squandered their five-game win "
+            "streak on a rainy night outside DC. This Commanders defense "
+            "was suffocating when it mattered, getting consistent pressure "
+            "on Burrow and keeping a lid on the best WR duo in football "
+            "(for the most part) of Ja&rsquo;Marr Chase and Tee Higgins. "
+            "These two guys only combined for 86 total yards and a score, "
+            "less than they are averaging individually. The Commanders did "
+            "this without their best corner Amik Robertson, which further "
+            "shows the encouraging signs that Jones is developing this "
+            "defense into a real unit.",
+
+            "The defense did almost enough to get this win outright, but a "
+            "chance to seal the victory slipped through rookie LB Sonny "
+            "Styles&rsquo; hands in the waning minute, as Burrow drove his "
+            "team down the field and Bengals&rsquo; K Evan McPherson nailed "
+            "what would&rsquo;ve been the game winner with :46 ticks "
+            "remaining. Cincinnati fans breathed a sigh of relief, as "
+            "surely the game was won. The Commanders had no timeouts, and "
+            "especially considering all of the clock management snafus from "
+            "October, would have no chance to get their own kicker into "
+            "position to win.",
+
+            "No one told Jayden Daniels that the Commanders lost on "
+            "McPherson&rsquo;s field goal. So he casually trotted onto the "
+            "field and hit rookie WR Antonio Williams for two massive "
+            "gains, one for 22 and the next for 42. He sprinted down the "
+            "field and spiked the ball to set up a 26-yard field goal try "
+            "for rookie K Drew Stevens, which Stevens drilled to win the "
+            "game as time expired. This is what Jayden Daniels does. He "
+            "beats you when the lights are the brightest, and he is the "
+            "savior that we Washington fans have waited for at least my "
+            "entire lifetime. This game is a small sample of the magic that "
+            "Daniels can provide to a team, a fanbase, an entire community. "
+            "With Tennessee and Arizona next up, Daniels and the Commanders "
+            "can absolutely replicate their Cinderella run of 2024. They "
+            "just need to let #5 keep on doing his thing.",
+        ],
+    ),
+    dict(
+        slug="state-of-the-football-week-10",
+        kind="State of the Football",
+        title="State of the Football",
+        sub="Week 10",
+        author="Adam Long",
+        date="Week 10",
+        body=[
+            {"img": [("bengals-steelers-snf.jpg", "Cincinnati defenders celebrate a stop against Pittsburgh under the lights", "50% 45%")]},
+
+            "Here we are, we have arrived! The glorious midpoint(ish) of "
+            "the 2026-27 NFL Football Season. How&rsquo;s your favorite "
+            "team doing? Good? Bad? Ready for next year? I hear you. "
+            "How&rsquo;s your fantasy football team doing? Terrible? Me "
+            "too. Let&rsquo;s jump into an action (and injury) packed week "
+            "of ball.",
+
+            "A brutal Nor&rsquo;easter swept through the upper right of our "
+            "country this past weekend, and it started Thursday night in "
+            "New Jersey. Pounding rain met the visiting Washington "
+            "Commanders as they traveled to play against their hated rival, "
+            "the New York Giants. Slow going early in this one until "
+            "fireworks in the second half by Washington QB Jayden Daniels "
+            "propelled the beleaguered Commanders to a much-needed victory. "
+            "Despite two would-be game sealing interceptions by New "
+            "York&rsquo;s opportunistic defense (Daniels&rsquo; first "
+            "interceptions thrown this season), Washington&rsquo;s defense "
+            "stood tall and gave Daniels and Company room to drive down the "
+            "field in the waning minutes, where #5 fired a strike over the "
+            "middle to WR Stefon Diggs for a game winning house call. The "
+            "Commies improved to 3-5-1 and the glimmer of postseason hope "
+            "remains&hellip; for New York, they stay atop the NFC East "
+            "albeit with a slimmer margin, and the season outlook is still "
+            "positive. Jayden Daniels has still never lost to the New York "
+            "Giants.",
+
+            "To the biergartens of Munich we go! The Lions battled the "
+            "Patriots in Germany Sunday, a one-sided affair where "
+            "Lions&rsquo; RB Jahmyr Gibbs had his way with a New England "
+            "defense that has been in a freefall as of late. Gibbs went for "
+            "250+ yards from scrimmage along with three total touchdowns, "
+            "and became the first runner to eclipse the 1000-yard rushing "
+            "mark this season (He ends this week with 1000 yards on the "
+            "nose). The real story from this game, unfortunately, was that "
+            "the Axis Injury Menace was alive and well, victimizing "
+            "Patriots QB Drake Maye (ankle, likely done for the year), and "
+            "Lions DE Aidan Hutchinson (ACL, certainly done for the year). "
+            "Both of these clubs suffered major setbacks this week, "
+            "although if the Lions offense can remain as explosive as they "
+            "have this season they may still have a fighting chance.",
+
+            "Down in Louisiana, an NFC South matchup between the Saints and "
+            "Panthers took place (whoopee!). Move over NFC East, this is "
+            "the worst division in football. Carolina took sole possession "
+            "of the top seed in the division by narrowly beating the "
+            "Saints, improving to 4-5 after some last second heroics from "
+            "their K Ryan Fitzgerald. The rest of the NFC South has roughly "
+            "the same record, all at either 3-6 or 3-7. Tough sledding. "
+            "This is Carolina&rsquo;s division to lose, although the team "
+            "has regressed somewhat following a slew of injuries to their "
+            "offensive line and secondary. QB Bryce Young was serviceable "
+            "but has yet to return to the peaks we saw from him during the "
+            "first month or so of the season. New Orleans is getting "
+            "fantastic production from their pass rushing unit (EDGE Carl "
+            "Granderson and DE Chase Young are both top 4 in the league in "
+            "sacks), but lack any ability to run the football on offense.",
+
+            "I don&rsquo;t have a ton to say on the Dolphins and Colts "
+            "game. Can&rsquo;t imagine anyone faulting me for that. For "
+            "Indianapolis, who got the win over Miami 24-22, that&rsquo;s "
+            "nice. 2-15 would&rsquo;ve been rough. Especially considering "
+            "you just lost all of your best players (not named Jonathan "
+            "Taylor) and your WR1 is Laquon Treadwell. Miami is innocent in "
+            "this loss specifically, as they had to roll with the young "
+            "Syracuse product QB Kyle McCord, who was surprisingly "
+            "competent during his first career start. Both of these teams "
+            "will hold top 10 draft picks by season&rsquo;s end. Something "
+            "that impresses me about the Dolphins is how feisty this team "
+            "can be at times, especially considering that eight of their "
+            "starting 22 players are rookies (!).",
+
+            "The Browns and Texans met in I-Don&rsquo;t-Believeland, where "
+            "QB Deshaun Watson had me screaming at my television set all "
+            "morning. I fucking hate that guy. I refuse to give credit "
+            "where credit is due, although Watson has led a game winning "
+            "drive for the Browns six times already this season, accounting "
+            "for each of Cleveland&rsquo;s six wins. Houston&rsquo;s "
+            "offense looked unstoppable until the second half, when Coach "
+            "of the Year candidate Todd Monken whipped his Browns team into "
+            "shape and outplayed the Texans soundly to keep pace in a tough "
+            "AFC North division. For Houston, it&rsquo;s a Murphy&rsquo;s "
+            "Law situation in 2026. This team is just not very good at "
+            "winning games, and although their roster remains one of the "
+            "best in football, the best teams in football actually know how "
+            "to win games. Even more difficult for Texans&rsquo; fans to "
+            "stomach is the fact that QB CJ Stroud is playing the best "
+            "football of his career and would likely garner at least one "
+            "MVP vote if the season ended today.",
+
+            "The savior has returned to Minnesota. I predicted big things "
+            "from QB Kirk Cousins after the news that he had been traded "
+            "back to the Vikings last week, and in one game back in the "
+            "Purple and Gold, he has certainly delivered. Although his "
+            "statline wasn&rsquo;t eye-popping, the impact that serviceable "
+            "quarterbacking has made to this football team is. Minnesota "
+            "went into Lambeau Field and put belt to the rival Packers, "
+            "absolutely dismantling one of the hottest teams in the league "
+            "to the tune of 30-10. A league-average offense, which Cousins "
+            "will likely deliver and then some, turns Minnesota from a "
+            "question mark into a legitimate juggernaut capable of bringing "
+            "the Twin Cities their first-ever Lombardi Trophy.",
+
+            "In a snoozer of an AFC South matchup, the Jaguars beat up on "
+            "the lowly Titans by a final score of 40-23. HC Liam Coen has "
+            "things rocking in Duval, with a record of 19-7 since taking "
+            "over head coaching duties for the Jags. At 7-2, with the rest "
+            "of the teams in their division holding either three or one "
+            "win(s), Jacksonville has locked up the AFC South at the "
+            "halfway mark. This team is really, really, really good. The "
+            "defense is elite, and the additions they made at the deadline "
+            "make that unit much better. The offense is explosive, and QB "
+            "Trevor Lawrence is third in the league in touchdown passes and "
+            "is also likely garnering some MVP consideration. Is it high "
+            "time the Jaguars make their first Super Bowl appearance in "
+            "franchise history? Time will tell, but I wouldn&rsquo;t be the "
+            "one to bet against it.",
+
+            "In another AFC stinker, the Bills beat up on the Jets on the "
+            "road. QB Josh Allen was great in this one, and continues his "
+            "absurd stretch on the ground. Allen currently has 11 rushing "
+            "touchdowns this season, tied for the best number in football. "
+            "Allen plays quarterback! Buffalo improves to 8-1 and like the "
+            "Jaguars, has high hopes for their own first Super Bowl title. "
+            "For the Jets, womp womp. This team is awful, especially "
+            "considering the loss of QB Geno Smith who went down with an "
+            "ankle injury. His status is to-be-determined, and rookie QB "
+            "Cade Klubnik lowers the ceiling of this offense significantly. "
+            "The Jets will finish the season as one of the league&rsquo;s "
+            "worst teams.",
+
+            "And yes, you guessed it, next up is another bad football game. "
+            "Things have finally begun to make sense halfway through the "
+            "year, and good teams are beating bad teams pretty "
+            "consistently. The Chiefs are a good team, and beat up on the "
+            "Falcons, who are a bad team. The arrival of WR Josh Downs "
+            "gives QB Patrick Mahomes II a true gamebreaker, and breathes "
+            "life into a team that has lost some steam down the stretch. "
+            "The Falcons are no longer a mystery, as the play of QB Michael "
+            "Penix Jr. has shown that he is decisively not the answer "
+            "Atlanta&rsquo;s brass thought he was when they selected him in "
+            "the top 10 in 2024. Should&rsquo;ve kept Kirko Chainz.",
+
+            "In our last instance of a terrible team getting blown out by a "
+            "good (?) team, the Rams went down to Glendale and beat the "
+            "Cardinals by four touchdowns. Despite a mess of injuries to "
+            "Los Angeles on both sides of the ball, it appears as McVay "
+            "finally has this team gelling when it counts. After starting "
+            "the year out with a paltry 2-4 record, the Rams have quietly "
+            "won four straight to keep their postseason hopes alive in a "
+            "very difficult division. Things went from bad to worse in "
+            "Arizona, where rookie QB Carson Beck was very bad against the "
+            "Rams&rsquo; defense. Which is to be expected, of course, but I "
+            "think Cardinals fans were expecting more from the mercurial "
+            "former Heisman Trophy candidate. It appears as though Arizona "
+            "will be spending their high first round pick on a quarterback "
+            "in April.",
+
+            "A little further north in the Southwestern desert, the "
+            "Seahawks beat the Raiders 21-13 on Sunday afternoon. Seattle "
+            "QB Drew Lock made his fourth start and got his fourth win, a "
+            "perfect record to go along with zero interceptions thrown in "
+            "those games. It is time for a serious conversation, Seahawks "
+            "fans. Lock simply gives your team the best chance to win right "
+            "now, if for no other reason than he does not throw the ball to "
+            "the other team (as Darnold has a penchant for doing), and he "
+            "forces the ball to WR Jaxon Smith-Njigba. JSN is the best "
+            "player in football, so this is a compliment. Seattle&rsquo;s "
+            "defense had rookie QB Fernando Mendoza in hell during the "
+            "second half, where the Raiders offense gained -17 yards.",
+
+            "If you&rsquo;d like to read about what was Week 10&rsquo;s "
+            "Game of the Week, a high-flying battle between two historic "
+            "rivals, <a href=\"/posts/week-10-49ers-cowboys\">click "
+            "here</a>.",
+
+            "Finally, Sunday night put us to sleep with another one-sided "
+            "affair between the Cincinnati Bengals and the Pittsburgh "
+            "Steelers. Steelers QB Aaron Rodgers will have nightmares about "
+            "this Bengals defense for the rest of the season, as he tied a "
+            "career mark for longest streak without a completion (0/8) to "
+            "start a game. The biggest story of the day was not the "
+            "Cincinnati defense (who was incredible), but it was the "
+            "offense. We can probably call the MVP race now. Bengals QB Joe "
+            "Burrow has accounted for 4+ touchdowns in five straight games "
+            "now, a mark that has not been reached since Peyton Manning did "
+            "it in Indianapolis in 2004 (Manning rightfully won MVP that "
+            "season). Burrow was essentially perfect in this game, and the "
+            "gelling of the defense plus having their two star receivers "
+            "healthy at the same time has vaulted Cincinnati to the top of "
+            "my power rankings for the first time I can remember.",
+
+            "Monday night had everybody fired up and ready to go with one "
+            "of the least palatable primetime games of the season. The 0-8 "
+            "Chargers took on the 4-5 Ravens (who had dropped four straight "
+            "following a stellar start to the year), and actually pulled "
+            "out a win! This game was cruel and unusual punishment for "
+            "anyone who had the misfortune of watching it. Fireworks were "
+            "few and far between in this matchup of two of the "
+            "league&rsquo;s absolute worst teams, and me as a fan hated "
+            "every second of it. QB Jacoby Brissett is not the answer in "
+            "Baltimore, although he did throw for a season high 340 yards. "
+            "Chargers QB Justin Herbert completed 12/18 passes for 129 "
+            "yards, doing just enough to win. No gold medals from me for "
+            "Mr. Herbert tonight, although I&rsquo;m glad the Chargers are "
+            "able to escape their nightmare 2026 adventure with at least "
+            "one W.",
+
+            "Another week in the books, thanks for tagging along with me "
+            "for this recap. I&rsquo;m feeling like the Washington "
+            "Commanders can do anything. We can beat anybody! Who we got "
+            "next week?? Aaaaand fuck. It&rsquo;s the Bengals.",
+        ],
+    ),
+    dict(
+        slug="week-10-49ers-cowboys",
+        kind="Game of the Week",
+        title="San Francisco 46, Dallas 40",
+        author="Adam Long",
+        date="Week 10",
+        teams=("49ers", "cowboys"),
+        records=("8-1", "4-6"),
+        venue="AT&amp;T Stadium, Arlington, Texas",
+        body=[
+            {"img": [("mccaffrey-dallas-run.jpg", "Christian McCaffrey turns upfield with the ball at AT&amp;T Stadium", "45% 42%")]},
+
+            "As an NFL football fan, what is your favorite part of watching "
+            "games? Is it following along to see if your fantasy football "
+            "team is going to win your first game of the season? Is it "
+            "watching some of the best athletes on the planet defying "
+            "physics in performing superhuman feats week in and week out? "
+            "Is it touchdowns? Mine&rsquo;s touchdowns. I like offense. Sue "
+            "me. I&rsquo;ve got a lot of respect for real hard-nosed "
+            "defensive play (this is reflected in my power rankings every "
+            "week if you don&rsquo;t believe me), and I do get a real kick "
+            "out of watching guys like Flores or Spagnuolo put rookie "
+            "quarterbacks into meat grinders. But me? I&rsquo;m a yards "
+            "guy. A real Big XII football guy, through and through. "
+            "Remember that game between Texas Tech Mahomes and Oklahoma "
+            "Mayfield like ten years ago when both QBs combined for like "
+            "50,000 yards in one game? That was awesome. One time the Cougs "
+            "even lost to the UCLA Bruins after they scored 63 points. And "
+            "that was less awesome, but still pretty fun to watch. But this "
+            "is the NFL! Teams don&rsquo;t do stuff like that in this "
+            "league. Total points scored changes from year to year but "
+            "generally hovers between 44-46 per game. That is a far cry "
+            "from the offensive explosions we see weekly in the NCAA.",
+
+            "On Sunday afternoon, the Cowboys and 49ers did not get the "
+            "memo. A 46-40 instant classic, and this one was one of the "
+            "only games of the week that had me glued to my television set. "
+            "I&rsquo;m not going to run through a traditional "
+            "score-by-score recap on this one, because it would take too "
+            "long, but I will give you some of the statlines that might "
+            "make your eyes pop. 49ers QB Brock Purdy threw for 389 yards "
+            "on 22 completions with three touchdown passes. Cowboys QB Dak "
+            "Prescott, not to be outdone, threw for 343 yards on 30 "
+            "completions with five touchdown passes of his own. Three "
+            "different San Francisco players ran for 50+ yards, and WR "
+            "Deebo Samuel had a house call from 70 yards out. In a fun "
+            "flip-flop stat, RB Christian McCaffrey had a 74-yard receiving "
+            "touchdown, as well as a 66 yard receiving touchdown! "
+            "That&rsquo;s three (count em!) 65+ yard tuddies, enough for an "
+            "entire week of Long Touchdown Enjoyers like myself.",
+
+            "The Dallas offense, or the GOTI (Greatest Offense There Is), "
+            "as they like to call themselves, had less explosiveness than "
+            "San Francisco but were no less effective, finally living up to "
+            "their self-aggrandizing moniker. WR George Pickens stole the "
+            "show for the Cowboys. He matched McCaffrey with three "
+            "touchdowns himself to go along with his 145 receiving yards. "
+            "WR CeeDee Lamb, who has been one of the league&rsquo;s best "
+            "players for the last half-decade, had seven catches for 72 "
+            "yards and a gravity-defying score of his own. But enough of "
+            "boring you with stats (unless you live for this shit, as I "
+            "do), let&rsquo;s move on to the other side of the coin.",
+
+            "Both of these defenses were pretty awful on Sunday. In "
+            "Dallas&rsquo; case, their defense was historically so. The "
+            "Cowboys&rsquo; defense allowed 586 yards, the most yards they "
+            "had ever allowed at home in their entire franchise&rsquo;s "
+            "tenure. Ha! This has been one of the worst units in football "
+            "over the last few years, and Sunday was their shit-tinted "
+            "magnum opus. Defensive coordinator Christian Parker needs to "
+            "set sail, but far be it from Jerry to admit malpractice, so "
+            "the Cowboys will likely keep Parker on staff until 2027. "
+            "Dallas falls to 4-6, still alive in one of the league&rsquo;s "
+            "worst divisions, but the walls are closing in.",
+
+            "For San Francisco, you can&rsquo;t really be too worried about "
+            "improving to 8-1. Especially considering that you nearly "
+            "dropped a 50 burger without your best receiver. The defense "
+            "was definitely a problem, specifically down the stretch "
+            "(Dallas scored 21 points in the fourth quarter), and this is "
+            "turning into a worrying trend. A few weeks ago, San Francisco "
+            "had the Washington Commanders beaten and bloodied before "
+            "halftime, but a second-half meltdown almost allowed Washington "
+            "to pull off what would&rsquo;ve been one of the most shocking "
+            "upsets of the season. Kyle Shanahan and Raheem Morris need to "
+            "figure out how to close teams out more effectively but I would "
+            "like to stress the fact that 8-1 is 8-1. The 49ers are the "
+            "best team in the NFC, and it appears as though the road to the "
+            "Super Bowl will run through Santa Clara, California. This is, "
+            "of course, contingent upon intradivisional cannibalization "
+            "within the NFC North, something we have all grown accustomed "
+            "to at this point.",
+
+            "86 points in a game is the most scored all season. Can we get "
+            "to 100? Only time will tell!",
+        ],
+    ),
+    dict(
+        slug="on-the-hill-december-disarray",
+        kind="On the Hill",
+        title="On the Hill",
+        sub="December Disarray",
+        author="Henry Houghton",
+        date="Week 10",
+        body=[
+            {"img": [("indiana-cfp-trophy.jpg", "Indiana players crowd around the College Football Playoff trophy amid falling confetti", "50% 42%")]},
+
+            "Well folks, we&rsquo;ve made it. Think back to those long "
+            "summer months, sweating through the heat and outlasting a "
+            "seemingly endless sports drought. All you could dream of was a "
+            "day when the air turned crisp, the leaves started falling, and "
+            "your favorite team just beat their rival. Ladies (hopefully) "
+            "and gentlemen (mainly), that day is here. Once again, what an "
+            "action-packed weekend of college football. Utah dominated the "
+            "second half in a top-10 win against BYU in the Holy War. Notre "
+            "Dame held down their home turf and took down #1 Miami in a "
+            "statement win. Georgia asserted their dominance against Ole "
+            "Miss and proved why they&rsquo;re the top team in the land. "
+            "Tennessee gave Kentucky a signature Rocky Top experience and "
+            "proved once again why their defense should be taken very "
+            "seriously. Texas marched into Missouri and took care of "
+            "business, adding another impressive win to their resume. And "
+            "saving the best for last, we watched the Alabama Crimson Tide "
+            "travel to Baton Rouge as 6.5 point underdogs and put belt to "
+            "Tiger ass.",
+
+            "## College Football Playoff Rankings",
+
+            "November 10, 2026",
+
+            ["1. Georgia",
+             "2. Utah",
+             "3. Alabama",
+             "4. UCLA",
+             "5. Notre Dame",
+             "6. Texas",
+             "7. Miami",
+             "8. Tennessee",
+             "9. Indiana",
+             "10. BYU",
+             "11. Kentucky",
+             "12. Texas Tech"],
+
+            "On Tuesday night, the CFB Playoff held their weekly rankings "
+            "show and stirred things up a bit more as we drift into the "
+            "thick of the season. Like I said last week, don&rsquo;t take "
+            "these rankings too seriously yet. We have three more weeks of "
+            "madness before those rankings will have any real meaning. What "
+            "I&rsquo;m really worried about is the announcement of the "
+            "playoff being expanded from 12 to 24 teams and the elimination "
+            "of conference championship games starting next year. Anything "
+            "to put more money in ESPN&rsquo;s pocket. I feel like 12 teams "
+            "in the playoff is already too many&hellip; now we&rsquo;re at "
+            "24? I was more than happy with the 4-team playoff format. It "
+            "rewarded the four best teams but also maintained the "
+            "importance of regular season games. Will there be 4-loss teams "
+            "in the new playoff format? You cannot seriously tell me there "
+            "are 24 teams in the country who have an actual shot at winning "
+            "the national championship. Maybe I&rsquo;ll be proven wrong "
+            "with a Cinderella run and a new football version of March "
+            "Madness. December Disarray, if you will?",
+
+            "This week, we have Power 4 coaches taking the podium and "
+            "questioning the point of even having conferences without a "
+            "championship to play for. I completely understand where "
+            "they&rsquo;re coming from. Maybe being independent like Notre "
+            "Dame is the advantage after all? Having the autonomy to "
+            "customize your schedule without conference scheduling "
+            "restrictions sounds pretty ideal. Geographically, these "
+            "conferences don&rsquo;t even make sense anymore. Stanford and "
+            "Cal in the ATLANTIC Coast Conference? The Big Ten has teams "
+            "spread from Oregon to Maryland. It makes no sense. "
+            "Unfortunately, proximity is the least important factor for any "
+            "of these major conferences. The locations of the schools "
+            "don&rsquo;t actually matter. Programs benefit from conference "
+            "membership in a lot of ways other than just being close to "
+            "each other.",
+
+            "For starters, the top ranked team of each Power 4 conference "
+            "gets an automatic bid into the new playoff. Sure, that is a "
+            "pretty nice incentive, but in highly-competitive conferences, "
+            "the majority of teams obviously won&rsquo;t benefit from this. "
+            "What is the point of scheduling a bunch of powerhouse "
+            "in-conference programs if finishing anywhere but first place "
+            "means nothing? You can still get a playoff bid at-large and "
+            "recent rankings suggest that the committee is considering "
+            "strength of schedule. So there is still at least a slight "
+            "incentive to continue playing in conferences by simply being "
+            "associated with other strong programs. Being provided an "
+            "automatic pathway would be great, but I think acquiring one of "
+            "the remaining 19 bids at large (1 automatic bid goes to the "
+            "highest Group of Six Champion) is still very achievable in a "
+            "strong conference.",
+
+            "The next thing to consider (and hardest to escape) is the "
+            "licensing and broadcasting deals that major conferences have "
+            "with major networks. Not only would team viewership rights "
+            "become a complete mess, but schools would also be forced to "
+            "handle scheduling on their own now. Conference headquarters "
+            "and staff provide a sneaky important aspect to everything that "
+            "happens in college athletics. I think schools would much "
+            "rather rely on their conference HQ to handle all of the "
+            "logistics and busy work rather than doing it all on their own. "
+            "It&rsquo;s hard to say at this point. Some schools and "
+            "athletic directors may feel that leaving a conference and "
+            "having the flexibility to schedule their own unique opponents "
+            "would give their team a better chance to play in the "
+            "postseason. Maybe the increase in work for universities is "
+            "worth the trouble? However, the point remains regarding "
+            "television rights and contracts; it is going to take some "
+            "serious navigation for a Power 4 team to transition to "
+            "Independent.",
+
+            "Lastly, it is very important to consider that football is not "
+            "the only college sport and conferences are pretty consistent "
+            "across the board. As much as I&rsquo;d like football to "
+            "dictate all of their decision making, I still really like "
+            "basketball, baseball, soccer, etc. For many schools, their "
+            "basketball teams generate way more wealth than their football "
+            "teams. You can&rsquo;t just screw over the other sports teams "
+            "because the college football landscape negatively impacted "
+            "your football team. Regardless of the uncertainty, major "
+            "conference realignment or even the dissolution of conferences "
+            "is going to be quite the process. I don&rsquo;t think it can "
+            "happen over one off season. With that being said, we just saw "
+            "the legendary Pac-12 go to the grave in a hurry. So maybe it "
+            "can happen overnight&hellip;",
+
+            "We are truly entering uncharted territory; at least in my "
+            "lifetime. I don&rsquo;t know what the future is going to hold, "
+            "but I get the feeling that the drama is just getting started. "
+            "The way coaches are talking about this new playoff and "
+            "conference structure doesn&rsquo;t sound like they are too "
+            "thrilled with the decision. With 24 teams in each postseason "
+            "now, I can see some programs taking an unconventional approach "
+            "in the coming years. I&rsquo;m not exactly sure what "
+            "&ldquo;unconventional&rdquo; is going to look like, but "
+            "I&rsquo;d bet my money on things continuing to change "
+            "dramatically over the next five years.",
+
+            "## Games to Watch: Week 10",
+
+            ["(#2) Utah @ (#23) Arizona",
+             "(#6) Texas @ (#21) LSU",
+             "(#18) USC @ (#9) Indiana",
+             "Missouri @ (#1) Georgia",
+             "(#11) Wake Forest @ (#23) SMU",
+             "Illinois @ (#4) UCLA"],
+        ],
+    ),
+    dict(
+        slug="trade-deadline-2026",
+        kind="Column",
+        title="2026 NFL Trade Deadline",
+        author="Adam Long",
+        date="Week 10",
+        body=[
+            {"img": [("simmons-arms-raised.jpg", "Jeffery Simmons raises both arms to the crowd, seen from behind in his Titans number 98 jersey", "50% 35%")]},
+
+            "Well, it&rsquo;s everyone&rsquo;s favorite time of the year "
+            "again! The midpoint of the NFL season, the trade deadline. "
+            "Endless possibilities awaited us this week, as all 32 teams "
+            "were subject to flipping completely upside down with the "
+            "introduction of a new superstar, or a franchise cornerstone "
+            "hitting the road. Well, not actually. And especially not this "
+            "year. This was one of the sleepiest deadlines in recent "
+            "memory, particularly when looking backwards on last "
+            "season&rsquo;s fireworks. Instead of going through each team "
+            "and determining who was a seller and who was a buyer, "
+            "I&rsquo;ll give you my ten picks for the most impactful trades "
+            "that happened either on Tuesday or in the week or so "
+            "preceding. Without further ado, let&rsquo;s jump in.",
+
+            "## 1. Kirk Cousins, QB. Raiders to Vikings",
+
+            "Undoubtedly the most impactful move of this year&rsquo;s "
+            "deadline, Tuesday saw Vegas shipping off their starting "
+            "quarterback to his former home. This was an absolute home run "
+            "for both teams. The Raiders only had to pay Cousins $650,000, "
+            "and all they got in return was nine weeks of excellent "
+            "quarterbacking, half a season of mentorship to their "
+            "heir-apparent rookie QB Fernando Mendoza, and terrific offense "
+            "week in and week out. Minnesota got a competent player to lead "
+            "their offense, which has been nothing short of pathetic so far "
+            "this season. No one is more excited about Cousins&rsquo; "
+            "return to the Twin Cities than WR Justin Jefferson, who began "
+            "his record-setting career with Kirko under center, and has "
+            "regressed pretty significantly over the last stretch due to "
+            "the Vikings&rsquo; QB carousel. Cousins has been excellent "
+            "this season and considering how good this defense is, "
+            "immediately turns Minnesota into a true Super Bowl contender.",
+
+            "## 2. Jeffery Simmons, DT. Titans to Bears",
+
+            "In what would&rsquo;ve been the biggest home run of the "
+            "deadline if the Cousins move didn&rsquo;t go down, the Bears "
+            "pushed all their chips to the middle of the table in the "
+            "acquisition of all-world defensive stalwart Jeffery Simmons "
+            "from Tennessee. This is a win-win in every aspect, Chicago "
+            "gets one of the best players in football to improve their "
+            "front seven and make a real run at a Super Bowl, and Tennessee "
+            "gets more chances to hit in the draft. Simmons was traded for "
+            "TWO (!) first-round selections, a price tag warranted by his "
+            "elite play. He has already been excellent in two games with "
+            "Chicago, and will assist the Bears deep into the playoffs this "
+            "season and in years beyond.",
+
+            "## 3. JJ McCarthy, QB. Vikings to Giants",
+
+            "Huh? Nine? Number three on this list? Yep, I know, I&rsquo;m "
+            "as surprised as you are. Nine (who shall furthermore be "
+            "referred to as Eighteen), has been excellent since getting "
+            "traded to the Big Apple a few weeks ago in relief of Jameis "
+            "Winston. The Giants will need to have a serious conversation "
+            "in the offseason if McCarthy can continue his excellent play "
+            "through the season in New York. The Giants are on a collision "
+            "course with the playoffs, and a lot of their hot start can be "
+            "attributed to the success Eighteen has had through the air "
+            "targeting WR Malik Nabers and TE Isaiah Likely. For Minnesota, "
+            "no harm, no foul here. A draft pick is better than having "
+            "McCarthy in your locker room specifically.",
+
+            "## 4. Jessie Bates III, S. Falcons to Jaguars",
+
+            "Although relatively quiet this season outside of one "
+            "jaw-dropping interception a few weeks back, Bates remains one "
+            "of the league&rsquo;s best defensive backs. The three-time All "
+            "Pro safety makes the move to Jacksonville, who were big time "
+            "buyers at the deadline and appear to be making a serious Super "
+            "Bowl push themselves. The Jaguars have the fifth-best rushing "
+            "defense in football, and bolstering their secondary with a "
+            "veteran superstar like Bates will only help move this "
+            "franchise towards their first Lombardi. Atlanta, one of the "
+            "most confounding teams so far this season, get a decent grade "
+            "on this one, as they sent Bates down I-95 for a second and a "
+            "fifth round selection.",
+
+            "## 5. Josh Downs, WR. Colts to Chiefs",
+
+            "Sweet relief for Chiefs Kingdom. After the injury to WR Tyquan "
+            "Thornton, it appeared as though Kansas City was set to throw "
+            "away another year of Hall of Fame QB Pat Mahomes II&rsquo;s "
+            "prime. Instead, Brett Veach took a swing on one of the "
+            "league&rsquo;s more underrated wide receivers in the "
+            "acquisition of Indianapolis speedster Josh Downs. Downs "
+            "immediately establishes himself as a WR #1 for Mahomes, and "
+            "will help keep this offense two-dimensional as they look to "
+            "return to the top of the mountain. I don&rsquo;t love this "
+            "trade for the Colts, as they shipped off one of their best "
+            "young players amidst their exodus of aging stars.",
+
+            "## 6. Quenton Nelson, OL. Colts to Seahawks",
+
+            "Continuing with the Colts, Indy sent future Hall of Fame guard "
+            "Quenton Nelson to the Pacific Northwest in exchange for a "
+            "third and a fifth round pick. This one is a fleece any way you "
+            "slice it. The Seahawks get one of the league&rsquo;s best "
+            "offensive linemen for peanuts, and although Nelson is on the "
+            "wrong side of 30, he will likely retain that designation for "
+            "at least the next half decade. Nelson immediately steps in as "
+            "a top-tier starter for an offense with enough firepower to "
+            "make another run, but one that just needs to establish some "
+            "semblance of consistency. Nelson is exactly that stabilizing "
+            "force for Seattle, and will provide excellent mentorship to "
+            "the Seahawks&rsquo; young-yet-talented offensive line.",
+
+            "## 7. Joey Porter Jr., CB. Steelers to Cowboys",
+
+            "The Cowboys took another swing on a premier defender ahead of "
+            "this year&rsquo;s trade deadline, acquiring one of the "
+            "league&rsquo;s most underrated cornerbacks in Joey Porter Jr. "
+            "This is a fantastic trade for Jerry Jones (I&rsquo;ve never "
+            "written that before), as Porter immediately steps in as a "
+            "starter for one of the most beleaguered units in football. "
+            "Back injury notwithstanding, JPJ will greatly help improve a "
+            "sinking defense in the run fit and in the secondary. In four "
+            "games with Dallas, Porter has allowed two receptions for ten "
+            "yards on nine targets. Too bad they can&rsquo;t clone him to "
+            "help out with the other half of the field, where CB DaRon "
+            "Bland has been barbecue chicken this year.",
+
+            "## 8. Jacoby Brissett, QB. Cardinals to Ravens",
+
+            "The Ravens do not appear to be waving the white flag just yet. "
+            "The acquisition of Brissett provides a stabilizing force to an "
+            "offense in desperate need, an offense who has trotted out "
+            "rookie QB Joe Fagnano for most of the last two games to "
+            "disastrous results. Baltimore is in a free-fall, but Brissett "
+            "is competent enough to get this team a handful of wins in a "
+            "tough division. All he really needs to do is get the ball to "
+            "WR Zay Flowers and the Ravens should have a pretty good shot "
+            "to get things back on track. For Arizona, hindsight is 20/20. "
+            "Immediately after finalizing the move that sent Jacoby to "
+            "Maryland, QB Gardner Minshew II injured his elbow and was "
+            "placed on season-ending IR. It is now the Carson Beck show in "
+            "Glendale.",
+
+            "## 9. DeForest Buckner, DT. Colts to 49ers",
+
+            "Hey, it&rsquo;s the Colts again! Sensing a theme here? "
+            "Indianapolis sent Buckner back to San Francisco in exchange "
+            "for a fourth round pick. I&rsquo;m pretty happy with this one "
+            "for both sides, as Indy sent an aging (but effective) run "
+            "stopping tackle with top-end speed to a non-conference "
+            "opponent for draft capital. The Niners get back one of their "
+            "own, who will help steer this defense to championship "
+            "contention. Buckner is still a very good player, and provides "
+            "necessary depth for a team more impacted by injury over the "
+            "last few seasons than any other.",
+
+            "## 10. Jordan Davis, DT. Eagles to Jaguars",
+
+            "Among other defensive linemen the Jaguars acquired before the "
+            "deadline, Davis is certainly the headliner. Although "
+            "experiencing a bit of a down year (along with the rest of the "
+            "Philadelphia defense), Davis is one of the most fearsome "
+            "run-stuffers among all defensive interiors. A behemoth of a "
+            "human being, Davis stands at 6&rsquo;6&rdquo; and weighs in at "
+            "just over 330 lbs. He will further raise the ceiling for one "
+            "of the best defenses in football. For Philadelphia, I "
+            "don&rsquo;t want to be too quick to pan Howie Roseman for "
+            "trading away a great young player, as I know that Howie is "
+            "probably the best GM in the business. I was expecting more of "
+            "a fire sale though, as Philadelphia is in desperate need of "
+            "new faces at most positions in order to help the dumpster fire "
+            "that is 2026.",
+
+            "So there you go! Again, not a ton of fireworks this year, but "
+            "some very impactful deals nonetheless. Who do we think will "
+            "make the biggest impact down the line for his new team? My "
+            "vote is Cousins, but I could see any of these 10 players "
+            "making a huge difference as the season winds down.",
+        ],
+    ),
+    dict(
+        slug="rookie-radar-arvell-reese",
+        kind="Rookie Radar",
+        title="Arvell Reese, LB, New York Giants",
+        author="Noah Labao",
+        date="Week 9",
+        team="giants",
+        body=[
+            {"img": [("reese-sack-eagles.jpg", "Arvell Reese wraps up an Eagles ball carrier in Philadelphia", "50% 33%")]},
+
+            "Big Blue&rsquo;s No. 5 overall pick was unblockable all "
+            "afternoon, finishing with 12 tackles (10 solo), three sacks, "
+            "three tackles for loss, three quarterback hits and a forced "
+            "fumble. The strip-sack was the play everyone will remember. "
+            "Philadelphia had just recovered a muffed punt, and Reese gave "
+            "the ball right back. New York sacked Joe Milton seven times in "
+            "a 19-11 win, and Reese was the main reason the Eagles had no "
+            "way to slow down the pass rush. He&rsquo;s just the fifth "
+            "Giant ever to record three sacks against the Eagles in "
+            "Philadelphia.",
+
+            "## College Bio: Ohio State Buckeyes (2023 to 2025)",
+
+            "Reese&rsquo;s college career started slowly, plagued by a "
+            "combo of injuries and drowning via positional depth. A "
+            "concussion limited him to six games as a freshman in 2023, and "
+            "he didn&rsquo;t record a stat. He was part of the 2024 "
+            "national championship team, then broke out completely in 2025 "
+            "with 69 tackles and 6.5 sacks. That season made him a "
+            "consensus All-American and the Big Ten Linebacker of the Year. "
+            "His academics improved just as much: he went from a 0.4 GPA "
+            "early in high school to a 3.7 in college and was a two-time "
+            "Ohio State Scholar-Athlete.",
+
+            "## High School Recruiting Profile: Glenville HS (Cleveland, "
+            "OH)",
+
+            "Glenville is one of the best pipelines to Ohio State, and "
+            "Reese was the 24th player legendary coach Ted Ginn Sr. has "
+            "sent to Columbus since 2002. He was a four-star recruit, the "
+            "18th-ranked linebacker in the 2023 class and one of the top "
+            "five prospects in Ohio. He won a state championship, playing "
+            "on a defense that didn&rsquo;t allow a point in six games that "
+            "title season, and was named a Division IV Defensive Player of "
+            "the Year.",
+
+            "At 6-foot-4 and 243 pounds, he has the size of an edge rusher "
+            "and the range of an off-ball linebacker, and that combination "
+            "is what makes him so hard to plan for.",
+
+            "## Scheme Fit: Why He Works in New York",
+
+            "Most rookie linebackers have one job. As a Harbaugh rookie "
+            "though, your given title is only the beginning, as John and "
+            "staff rotate him between inside linebacker and edge rusher "
+            "depending on the matchup. That flexibility has been there from "
+            "the start. He led the NFL in solo tackles through four weeks "
+            "and won Rookie of the Week in Week 4. Against Philadelphia, "
+            "the Giants leaned on him as a pass rusher, and he showed he "
+            "can win off the edge as well as he fills gaps. An offense "
+            "can&rsquo;t account for him the same way two plays in a row, "
+            "and that&rsquo;s why he&rsquo;s being talked about as the "
+            "Defensive Rookie of the Year favorite.",
+
+            "## Similarity Comp: Micah Parsons",
+
+            "The obvious comparison is Micah Parsons, and for once the "
+            "obvious one is right. Parsons came into the league as a big, "
+            "fast off-ball linebacker, and Dallas quickly found that his "
+            "best position was wherever the quarterback was. Reese is "
+            "following the same path. He&rsquo;s a top-five pick with the "
+            "size to rush the passer and the speed to cover ground in "
+            "space, and he&rsquo;s already showing up in the backfield more "
+            "often as the season goes on. If New York keeps moving him "
+            "around, Parsons-level production is a realistic goal.",
+
+            "## On The Radar",
+
+            "Three more rookies who stood out in Week 9:",
+
+            ["David Bailey, EDGE, New York Jets &mdash; Week 9: nine "
+            "tackles, two sacks, three tackles for loss and two forced "
+            "fumbles against Kansas City, with a 90.0 PFF pass-rush grade. "
+            "His 7.5 sacks lead all rookies.",
+             "Caleb Downs, S, Dallas Cowboys &mdash; Week 9: an interception "
+            "and a pass breakup, good enough for PFF&rsquo;s Rookie of the "
+            "Week honors.",
+             "Jaden Dugger, LB, San Francisco 49ers &mdash; Week 9: earned a "
+            "Pepsi Rookie of the Week nomination alongside Bailey, Reese "
+            "and Downs."],
+        ],
+    ),
+    dict(
+        slug="rookie-radar-emmett-johnson",
+        kind="Rookie Radar",
+        title="Emmett Johnson, RB, Kansas City Chiefs",
+        author="Noah Labao",
+        date="Week 8",
+        team="chiefs",
+        body=[
+            {"img": [("johnson-td-denver.jpg", "Emmett Johnson breaks into the open field against Denver", "45% 45%")]},
+
+            "Emmett Johnson turned one carry into 15 yards and caught all "
+            "five of his targets for 128 more, including a 73-yard "
+            "touchdown from Patrick Mahomes, the first score of his career "
+            "against Bo Nix and Co. His 143 scrimmage yards were the "
+            "third-most by any rookie this season. Kansas City lost 28-24, "
+            "but Mahomes said afterward that the offense is going to need "
+            "more of what Johnson showed, and the Chiefs faithful will "
+            "surely agree.",
+
+            "## College Bio: Nebraska Cornhuskers (2022 to 2025)",
+
+            "Johnson&rsquo;s final season in Lincoln was the best by a "
+            "Husker back in a decade. He ran for a Big Ten-leading 1,451 "
+            "yards and 12 touchdowns in 2025, the program&rsquo;s first "
+            "1,000-yard rusher since 2018 and its biggest total since Ameer "
+            "Abdullah in 2014. He was named the Big Ten&rsquo;s running "
+            "back of the year. He also caught 46 passes for 370 yards, "
+            "which pushed him to 1,821 all-purpose yards, second among "
+            "running backs nationally. That receiving work is exactly what "
+            "showed up against Denver.",
+
+            "## High School Recruiting Profile: Academy of Holy Angels "
+            "(Richfield, MN)",
+
+            "Minnesota isn&rsquo;t a running back factory, which may "
+            "explain why Johnson slipped through. As a senior at Holy "
+            "Angels he carried 326 times for 2,484 yards and 42 touchdowns, "
+            "numbers that would have drawn far more attention in Texas or "
+            "Florida. Nebraska took him, and he spent three seasons earning "
+            "his way to a starring role before his senior breakout.",
+
+            "He measured 5-foot-10 and about 202 pounds at the combine with "
+            "a 4.56 forty. He isn&rsquo;t a burner, but his 77th-percentile "
+            "hands for the position tell you where his value lies.",
+
+            "## Scheme Fit: Why He Works in Kansas City",
+
+            "Andy Reid has always found a role for a running back who can "
+            "catch, and Johnson fits the mold. His one carry in Week 8 "
+            "matters less than his five targets, because the Chiefs used "
+            "him as a receiver out of the backfield and he made Denver pay "
+            "for leaving him uncovered. With Mahomes looking for someone he "
+            "trusts underneath, Johnson&rsquo;s routes and hands give him a "
+            "path to steady snaps even if he never becomes the lead runner. "
+            "Offensive coordinator Eric Bieniemy has already talked "
+            "publicly about getting him more opportunities.",
+
+            "## Similarity Comp: James White",
+
+            "Akin to Super Bowl 51 hero James White, Johnson was a Day 3 "
+            "back out of the Big Ten who made his name catching passes "
+            "rather than piling up carries, and White went on to become one "
+            "of Tom Brady&rsquo;s most trusted targets on third down. Like "
+            "White, Johnson isn&rsquo;t built to carry the ball 20 times a "
+            "game, but he runs good routes, catches cleanly and turns short "
+            "passes into first downs. White&rsquo;s best moments came in "
+            "big games, and if Johnson keeps earning Mahomes&rsquo;s trust, "
+            "he could have the same kind of role.",
+
+            "## On The Radar",
+
+            "Three more rookies who made noise in Week 8:",
+
+            ["Jonah Coleman, RB, Denver Broncos &mdash; Week 8: a 104-yard "
+            "game and a fourth-quarter touchdown in the win over Kansas "
+            "City, earning a Rookie of the Week nomination.",
+             "Kevin Coleman Jr., WR &mdash; Week 8: caught all three of his "
+            "targets for 46 yards and scored the only receiving touchdown "
+            "by a rookie wideout that Sunday.",
+             "Rueben Bain Jr., EDGE, Tampa Bay Buccaneers &mdash; Week 8: "
+            "two pressures and three positively graded run stops as Tampa "
+            "Bay posted a shutout."],
+        ],
+    ),
+    dict(
+        slug="state-of-the-football-week-9",
+        kind="State of the Football",
+        title="State of the Football",
+        sub="Week 9",
+        author="Adam Long",
+        date="Week 9",
+        body=[
+            {"img": [("chargers-bag-head.jpg", "A Chargers fan watches from the stands with a paper bag over his head reading &ldquo;0-8? Who&rsquo;s got it better than us?&rdquo;", "55% 45%")]},
+
+            "Another week, another stinging disappointment for my "
+            "Washington Commanders. I believe I am nearing the end of my "
+            "rope. I hope you all forgive me if I have less to say or seem "
+            "less chipper than usual, cheering for this pathetic excuse of "
+            "a team is making me actively hate football. So, if your club "
+            "is doing well, or got a win this weekend, good for you! Must "
+            "be nice. If your team, like mine, also sucks, then perhaps you "
+            "will take solace in commiseration. Let&rsquo;s dive into all "
+            "of the games from this past weekend.",
+
+            "Thursday night was kicked off with a real headlining contest "
+            "between the Super Bowl-hopeful Jaguars and the reeling Ravens. "
+            "Due to injuries to both (!) of their quarterbacks, Baltimore "
+            "was forced to start rookie signal caller Joe Fagnano. He "
+            "played poorly, which was to be expected, but the 33-10 loss is "
+            "not on his shoulders. Injuries have certainly held this team "
+            "back from contention, but you can&rsquo;t blame a four-game "
+            "losing skid entirely on the injury report. Minter needs to "
+            "find an identity for his team and fast, as the AFC North is "
+            "slipping further and further away every week. The addition of "
+            "QB Jacoby Brissett should likely buoy the ship and keep "
+            "Minter&rsquo;s first-year seat cool, even if the losses "
+            "continue to pile up.",
+
+            "The NFL made its annual pilgrimage to Madrid this past Sunday, "
+            "as the Spanish city played host to the red-hot Cincinnati "
+            "Bengals and the very forgettable Atlanta Falcons. Cincy QB Joe "
+            "Burrow continued his MVP campaign, throwing for three more "
+            "touchdown passes to extend his lead over the rest of the "
+            "league. Cincinnati&rsquo;s receiving duo of Higgins &amp; "
+            "Chase continued to excel, as both receivers scored and "
+            "Ja&rsquo;Marr got loose for 10 grabs and 155 yards. For "
+            "Atlanta, this team is still a mystery to me. I&rsquo;m pretty "
+            "confidently able to say that they are not good, but how bad "
+            "they are is hard to discern. QB Michael Penix Jr. again looks "
+            "to be regressing, but if RB Bijan Robinson can continue his "
+            "OPOTY candidacy this team always has a chance to steal a W.",
+
+            "In Louisiana, QB Shedeur Sanders took over the Browns&rsquo; "
+            "offense from Deshaun Watson who missed Week 9 due to "
+            "concussion protocol. (Lol). Despite Sanders not turning the "
+            "ball over and actually playing pretty serviceably in his "
+            "stead, the Saints were able to get the victory to finally earn "
+            "a much needed win and stay afloat in the NFC South. QB Tyler "
+            "Shough, who has cooled off significantly following a very "
+            "impressive start to the year, was able to find TE Juwan "
+            "Johnson on a flag route in the end zone to put NOLA ahead in "
+            "overtime. Although Sanders drove his team down the field (TE "
+            "Harold Fannin Jr. scored on one of the best individual efforts "
+            "of the year), Cleveland was unable to convert on what "
+            "would&rsquo;ve been the game-winning 2-pt conversion try. To "
+            "quote JuJu Smith-Schuster, &ldquo;The Browns is the "
+            "Browns.&rdquo;",
+
+            "The &ldquo;football game&rdquo;, if you could even call it "
+            "that, between the Chiefs and the Jets went down Sunday at "
+            "Arrowhead. Chief QB Patrick Mahomes II bounced back from a "
+            "rough showing against the defending champs last week in "
+            "resounding fashion, even fighting through what looked like a "
+            "really gnarly elbow injury. KC was able to get their bellcow, "
+            "RB Kenneth Walker III, back on track, who had a very nice "
+            "showing himself to the tune of 100+ yards and three (!) "
+            "touchdowns from scrimmage. The Chiefs should remain optimistic "
+            "about their postseason chances in a division that looks "
+            "cuddlier than initially advertised.",
+
+            "In Charlotte, Bryce Young and his Carolina Panthers played "
+            "host to the visiting Denver Broncos in a rematch of Super Bowl "
+            "50 (which I found out to be the only Super Bowl not to be "
+            "notated with Roman numerals, as Super Bowl L would&rsquo;ve "
+            "looked strange in marketing materials. That&rsquo;s our "
+            "research difference!) Denver looked firmly in control until "
+            "Young stormed back, bringing Carolina within one score late in "
+            "the game before falling short. Bryce bounced back from a few "
+            "less than stellar weeks with a respectable offensive output in "
+            "this one, especially considering his patchwork offensive line. "
+            "On the flipside, not a lot for you here, Denver faithful. Good "
+            "teams get wins, no matter how it looks. The Broncos are a "
+            "legitimate contender.",
+
+            "Despite my poor mood on this Miserable Monday, something that "
+            "did brighten my spirits this past weekend was the continued "
+            "implosion of the Dallas Cowboys. Now I know the Cowboys got a "
+            "win over the vaunted Indianapolis Colts (lol), but man, being "
+            "a Cowboys fan might be the worst football fate imaginable. "
+            "Every year you&rsquo;ve got hope, big dreams of returning to "
+            "the glory of the &rsquo;90s. And every year, the Football Gods "
+            "crush all of that good will in increasingly hilarious fashion. "
+            "Dallas is better than their 4-5 record on paper, but football "
+            "is played on grass (or turf, because Jerry is too much of a "
+            "stingy bastard to care about player safety). Barely eking out "
+            "a win against a cellar-dwelling Colts team that has entirely "
+            "moved on to 2027 is funny, we can all admit it!",
+
+            "Not sure what I did to deserve having to watch the "
+            "Eagles/Giants game, but man, that was a rough few hours. The "
+            "Eagles only escape the dreaded #32 spot in my power rankings "
+            "because the Chargers exist. That&rsquo;s very pleasing for me "
+            "to be able to say. Similarly to the Ravens, the Eagles have "
+            "been completely decimated by injuries, but this does not "
+            "completely absolve HC Nick Sirianni of all wrongdoing. The "
+            "product on the field would be untenable in any market, but "
+            "when you think about Philadelphia&rsquo;s fanbase, I&rsquo;m "
+            "surprised Sirianni is still alive. 2-15 is not out of the "
+            "question for the Birds. For the Giants, this team will almost "
+            "certainly win their division and make the playoffs, if for no "
+            "other reason than their competition being terrible. This is a "
+            "well-coached team with a really nasty defense, and that "
+            "generally bodes well for teams as we wade into these colder "
+            "winter waters.",
+
+            "I guess there was a game in the nation&rsquo;s capital on "
+            "Sunday, but does anyone actually want me to talk about that? I "
+            "sure as hell don&rsquo;t. Can we just skip it? Here&rsquo;s my "
+            "analysis: the Commanders are a bad football team. An "
+            "average-at-best roster held hostage by terrible coaching week "
+            "in and week out. The Rams are an average football team, held "
+            "together by the power of their superstars (see WR Puka Nacua "
+            "and DE Myles Garrett) and not much else. They will likely miss "
+            "the playoffs as well. Next!",
+
+            "The Detroit Lions beat the Miami Dolphins to improve to 6-2, "
+            "behind a stellar performance from their much-maligned defense. "
+            "This defense has absolutely flipped a switch in the last month "
+            "to become one of the league&rsquo;s best units after the "
+            "worst-case-scenario they had going on in September. RB Jahmyr "
+            "Gibbs is an OPOTY frontrunner, and QB Jared Goff continues to "
+            "fly under the radar as one of the most underrated and "
+            "effective players in the NFL. DE Aidan Hutchinson is on a "
+            "tear, and leads the entire league in pressures through nine "
+            "weeks (50). Whichever team can emerge from the gauntlet that "
+            "is the NFC North will be the Super Bowl favorite, and I think "
+            "right now it&rsquo;s a four-way coin flip. Well, maybe a "
+            "three-way coin flip. Sorry, Vikings.",
+
+            "A really fun day for Texans fans. This defense played like "
+            "they should, and QB CJ Stroud built on a dark horse MVP "
+            "argument. Five touchdowns and 400+ passing yards for their "
+            "captain, who picked apart the floundering Los Angeles defense "
+            "with ruthless efficiency. Stroud simply had all the answers "
+            "for Chris O&rsquo;Leary&rsquo;s test on Sunday. Houston "
+            "improves to 3-5, not out of the hunt yet by any means, "
+            "especially if this defense can continue to gel. DE Will "
+            "Anderson Jr. leads the league in sacks, and is also my "
+            "midseason pick for Defensive Player of the Year. Chargers "
+            "fans, I won&rsquo;t kick you while you&rsquo;re down. Nothing "
+            "else to say about this team that I haven&rsquo;t said already. "
+            "0-8 is 0-8.",
+
+            "The Dark Side reminded the league that they were still among "
+            "the best defenses in football, keeping Arizona QB Gardner "
+            "Minshew and the Cardinal offense in hell all Sunday. The "
+            "Seahawks were on cruise control, delivering a decisive victory "
+            "for their rabid fanbase and keeping hopes alive in the Emerald "
+            "City. Hawks fans would likely appreciate more points than 17, "
+            "but considering that they started a backup quarterback and "
+            "still won by double digits, that&rsquo;s probably comfortable "
+            "enough. I still think this division is up in the air, it just "
+            "depends on what version of this team we get for the rest of "
+            "the year. When they&rsquo;re on, they&rsquo;re borderline "
+            "unbeatable and look like one of the dominant teams we&rsquo;ve "
+            "seen in the last decade or so. But they&rsquo;re not that team "
+            "all the time, so it&rsquo;s up to HC Mike Macdonald to get his "
+            "squad to start stringing together some W&rsquo;s down the "
+            "stretch.",
+
+            "Staying with the NFC West, the San Francisco 49ers punched the "
+            "Raiders in the face off the jump, and did not take their foot "
+            "off the gas all day. Although Vegas had TE Brock Bowers "
+            "proving he is the best tight end in the league (Sorry Trey "
+            "McBride), this one was all Niners from wire to wire. QB Brock "
+            "Purdy continues to excel off-schedule, and RB Christian "
+            "McCaffrey is flying under the radar relative to his output. "
+            "San Francisco is certainly still a contender, even if they "
+            "feel less dominant than they did before the loss of WR Mike "
+            "Evans.",
+
+            "A lot of points scored in the contest between the Packers and "
+            "Patriots. Big day for the over. Green Bay rolled to victory "
+            "due to another offensive explosion from QB Jordan Love, and "
+            "the opportunistic Packer defense intercepting New England QB "
+            "Drake Maye thrice in the first half. This team looks so good "
+            "when they are playing up to their full potential, I think all "
+            "football fans would agree with me that there are few sights as "
+            "beautiful to behold on the gridiron than Love letting one rip "
+            "deep. And he sure does do that a lot. Why wouldn&rsquo;t he? "
+            "He has one of the best pass-catching tandems in the league "
+            "with WR Christian Watson and WR Matthew Golden, who are third "
+            "and fourth in total receiving yards this year respectively. "
+            "Imagine if they could catch!",
+
+            "For Sunday Night Football, we go to your local high school "
+            "cafeteria. A bona fide food fight in this one, where Tampa Bay "
+            "QB Baker Mayfield and Chicago QB Caleb Williams combined for "
+            "an eye-popping six interceptions. Williams threw four picks "
+            "himself, and was genuinely terrible after a very effective "
+            "first quarter. Luckily for Mr. Williams, the Bears are a very "
+            "good and very dangerous football team. Well coached teams will "
+            "beat poorly coached teams more often than not, and Tampa HC "
+            "Todd Bowles has been over his skis all season. Despite two "
+            "interceptions (including a pick-six that essentially won the "
+            "game for Chicago), I&rsquo;ll maintain Mayfield&rsquo;s "
+            "innocence in this one. It&rsquo;s hard to throw a football "
+            "with a still-kind-of-broken right thumb. Chicago improves to "
+            "7-2, and Tampa Bay falls to 3-6, tied for the most wins in "
+            "their division.",
+
+            "Finally, a Monday Night brawl between the league&rsquo;s best "
+            "offense (Buffalo) and the league&rsquo;s best defense "
+            "(Minnesota) in Minneapolis. A snoozefest through and through, "
+            "as QB Josh Allen and the Bills were finally able to break "
+            "through the Vikings&rsquo; steel curtain in the second half, "
+            "powered by three turnovers from embattled Minnesota QB Carson "
+            "Wentz. Simply put, Wentz had one of the most baffling games "
+            "possible, with bad decision after bad decision. He could not "
+            "stop throwing the ball to the defense. Minnesota&rsquo;s "
+            "defense performed admirably against the league&rsquo;s top "
+            "scoring unit, but the loss was ultimately attributable to the "
+            "complete lack of assistance from the Viking offense. Minnesota "
+            "now has two straight losses after winning six straight to open "
+            "the season, and now starts an intra-divisional gauntlet. "
+            "Buffalo cements their status at the very apex of the National "
+            "Football League, coming in at #1 in my power rankings for a "
+            "third straight week.",
+
+            "Alright everyone, thanks for bearing with me through another "
+            "tough week. Hopefully next week we get a little more "
+            "excitement from the slate, as this one has honestly been a bit "
+            "of a sleepy one. I just looked at the Week 10 schedule&hellip; "
+            "and it doesn&rsquo;t look great.",
+        ],
+    ),
+    dict(
+        slug="bake-or-shake-week-9",
+        kind="Bake or Shake",
+        title="Bake or Shake",
+        sub="So Close, Yet So Far&hellip;",
+        author="Nate Kjormoe",
+        date="Week 9",
+        team="buccaneers",
+        body=[
+            {"img": [("mayfield-week-9.jpg", "Baker Mayfield throwing in a white Tampa Bay jersey against Chicago", "55% 40%")]},
+
+            "## So Close, Yet So Far&hellip;",
+
+            "Well, my friends, I correctly predicted the final score of the "
+            "Buccaneers-Bears game. 27-24. Unfortunately, it appears the "
+            "football gods misunderstood which team was supposed to score "
+            "27.",
+
+            "Hell, I even got the 4th-quarter comeback part right&hellip; "
+            "well almost.",
+
+            "Now, I&rsquo;ll be the first to admit, it&rsquo;s getting "
+            "increasingly difficult to write this damn column. I&rsquo;m "
+            "having to get pretty creative with my BAKES these days. Last "
+            "week, I wrote an entire article defending a quarterback who "
+            "didn&rsquo;t complete a single pass. I&rsquo;m starting to run "
+            "out of material here, Baker. Help a brother out!",
+
+            "Unfortunately, my guy didn&rsquo;t do me many favors against "
+            "Chicago either.",
+
+            "Baker finished the game with 18 completions on 32 attempts, "
+            "243 passing yards, 0 touchdowns, 2 interceptions, and a passer "
+            "rating of 54.6.",
+
+            "Honestly, it has been hard finding the motivation to write "
+            "this week 9 BAKE OR SHAKE. I really had high hopes for Baker "
+            "coming into this game. Especially as a Hawks fan, I was hoping "
+            "Baker could exact a little revenge for me. But that "
+            "wasn&rsquo;t the case.",
+
+            "Now, there were certainly flashes of the Baker we all know and "
+            "love. A beautiful display of playmaking ability on a 44-yard "
+            "completion to Kenny Gainwell, a 58-yard bomb to Tez Johnson, "
+            "and a successful two-point conversion that Baker ran in "
+            "himself to tie the game with 2:51 remaining. And as he made "
+            "that play, I was grinning ear to ear and flying high thinking "
+            "my prediction was coming true in real time.",
+
+            "Then I fell back to fucking earth. Like Icarus my friends, I "
+            "too flew too close to the sun. But for a brief moment, I "
+            "looked like a fucking prophet.",
+
+            "As much as I&rsquo;d love to blame the defense for allowing "
+            "the game-winning field goal, those boys forced FIVE turnovers. "
+            "One of which Baker followed up with a 67-yard touchdown pass "
+            "to Jaylon Johnson.",
+
+            "One small problem. Jaylon Johnson plays for the fucking Bears.",
+
+            "As much as I appreciate Baker&rsquo;s ability to overcome "
+            "adversity, I&rsquo;d prefer he stop creating his own.",
+
+            "Listen, I love the man. But when your defense hands you five "
+            "additional possessions, you&rsquo;ve got to capitalize. Two "
+            "interceptions, zero passing touchdowns, and a loss in a very "
+            "winnable football game.",
+
+            "Even I can&rsquo;t turn this molehill into a mountain.",
+
+            "That&rsquo;s a SHAKE.",
+
+            "<em>Ya boi, Nathanael Alan Kjormoe</em>",
+
+            "<em>Ed. Note: Coming off the bye week, I&rsquo;m begging for a "
+            "legitimate BAKE against Detroit. No technicalities, no history "
+            "lessons, no 1,500-word articles about a fucking block. Just "
+            "give me some good quarterback play. However, Baker is "
+            "currently listed as questionable, so there is a chance he "
+            "doesn&rsquo;t even play. Again&hellip;</em>",
+
+            "<em>Please, Baker. For the sake of my Sunday afternoons, my "
+            "career as a writer, and all THAT IS FUCKING HOLY. Give me a "
+            "real BAKE I can write about.</em>",
+        ],
+    ),
+    dict(
+        slug="bake-or-shake-week-8",
+        kind="Bake or Shake",
+        title="Bake or Shake",
+        sub="The Good, the Bad and the Ugly",
+        author="Nate Kjormoe",
+        date="Week 8",
+        team="buccaneers",
+        body=[
+            {"img": [("nate-griddle.jpg", "Nate Kjormoe working a griddle in a creamsicle Mayfield number 6 jersey", "50% 48%")]},
+
+            "## The Good, the Bad and the Ugly",
+
+            "Sounds like a great intro, right? I thought so. Only one "
+            "problem. There wasn&rsquo;t a good, there wasn&rsquo;t a bad, "
+            "hell, there wasn&rsquo;t even an ugly. There really "
+            "wasn&rsquo;t anything to speak of in this Week 8 performance "
+            "from Baker Mayfield. Probably because my guy only threw 3 "
+            "passes the whole game.",
+
+            "Yes, you heard me, 3 passing attempts, the whole damn game!",
+
+            "Now, if you don&rsquo;t follow football or watch every slate "
+            "like I do, you&rsquo;d probably think this was a disastrous "
+            "SHAKE by Baker, and the Bucs lost in an embarrassing fashion.",
+
+            "I mean, if you don&rsquo;t watch football, why the hell are "
+            "you reading this? I appreciate the support regardless, but I "
+            "digress.",
+
+            "What may surprise you is this isn&rsquo;t a SHAKE! Now, is it "
+            "a BAKE? That is the question at hand. With a stat line of 0/3 "
+            "completions, 0 passing yards, 0 touchdowns, 4 rushing attempts "
+            "for 14 yards, and a passer rating of 39.6, this certainly "
+            "couldn&rsquo;t be a BAKE&hellip; Well, if I was able to turn "
+            "that molehill in my backyard into a mountain the other day, I "
+            "can definitely turn this stat line into a BAKE!",
+
+            "Just give me a second and let me explain.",
+
+            "For starters, let&rsquo;s set the stage. In Tampa on Sunday, "
+            "November 1st, at 1 PM, there was a little thing we in the "
+            "business like to call&hellip; rain. Now, this wasn&rsquo;t "
+            "your typical Florida afternoon rain shower. This was a "
+            "genuinely miserable day as far as weather is concerned. Tampa "
+            "experienced 30 times its normal daily rainfall with wind "
+            "speeds up to 25 mph. A true biblical fucking downpour. The "
+            "field was muddy, the rain was pouring, and the playing "
+            "conditions were abysmal.",
+
+            "Two quarterbacks, same weather, and two very different "
+            "outcomes. We&rsquo;ve already mentioned Baker&rsquo;s stat "
+            "line, but what about the other guy? Michael Penix Jr., QB for "
+            "the Atlanta Falcons, went for 8 completions on 24 attempts for "
+            "a buck 25, 0 touchdowns, and 4, yes, 4 interceptions! If I "
+            "cared, I&rsquo;d tell him to SHAKE it off. But this is BAKE or "
+            "SHAKE, not Penix or Penis. And after judging that performance, "
+            "neither one was getting up for the occasion.",
+
+            "Applause? No? Okay, valid&hellip; to my point.",
+
+            "Essentially, we had two quarterbacks and two minds. One played "
+            "to the weather, the other played against it. The Bucs&rsquo; "
+            "game plan was simple. Run the ball. And this was clearly the "
+            "smart play as the Bucs shut out the Falcons 16-0. Todd Bowles "
+            "acknowledged that the weather directly dictated the offensive "
+            "strategy, forcing them to run the ball. And run the ball they "
+            "did, breaking a single-game rushing record for the Tampa Bay "
+            "Buccaneers. Rushing for 324 yards on 56 total carries (Baker "
+            "having 4 of those! Can&rsquo;t stop this guy from "
+            "contributing). Now, when the head coach makes a call to "
+            "absolutely and unequivocally run the ball, can we really fault "
+            "Baker for that?",
+
+            "No, we can&rsquo;t. But we can respect the man for putting "
+            "personal stats aside and doing what&rsquo;s best for his coach "
+            "and his team.",
+
+            "So, let&rsquo;s get back to the man of the hour. Baker did 4 "
+            "things in this game that really turned this into a BAKE. "
+            "Number 1, breaking records! Baker made history on this "
+            "glorious Sunday, my friends. History indeed. He was the first "
+            "quarterback since the 1945 Pittsburgh Steelers to lead his "
+            "team to a double-digit win without completing a single pass! "
+            "Along with being the first quarterback to combine for 0 "
+            "completions and 300+ team rushing yards since 1933. Hot damn, "
+            "how does he do it? One can only guess. Now, one point of "
+            "emphasis: Baker actually did complete a pass! After a bobbled "
+            "ball, Baker recovered it, threw it to Bucky for an amazing "
+            "display of playmaking ability. Bucky then proceeded to fumble "
+            "the ball in the back of the end zone.",
+
+            "Now, &ldquo;technically&rdquo; this was a backward lateral, so "
+            "it didn&rsquo;t count as a pass/completion. But tomato tomato, "
+            "it was still a damn good play by Baker the Playmaker Mayfield.",
+
+            "My second point for Baker BAKING is simple. 2/3 of "
+            "Baker&rsquo;s passes were on target but unfortunately dropped "
+            "by the WRs. I&rsquo;ve made the point of Baker getting poor "
+            "support from his WRs before, so I won&rsquo;t go down that "
+            "road again. But those drops did add to the adjustment call by "
+            "Todd Bowles to just run the ball. And those drops were not due "
+            "to poor accuracy by Baker in a downpour.",
+
+            "My third point. Baker showed true leadership in this game. In "
+            "his postgame press conference, Baker discussed changing plays "
+            "to shotgun and pistol formations to make the wet snaps easier "
+            "to receive. He did this after that bobbled ball I mentioned "
+            "earlier. This not only made it easier to handle snaps, but "
+            "allowed for better clock management and clearer running lanes. "
+            "Just the kind of adjustment you&rsquo;d expect from a savvy "
+            "vet like Baker!",
+
+            "My 4th and final point, and my clear favorite, was a fucking "
+            "block. Yes, you heard me. A block. From a quarterback. That is "
+            "the main example of why this was an excellent performance. Not "
+            "300 yards passing or 5 TD throws. A simple football play. "
+            "Because hey, Baker is a simple football guy! And on a simple "
+            "football run, Baker did what few quarterbacks would even "
+            "consider doing.",
+
+            "Late in the third quarter, Bucs running back Kenny Gainwell "
+            "broke out for a deep rush into the second level. As Gainwell "
+            "cut back across the open field, Baker took off. Turning from "
+            "quarterback to the lead damn blocker, Mr. Mayfield met Jessie "
+            "Bates III around the 10-yard line. But he didn&rsquo;t stop "
+            "after contact, no sir, he continued to run those feet. "
+            "Blocking Bates through the end zone and out of bounds. Sitting "
+            "Jessie Bates straight on his ass into a puddle. Not only did "
+            "Baker block this dude into the ground, but he got up and "
+            "started scrapping with him!",
+
+            "Now, if you can seriously find another example of a modern "
+            "quarterback putting this amount of effort in for his guys, "
+            "becoming a lead blocker and blocking a starting safety into "
+            "the fucking floor, I will end this BAKE or SHAKE column today. "
+            "But you can&rsquo;t. Because Baker is truly one of a kind.",
+
+            "Now, jokes aside for a moment. I truly love watching this man "
+            "play football. This is not the first time Baker has been a "
+            "lead blocker, not the first time he&rsquo;s scrapped for his "
+            "boys, and it will not be the last, I promise you that! Baker "
+            "is a true football player, and the NFL is a better place with "
+            "Baker in it.",
+
+            "There are plenty of doubters of Baker. I&rsquo;ve spoken to "
+            "many of you since starting this column (you know who you "
+            "are&hellip;) and there are many more I haven&rsquo;t spoken "
+            "to, but I know are out there. Baker has been doubted since the "
+            "day he stepped onto that gridiron. From a walk-on at Texas "
+            "Tech, to a walk-on at Oklahoma, to winning the Heisman, being "
+            "selected number one overall. Leading the Browns to their first "
+            "playoff victory in 26 years. Falling from grace before leading "
+            "one of the greatest 4th-quarter comebacks in NFL history for "
+            "the Rams. So, you can doubt Baker all you want, but one thing "
+            "you cannot deny is that no one plays harder or will put their "
+            "neck on the line like Baker does. And for those of you who can "
+            "watch this man play and not get a smile on your face, I truly "
+            "pity you.",
+
+            "From the great words of Pete Weber:",
+
+            {"quote": "&ldquo;Hate me or love me, you still watched. That&rsquo;s all "
+            "you could do.&rdquo;",
+             "cite": "Pete Weber"},
+
+            "And I can&rsquo;t think of a better quote to describe Baker.",
+
+            "Cut it, print it, take it to the fucking bank. I don&rsquo;t "
+            "care what you do.",
+
+            "But that&rsquo;s a fucking BAKE!",
+
+            "<em>Ya boi, Nathanael Alan Kjormoe</em>",
+
+            "<em>Ed. Note: You heard it here first. This week against the "
+            "Bears, the Buccaneers will win 27-24. Led by a 4th-quarter "
+            "come-from-behind win from the comeback kid, Baker Mayfield. "
+            "Also, Baker scored me 1.40 points in fantasy, and I lost by 8 "
+            "points. My backup Dak Prescott had 19.80. Damn.</em>",
+        ],
+    ),
+    dict(
+        slug="on-the-hill-get-your-popcorn-ready",
+        kind="On the Hill",
+        title="On the Hill",
+        sub="Get Your Popcorn Ready",
+        author="Henry Houghton",
+        date="Week 9",
+        body=[
+            {"img": [("alabama-lsu-touchdown.jpg", "An Alabama ball carrier celebrates in the end zone against LSU", "45% 35%")]},
+
+            "Last night we were presented with the first College Football "
+            "Playoff ranking of the season! As an Alabama fan, I was "
+            "thrilled with the committee&rsquo;s SEC bias and my "
+            "team&rsquo;s placement. As for the rest of the country&hellip; "
+            "I&rsquo;m not so sure. The rankings are all over the place in "
+            "comparison to the AP poll causing a lot of confusion. "
+            "Thankfully, with so many ranked matchups this weekend, this "
+            "initial ranking can be taken with a grain of salt. There is "
+            "bound to be even more drama on Saturday with SIX ranked "
+            "matchups between top-20 teams. Once we can get a couple more "
+            "in-conference games under our belts, we&rsquo;ll have a much "
+            "better idea as far as what the field is going to look like. "
+            "For college football fans, we are entering primetime. On "
+            "Saturday, cancel your plans, stock the fridge, and get ready "
+            "to stare at your TV for 12 straight hours!",
+
+            "## College Football Playoff Rankings",
+
+            "November 3, 2026",
+
+            ["1. Miami",
+             "2. Georgia",
+             "3. Utah",
+             "4. Indiana",
+             "5. Alabama",
+             "6. Kentucky",
+             "7. Texas",
+             "8. UCLA",
+             "9. BYU",
+             "10. Ole Miss",
+             "11. Notre Dame",
+             "12. Ohio State"],
+
+            "## Get Your Popcorn Ready",
+
+            "Alabama was off this weekend after a brutal stretch of games "
+            "through October, and I figured it was only right that I took a "
+            "bye week of my own. Crimson Tide faithful are still in "
+            "recovery mode following a 20-17 loss at home to the Georgia "
+            "Bulldogs and a 26-10 beatdown at Tennessee just a week later. "
+            "I won&rsquo;t lie, it was quite nice not having to stress over "
+            "my favorite squad this week. I took care of some cleaning, "
+            "played some RuneScape: Dragonwilds with the fellas, and "
+            "evaluated some teams I haven&rsquo;t watched this season. With "
+            "that being said, Saturday cannot get here soon enough! In what "
+            "is scheduled to be the final mandatory annual matchup between "
+            "Alabama and LSU, the stakes couldn&rsquo;t be higher. Both "
+            "teams were featured in the preseason top-15 poll and despite a "
+            "lot of roster questions heading into the season, both SEC "
+            "powerhouses are legit championship contenders. Since then, "
+            "both squads have faced two hard losses. Sadly, the playoff "
+            "can&rsquo;t be exclusive to the SEC and Big Ten so one of "
+            "these teams will most likely miss the playoff with a loss this "
+            "weekend. Obviously, there is no guarantee the victor will "
+            "breeze through the rest of their season with easy wins, but I "
+            "get the feeling that we&rsquo;ll look back in a month at this "
+            "game as a major turning point for both teams.",
+
+            "## LSU Tigers",
+
+            "In the famous words of coach Kiffin: &ldquo;get your popcorn "
+            "ready&rdquo;. The Tigers come into the weekend sitting at 6-2 "
+            "and ranked #15 nationally. Nothing in Baton Rouge has "
+            "generated more buzz over the past year than the arrival of "
+            "Lane Kiffin. A matchup made in heaven! A greasy coach at a "
+            "greasy program. Saltiness aside, Kiffin has proved to be one "
+            "of the top offensive minds in all of football and recently "
+            "resurrected the Ole Miss football program. Before heading to "
+            "Oxford, Kiffin did a phenomenal job as the offensive "
+            "coordinator at Alabama where Nick Saban resurrected his "
+            "career. In his recent move to LSU, Kiffin received a lot of "
+            "hate for how he handled his Ole Miss departure. As poorly as "
+            "he handled the situation, Lane doesn&rsquo;t owe Oxford "
+            "anything; he completely brought them back on the map and they "
+            "should be thanking him.",
+
+            "The biggest selling point this off-season in getting Kiffin to "
+            "sign as head coach of the Tigers was LSU&rsquo;s spending "
+            "power. Louisiana State has an estimated value of $1.2 billion, "
+            "more than double Ole Miss&rsquo; worth. In today&rsquo;s "
+            "collegiate environment, spending power is the name of the "
+            "game. Kiffin wasted no time in the transfer portal upon his "
+            "arrival at LSU and quickly acquired the highly sought-after "
+            "transfer QB, Sam Leavitt. Leavitt had a bit of a shaky start "
+            "this season, but has responded strongly in the past few games. "
+            "Kiffin and Leavitt run a high-powered offense averaging 40 "
+            "points per game this season. They lead the SEC at 510 yards "
+            "per game and have kept defenses on their heels all season. WR "
+            "Jackson Harris has had the hot hand for the Tigers with 15 "
+            "catches for 263 yards and 4 TDs in the past 2 games! Watch out "
+            "for Harris against a banged up Alabama secondary.",
+
+            "The game will be played in Baton Rouge at Death Valley with a "
+            "surprising 3:30 ET kickoff. Kiffin expressed to reporters this "
+            "week that he thought Alabama had the advantage with the "
+            "decision to make it a daytime kickoff instead of the Tigers "
+            "hosting a night game. To be fair, he has a point. That stadium "
+            "is intimidating at night, especially when you&rsquo;re "
+            "Alabama. Give the fans a chance to spend the day getting "
+            "liquored up and scream their vocal cords out at the ballgame. "
+            "Maybe it will end up being a blessing for LSU to switch up the "
+            "vibe, they&rsquo;ve lost at home to Alabama in night games all "
+            "but once in the past 15 years.",
+
+            "## Alabama Crimson Tide",
+
+            "It&rsquo;s been a season of a lot of growth, but also a lot of "
+            "growing pains. Redshirt freshman QB Keelon Russell has been "
+            "the center of the show for Alabama, showing flashes of "
+            "greatness in every game. He looks like a mix of the arm of Mac "
+            "Jones and the legs of Jalen Milroe, a pretty elite package. "
+            "While there has been brilliance, Russell has been prone to "
+            "turnovers early on. Forcing throws in pressure situations and "
+            "ball security in the pocket have been an issue thus far for "
+            "Russell and the Tide offense. When Alabama visited Neyland "
+            "Stadium a few weeks ago, the crowd noise absolutely shut the "
+            "offense down. We can only hope that Russell and OC Ryan Grubb "
+            "have learned from this experience and figured out a "
+            "communication plan. Death Valley, no matter the time of day, "
+            "is deafening. I think this is the biggest thing to watch for "
+            "Alabama this Saturday.",
+
+            "Star WR Ryan Coleman-Williams looks to return to the field "
+            "this weekend after missing the last two games with a leg "
+            "injury. He underwent a minor knee procedure but looks to be "
+            "healthy and ready to go on Saturday. While Alabama is loaded "
+            "at the wide receiver position and guys did a great job "
+            "stepping up in Coleman-Williams&rsquo; absence, the offense "
+            "has clearly missed his big-play ability. Establishing a "
+            "run-game and long possessions will be the key to "
+            "Alabama&rsquo;s success this weekend. Keeping the LSU offense "
+            "off the field needs to be the #1 priority. I think in all of "
+            "the changes in recent years within the program, my favorite "
+            "part has been the rise of Defensive Coordinator Kane Wommack. "
+            "He has brought a new fire and discipline to the Crimson Tide "
+            "defense that hasn&rsquo;t been present since Saban. The "
+            "ultimate goal NEEDS to be joyless murder-ball. If the "
+            "secondary can stay healthy, I like Alabama&rsquo;s chances of "
+            "stirring things up against Leavitt and the Tigers.",
+
+            "Alabama Head Coach Kalen DeBoer has as much to play for this "
+            "weekend as anybody. It&rsquo;s crazy to think that "
+            "back-to-back seasons of 9-3 isn&rsquo;t getting the job done, "
+            "but in Tuscaloosa, that&rsquo;s not living up to the standard. "
+            "I like Kalen and think he&rsquo;s done about all he can "
+            "stepping into a nearly impossible role to fill. However, this "
+            "Saturday marks arguably the most important game of his career "
+            "at Alabama and it&rsquo;ll be interesting to see if he&rsquo;s "
+            "got his guys ready. These are the games you come to Alabama to "
+            "play. You gotta want it more than the man across from you. "
+            "DeBoer has been around football long enough to know "
+            "what&rsquo;s at stake. It&rsquo;s eat or starve in Baton "
+            "Rouge.",
+
+            "This rivalry means more to me than any game in any sport. I "
+            "feel honored to have witnessed some of the battles between "
+            "these two schools through the years. The TJ Yeldon "
+            "&lsquo;Grave Digger&rsquo;. Zach Mettenberger crawling off the "
+            "field. Ruining Leonard Fournette&rsquo;s Heisman campaign. "
+            "Burrow Super Team vs. Tua Super Team. It just doesn&rsquo;t "
+            "get better. As much as I can&rsquo;t stand LSU and despise "
+            "playing them, I&rsquo;m going to miss playing them every year. "
+            "It&rsquo;s one of those traditions that is perfect the way it "
+            "is. Would you separate peanut butter and jelly? Hell no. If it "
+            "ain&rsquo;t broke, don&rsquo;t fix it. Either way, the rivalry "
+            "will live on in college football history and will make their "
+            "less-frequent matchups mean even more. Here&rsquo;s to a great "
+            "game this weekend and cheers to an incredible rivalry. Roll "
+            "Tide!",
+
+            "## Games to Watch: Week 9",
+
+            ["(#1) Miami @ (#11) Notre Dame",
+             "(#3) Utah @ (#7) BYU",
+             "(#9) Alabama @ (#15) LSU",
+             "(#2) Georgia @ (#12) Ole Miss",
+             "(#8) Kentucky @ (#16) Tennessee",
+             "(#10) Texas @ (#19) Missouri"],
+        ],
+    ),
+    dict(
+        slug="hawks-talk-fleury",
+        kind="Column",
+        title="Hawks Talk",
+        author="Nate Kjormoe",
+        date="Week 8",
+        team="seahawks",
+        body=[
+            {"img": [("seahawks-sideline-playsheet.jpg", "A Seahawks assistant coach walks the sideline with his play sheet at Lumen Field", "50% 28%")]},
+
+            {"quote": "&ldquo;It was the best of times, it was the worst of "
+            "times.&rdquo;",
+             "cite": "Charles Dickens, A Tale of Two Cities (1859)"},
+
+            "As Dickens finished that iconic verse, it was the winter of "
+            "despair. Now, how did we get to this winter of despair? "
+            "I&rsquo;ll tell you. Coming off the highest accomplishment in "
+            "the sport, winning the coveted Super Bowl Championship and "
+            "being named world champions, you&rsquo;d think the Seattle "
+            "Seahawks would be on the highest of highs. But that has not "
+            "been the story in the 2026 season. If I had been told at the "
+            "beginning of the season that the Seahawks would be 4-4 coming "
+            "out of Week 8, I would have laughed in your face.",
+
+            "And my laughter would not have been unfounded. As the "
+            "defending Super Bowl champs, we did what most champions "
+            "can&rsquo;t do.",
+
+            "The most common theme of a Super Bowl-winning team is "
+            "typically turnover. We live in a copycat league, and teams "
+            "want to replicate what successful programs do. A trophy "
+            "normally results in other teams calling for coaches and "
+            "trading for players to absorb some of that championship "
+            "pedigree. And this certainly happened to the Seahawks after "
+            "their win. The Seahawks lost running back Kenneth Walker III, "
+            "along with Boye Mafe, Coby Bryant, Riq Woolen, and Dareke "
+            "Young. Out of those five, only Walker and Bryant were starters "
+            "in the Super Bowl.",
+
+            "MEANING&hellip; THE SEATTLE FUCKING SEAHAWKS RETURNED 48/53 "
+            "PLAYERS AND 88% OF TOTAL SNAPS.",
+
+            "Returning this many players after a Super Bowl win is nothing "
+            "less than rare. So, what the fuck happened? Well, if I were "
+            "one to point fingers, which I certainly am, I would say "
+            "there&rsquo;s only one clear answer. So, let&rsquo;s examine "
+            "the facts.",
+
+            "Our defense is still elite. Coming into this game, the Hawks "
+            "held teams to a historic level of 233.9 yards per game through "
+            "seven games. This was on pace to rank #1 among defenses this "
+            "century! We ranked 1st in total yards allowed, 1st in passing "
+            "yards allowed, 4th in points allowed, and 6th in rushing yards "
+            "allowed. A dominant defense that arguably is beating its "
+            "predecessor, the 2025 Dark Side, who, as mentioned, just won a "
+            "Super Bowl. Even with the Minnesota Vikings&rsquo; dominant "
+            "run, the Seahawks were still averaging 38 fewer yards allowed "
+            "per game. And coming off a performance where they held the "
+            "Kansas City Chiefs offense out of the red area for an entire "
+            "game and held the leading rusher in the NFL to 36 rushing "
+            "yards (yes, that was K9, let&rsquo;s not bring it up). This "
+            "defense has clearly displayed that it is the #1 defense in the "
+            "league.",
+
+            "So, if it&rsquo;s not the defense, where does the finger lie?",
+
+            "As previously mentioned, the Hawks returned 48/53 players from "
+            "the Super Bowl-winning team, specifically returning 14/15 "
+            "major offensive contributors. The offensive line at the end of "
+            "last season ranked 15th overall and 10th in run blocking. The "
+            "WR room had the #1 ranked player in Jaxon Smith-Njigba, and a "
+            "running back room with 2 of the top 10 ranked players (K9 2nd, "
+            "Zach Charbonnet 7th) per PFF grading. Now get this, because "
+            "here&rsquo;s the fucking kicker. Sam Darnold finished the 2025 "
+            "NFL season ranked 9th in PFF overall grade among qualifying "
+            "QBs.",
+
+            "FUCKING 9th!!",
+
+            "So, we return 14/15 offensive players, have previously ranked "
+            "top-10 units in almost every aspect, and we are 2-6&hellip; Ah "
+            "fuck, sorry, I meant 4-4. Feels like 2-6, let&rsquo;s be "
+            "honest, and it very well could be. We beat the New England "
+            "Patriots with a backup QB, who, at the time, let&rsquo;s be "
+            "honest, were not up to form (now 5-3 and playing well). And we "
+            "beat the Chiefs, which, up until this Bears performance, felt "
+            "like the Hawks&rsquo; true form, but now feels like the "
+            "outlier of the season. It feels like an outlier mainly because "
+            "our offense was actually able to play complementary to our "
+            "defense for once this season.",
+
+            "Our offense playing complementary football is the outlier.",
+
+            "Through eight games, our offense has not played good football. "
+            "Hell, it&rsquo;s barely played football, period. Going into "
+            "this game, we were 23rd in run success rate, 20th in red-area "
+            "conversions, 21st in third-down conversions, and 27th in "
+            "turnovers. We ranked in the bottom 10 in most meaningful "
+            "categories on offense. A strong contrast to our defense. Our "
+            "only option is throwing to JSN, who, fuck it, why not? "
+            "He&rsquo;s the best WR in the league. But overall, this has "
+            "been an abysmal display of offensive football thus far this "
+            "season.",
+
+            "Yes, Sam Darnold has not performed well. I have been a huge "
+            "Darnold supporter through this season. Hell, the man "
+            "didn&rsquo;t turn the ball over once throughout the playoffs. "
+            "He was decisive last season and, like I mentioned, finished "
+            "9th in the league. This year, however, he has looked lost. "
+            "Aside from the turnovers, and that is a large "
+            "&ldquo;aside&rdquo; because it&rsquo;s a fucking problem, Sam "
+            "looks genuinely uncomfortable. He has quick feet, is out of "
+            "rhythm, and is missing his steps. This is resulting in him "
+            "missing his reads, missing his throws, and throwing picks. He "
+            "has not played well. But to Sam&rsquo;s credit, he is playing "
+            "under a 42.3% pressure rate (5th highest among qualified QBs) "
+            "and has taken 14 sacks this season, tied for 12th most. The "
+            "point is, Sam has not been put in a position for success this "
+            "season, especially with the disastrous run game this year. We "
+            "can&rsquo;t give up on Sam just yet, or we&rsquo;re just as "
+            "bad as the Vikings. And we all know they&rsquo;re a fraud of a "
+            "franchise this year.",
+
+            "Nate, wtf are we talking about right now? Great point, got "
+            "lost in the ramble.",
+
+            "So, where am I leading this? Essentially, we took something "
+            "beautiful and nice and fun, and in one offseason, one man "
+            "turned this into a disastrous giant turd. And who is that man?",
+
+            "Brian Fucking Fleury.",
+
+            "This Bears game was disgusting to watch. There simply was no "
+            "game plan. For fuck&rsquo;s sake, who runs the ball "
+            "back-to-back with six minutes left in the fourth "
+            "quarter&hellip; DOWN 10!! The protection plan has been, and "
+            "still is, nonexistent. Especially with the pressure rate in "
+            "mind I mentioned earlier. The game plan was inconsistent, to "
+            "say the least. I genuinely believe a high schooler playing "
+            "Madden could have called a better game than Brian Fleury in "
+            "this performance. Not to mention, we just traded for an "
+            "eight-time Pro Bowl left guard, and we ran 47.1% to the right "
+            "side of the ball, and only 23.5% went to Quenton "
+            "Nelson&rsquo;s side (4/17 directly behind Nelson). Takes a "
+            "real genius to call that.",
+
+            "And let&rsquo;s make one thing abundantly clear. This is not "
+            "some knee-jerk reaction to one embarrassing Monday Night "
+            "Football performance. We are EIGHT weeks into the season, and "
+            "the same offensive deficiencies have plagued this team since "
+            "Week 1. No rhythm, no consistency, no identity. By Week 6, "
+            "this offense ranked 25th in EPA per play and 30th in rushing "
+            "EPA per carry. The coaching staff publicly acknowledged these "
+            "struggles, promising adjustments. And for one glorious week "
+            "against Kansas City, it looked like they had finally figured "
+            "something out. Then came Chicago. One third-down conversion in "
+            "eleven attempts, another nonexistent rushing attack, and an "
+            "offense that looked completely lost. At what point does this "
+            "stop being an execution problem and start becoming a coaching "
+            "problem? Eight weeks of the same mistakes, eight weeks of "
+            "failed adjustments, and eight weeks of watching a "
+            "championship-caliber roster struggle to move the football. "
+            "That&rsquo;s not a coincidence. That&rsquo;s a pattern. And "
+            "patterns start at the top.",
+
+            "Occam&rsquo;s Razor&hellip;",
+
+            "The simplest explanation is usually the most likely answer. "
+            "The Seattle Seahawks have returned almost all their players, "
+            "even adding new pieces for strength. We run almost the same "
+            "scheme and have maintained most of our coaching staff. Yet we "
+            "are worse in every aspect of the offense (JSN excluded). The "
+            "common denominator? Brian Fleury. The offense looks confused, "
+            "out of rhythm, and without a plan. Much like a ship without a "
+            "captain.",
+
+            "We have a true captain, Mike Macdonald. And it&rsquo;s time "
+            "for him to make the tough call.",
+
+            "Fleury needs to go, or at least step down from play-calling "
+            "responsibilities. Although firing an OC midseason rarely "
+            "results in a successful turnaround, does anyone truly believe "
+            "we would do any better with Fleury? Right now, Mike needs to "
+            "send a message. He needs to show his defense he supports them "
+            "by not blaming them for the offense&rsquo;s shortcomings. He "
+            "needs to show his offense this mediocre performance will not "
+            "go unpunished. And he needs to shift this downward spiral.",
+
+            "Now, I know what you&rsquo;re thinking. Nate, you can&rsquo;t "
+            "just fire your offensive coordinator halfway through the "
+            "season and expect everything to magically fix itself. And "
+            "you&rsquo;re right. But here&rsquo;s the thing: we have "
+            "options. Jake Peetz, our current passing game coordinator and "
+            "quarterbacks coach, served as LSU&rsquo;s offensive "
+            "coordinator and play-caller in 2021. Justin Outten, our run "
+            "game coordinator, served as the Denver Broncos&rsquo; "
+            "offensive coordinator in 2022 and even took over play-calling "
+            "duties for their final two games. Hell, both of these guys "
+            "have more experience calling offensive plays than Fleury had "
+            "when we handed him the keys to a Super Bowl-winning offense. "
+            "And who says we even have to fire Fleury? Strip him of "
+            "play-calling responsibilities, hand the headset to Peetz, and "
+            "let Fleury focus on game planning and preparation. Is that "
+            "guaranteed to fix this offense? Absolutely fucking not. But "
+            "doing the same thing for another nine weeks and expecting "
+            "different results isn&rsquo;t exactly a winning strategy "
+            "either. At some point, Macdonald has to make a change. Because "
+            "right now, standing still might be the worst decision of all.",
+
+            "There is so much to fix, and moving into Week 9, there&rsquo;s "
+            "not a lot of time to fix it. Can our defense hold its own? "
+            "That&rsquo;s not a question in my mind. Can this offense turn "
+            "it around and play well enough to support their team through "
+            "the season and into the playoffs? A different question "
+            "entirely, and certainly not one I&rsquo;d like to answer at "
+            "this time.",
+
+            "Hopefully yes. Likely no. But there is time.",
+
+            "<em>Ya Boi, Nathanael Alan Kjormoe</em>",
+        ],
+    ),
+    dict(
+        slug="week-8-bengals-titans",
+        kind="Game of the Week",
+        title="Cincinnati 43, Tennessee 36",
+        author="Adam Long",
+        date="Week 8",
+        teams=("titans", "bengals"),
+        records=("1-7", "5-2"),
+        venue="Paycor Stadium, Cincinnati, Ohio",
+        body=[
+            {"img": [("burrow-endzone-titans.jpg", "Joe Burrow walks into the end zone with the ball held out as Titans defenders look on", "55% 40%")]},
+
+            "A Big XII football game broke out in the NFL this weekend in "
+            "Cincinnati. Instead of doing my usual play by play recap of "
+            "everything that went down in this instant classic, I might "
+            "spend a little time talking about both teams as a whole. How "
+            "this game in particular went for them, where they&rsquo;re at, "
+            "and their outlook for the future. Let&rsquo;s dive in and "
+            "start with the team that won this game, the Cincinnati "
+            "Bengals.",
+
+            "OK, Who Dey nation. You got the win. Nice work! But do you "
+            "have that old, familiar feeling? The same one that&rsquo;s "
+            "crept on you the last half-decade? That you need to rely on "
+            "your offense to score 40+ to have any chance to win with this "
+            "defense? Alright alright, I know things are better in Cincy on "
+            "the defensive side of the ball, especially with the addition "
+            "of DT Dexter Lawrence II. But yeesh, giving up 36 to the "
+            "Titans in a shootout and making Cam Ward look like prime "
+            "Mahomes? Not great. Hopefully just a blip on this unit&rsquo;s "
+            "radar, as they have been overachieving compared to "
+            "expectations pretty considerably this season. The pass rush "
+            "and run stopping have been elite, so I do believe that this "
+            "performance was simply an outlier in their overall defensive "
+            "output thus far. DE Boye Mafe has been spectacular and is "
+            "among the best edge rushers in football through eight weeks.",
+
+            "So now that the boring part is out of the way (Sorry, Sexy "
+            "Dexy. I still love ya.), let&rsquo;s talk about the fun part! "
+            "This Bengals offense is B-A-C-K. Yeah, Green Bay, "
+            "Ja&rsquo;Marr and Tee heard you talking. &ldquo;We have the "
+            "best receiver duo in the league! We&rsquo;re going to win it "
+            "all this year!&rdquo; Well, no, you don&rsquo;t, and no, you "
+            "aren&rsquo;t. The NFL is simply more fun when #1 and #5 for "
+            "Cincy are going bar for bar and both putting up 100+ yards per "
+            "game. How about we add in a sprinkle of TE Mike Gesicki "
+            "getting busy in the end zone so far this year? He is currently "
+            "tied with Mr. Chase et al. at second in the league in "
+            "touchdown receptions this season. This air-raid passing attack "
+            "is no surprise, of course, when you look at the man driving "
+            "the Bengal bus under center. Cincinnati QB Joe Burrow is my "
+            "MVP pick halfway through the year, and he was also my MVP pick "
+            "in the preseason. Coincidence? I think not. Burrow is all the "
+            "way back, and leads the league in touchdown passes to this "
+            "point in the year. He is on pace to sniff 50 (!) touchdown "
+            "passes, a feat which has not been accomplished since Mahomes "
+            "in 2018, and only two other times in league history. He is "
+            "absolutely lighting it up this season. Burrow threw for 450+ "
+            "yards in this one to go along with six total touchdowns, and "
+            "shook off three pretty silly interceptions to a ball-hawking "
+            "Titans defense. Actually, not the whole defense, just safety "
+            "Amani Hooker, who had all three picks for Tennessee&rsquo;s "
+            "defense.",
+
+            "That&rsquo;s really the only bright spot for Tennessee "
+            "defensively. The loss of All-Pro DT Jeffery Simmons really "
+            "hurts this team. The Titans defense allowed over 500 yards to "
+            "this Bengals offense, but the only reason this game was even "
+            "close was due to the offensive explosion from much-maligned QB "
+            "Cam Ward. I am a staunch Cam Ward defender, and Sunday was the "
+            "first time I have been vindicated in that regard. Ward played "
+            "the best game of his career, throwing for 300+ yards along "
+            "with two scores and piloting the Titan offense to 440 yards of "
+            "total offense. Ward looked competent under center, and finally "
+            "was able to capitalize on the natural ability he has to extend "
+            "off-script plays. Tennessee RB Tony Pollard has been a "
+            "nightmare for opposing defenses as well recently, scoring five "
+            "touchdowns and rushing for nearly 250 yards in his last two "
+            "games.",
+
+            "So, what&rsquo;s the outlook? I firmly believe Cincinnati is a "
+            "Super Bowl contender in a relatively weak AFC. If this offense "
+            "can look half this good week in and week out, Burrow has a "
+            "chance to make good on his promise to finally bring a Lombardi "
+            "to Cincinnati. For Tennessee, things are definitely looking "
+            "better. Ward has looked less lost as of late, and the offense "
+            "is starting to gel. Lots of draft capital for Titans fans to "
+            "look forward to in the coming years, so the outlook is pretty "
+            "far from bleak. Just keep holding the line and improving on "
+            "what you are doing well, Robert Saleh. There are brighter days "
+            "ahead.",
+        ],
+    ),
+    dict(
+        slug="state-of-the-football-week-8",
+        kind="State of the Football",
+        title="State of the Football",
+        sub="Week 8",
+        author="Adam Long",
+        date="Week 8",
+        body=[
+            {"img": [("bucs-falcons-pile.jpg", "Buccaneers and Falcons players pile up at the goal line in heavy rain", "50% 30%")]},
+
+            "Alright boys and girls, how was that one for ya? Week 8 has "
+            "probably been the best week of football yet in my eyes. Is "
+            "that because my Commanders got a big win and the Cowboys blew "
+            "a double-digit fourth quarter lead to lose to the (checks "
+            "notes) lmao, Cardinals? Yeah, probably. But we had some real "
+            "classics this week! Let&rsquo;s dive in, match by match, as I "
+            "guide you through all of the fireworks from Sunday.",
+
+            "Well, technically we&rsquo;re not starting with Sunday, but "
+            "with Thursday! A real marquee matchup between legit MVP "
+            "candidates Jordan Love and Bryce Young took place on Thursday "
+            "night in chilly Green Bay. The visiting Panthers were coming "
+            "off an embarrassing division loss to the Buccaneers, and the "
+            "Packers were coming off of Roughing the Passer-gate. Both "
+            "teams were pissed off and needed a victory to get things back "
+            "on track. Green Bay lit up the reeling Carolina secondary and "
+            "ended up securing the win not only with the efficiency of "
+            "their passing attack, but the stoutness of their pass rush, "
+            "keeping Young&rsquo;s options limited through the air.",
+
+            "Off to JerryWorld, where the Cowboys looked to be heating up. "
+            "After a thorough drubbing of the Eagles in primetime last "
+            "Monday, the &ldquo;Greatest Offense There Is&rdquo; was "
+            "looking past the visiting Cardinals. A classic trap game for "
+            "Dallas, although trap games generally come when the better "
+            "team loses. Dallas is just not a very good team period. This "
+            "defense is (say it with me!) the worst in the NFL. I "
+            "don&rsquo;t want to take anything away from Quarterbacking "
+            "Icon and Absolute Legend QB Gardner Minshew, who lit up the "
+            "Dallas secondary all day and led his Cardinals to a "
+            "much-needed win. This Arizona team is scrappy, man, and "
+            "Minshew still looks great slinging the pill. I expect the "
+            "Arizona Football Cardinals to notch a few more wins under "
+            "their belt this season as they will undoubtedly look to play "
+            "spoiler to the bigger fish in their division.",
+
+            "Oof, Jacksonville vs. Indy is our next one. Take a look at the "
+            "final score of this one. Yep, there&rsquo;s your analysis. "
+            "Nothing to be said here aside from the Jaguars are a top-end "
+            "NFL team and the Colts are a very bottom-end NFL team. Add in "
+            "that Indy&rsquo;s morale has likely never been lower following "
+            "the exodus of future Hall of Famer OG Quenton Nelson to "
+            "Seattle and the departure of future Hall of Very Good-er DE "
+            "DeForest Buckner back to California, and you have a recipe for "
+            "a 42-7 loss. Jonathan Taylor and Josh Downs will be repping "
+            "new teams here before the end of this week, I would be "
+            "surprised if the Colts won another game this season. For "
+            "Duuuuuval, nice work beating up on a weak division opponent. "
+            "Lawrence and Tuten look great, and we even had a Brian Thomas "
+            "Jr. sighting! Probably just looking to boost his value before "
+            "the deadline. Indianapolis appears on a collision course with "
+            "Jeremiah Smith, and Jacksonville has all but wrapped up their "
+            "division after eight weeks.",
+
+            "The Browns and the Steelers rematched after Week 4&rsquo;s "
+            "Thursday Night matchup, and the Steelers ended up getting the "
+            "last laugh in this one after losing to their division rivals "
+            "in primetime. This time, a full beatdown to the tune of 27-6 "
+            "resulted, where TJ Watt and the Pittsburgh pass rush had QB "
+            "Deshaun Watson (rightfully) in hell all day. Watson did throw "
+            "for 300+ yards with help from TE Harold Fannin Jr., who got "
+            "loose for 154 yards and has quietly been one of the "
+            "league&rsquo;s best receiving tight ends this season. The "
+            "Steelers take over position A atop the AFC North and rise to "
+            "6-2.",
+
+            "In one of the strangest football games that you will ever see, "
+            "the Tampa Bay Buccaneers defeated their division rival Atlanta "
+            "Falcons in a Florida monsoon. Two different offensive "
+            "philosophies going head to head here. The Falcons, who have a "
+            "great running back, would not stop trying to throw the ball. "
+            "The Buccaneers, who have several great running backs, did not "
+            "stop running the ball. Falcons QB Michael Penix Jr. completed "
+            "roughly 30% of his passes and threw four interceptions. "
+            "Buccaneers QB Baker Mayfield did not complete a pass on three "
+            "attempts. Tampa Bay dominated 16-0 behind nearly 300 rushing "
+            "yards from their backfield. Both NFC South clubs are now 3-5, "
+            "and the division is wide open.",
+
+            "Ravens and Bills was an unfortunate one if you love football, "
+            "as Buffalo got a 36-10 victory in a very boring game. The "
+            "story from this one was not Buffalo&rsquo;s dominance but "
+            "rather the fact that Baltimore QB Lamar Jackson was injured on "
+            "his very first play after returning from an ankle injury that "
+            "had sidelined him for nearly a month. Jesse Minter announced "
+            "that they had placed Jackson on injured reserve after the "
+            "game, effectively ending Baltimore&rsquo;s already "
+            "injury-muddled season. For Buffalo, the NFL&rsquo;s best team "
+            "took care of business against the reeling Ravens, and Josh "
+            "Allen is quietly on pace to break Cam Newton&rsquo;s QB "
+            "rushing touchdown record through eight weeks. He needs six "
+            "more to do it, and has ten games remaining.",
+
+            "Turning now to a much better football game, the Detroit Lions "
+            "handed the red-hot Minnesota Vikings their first loss in "
+            "nearly one calendar year. Minnesota was riding an eleven game "
+            "win streak into this contest, not having lost a game since the "
+            "addition of defensive coordinator Brian Flores last season. "
+            "This Vikings defense is absolutely the best in football, and "
+            "held the high-flying Lion offense to only 19 points in this "
+            "one. Unfortunately, Minnesota&rsquo;s offense is abysmal. When "
+            "looking at offensive EPA statistics, the Vikings rank higher "
+            "than only the Titans and the Chargers. Very poor company, to "
+            "say the least. WR Justin Jefferson had an unbelievable "
+            "touchdown catch, but there is very little hope for a deep "
+            "postseason run in the Twin Cities unless HC Kevin "
+            "O&rsquo;Connell can get his offense to start scoring "
+            "routinely. Especially considering the meat grinder that is the "
+            "NFC North.",
+
+            "A shootout in the Big Apple! Just like we all expected. The "
+            "Raiders bounced back from a four game losing streak to take "
+            "out the Jets on the road, propelled to victory behind big days "
+            "from QB Kirk Cousins and TE Brock Bowers. Cousins has quietly "
+            "been one of the league&rsquo;s most efficient passers, and "
+            "looked fantastic against a very, very, very bad Jet defense. "
+            "On the bright side for Gang Green, the offense is actually "
+            "pretty good! QB Geno Smith, one of the last true gunslingers "
+            "in football, is putting up points, and the Jets have a very "
+            "balanced, explosive offense. Weird, right? On that note, it is "
+            "time for HC Aaron Glenn to be shown the door. Can&rsquo;t have "
+            "a defensive-minded HC running a team with such a poor "
+            "defensive unit.",
+
+            "If you&rsquo;d like to check out my thoughts on the Game of "
+            "the Week between the Titans and Bengals, click <a "
+            "href='/posts/week-8-bengals-titans'>here</a>. (Yes, "
+            "you&rsquo;re reading that right. I&rsquo;m tired of writing "
+            "about Chiefs games. I know they lost, but it&rsquo;s been "
+            "years.)",
+
+            "The Battle of SoFi took place last Sunday between the Chargers "
+            "and Rams. Booooooring. News flash! Justin Herbert has "
+            "completely forgotten how to play quarterback. The Chargers are "
+            "the worst team in professional football and the way they are "
+            "playing right now, 0-17 is not out of the question. The Rams "
+            "also don&rsquo;t look very good but at least were able to "
+            "climb back to 4-4 following a very poor start. That keeps them "
+            "in the thick of things in the NFC West (sort of), but any "
+            "further stumbling from the preseason darlings will effectively "
+            "end their season. And who comes to town next week, but the "
+            "big, bad Washington Commanders&hellip;",
+
+            "The Patriots and Dolphins played in a divisional clash, where "
+            "Mike Vrabel and his squad took care of business against an "
+            "inferior opponent to get right back on track and improved to "
+            "5-3. Although the score was close (26-19), I felt the Patriots "
+            "were pretty firmly in control from wire to wire in this one. "
+            "These teams know each other better than anyone, and divisional "
+            "games halfway through the season can get weird. New England "
+            "got the win here based on their coaching staff and team just "
+            "being better than Miami&rsquo;s. Hard-hitting analysis, I "
+            "know, but what? You want me to talk about how exciting it is "
+            "watching Rhamondre Stevenson run between the tackles? Get "
+            "real.",
+
+            "In what probably should&rsquo;ve been the game of the week, "
+            "the Broncos defeated the Chiefs to improve to 6-2. The Chiefs "
+            "fell to 5-2 and have now lost two straight after starting the "
+            "year off undefeated. Denver has seemed to assuage most of "
+            "their offensive concerns in recent weeks, as HC Sean Payton "
+            "has once again gotten comfortable calling plays and QB Bo Nix "
+            "has started to turn it on. This defense can propel Denver to a "
+            "deep postseason run yet again. Kansas City, trade for Josh "
+            "Downs. Or sign Tyreek Hill. Or just find literally anyone who "
+            "can play receiver.",
+
+            "And now, for the moment you&rsquo;ve all been waiting for! THE "
+            "WASHINGTON COMMANDERS WON THIS WEEK!!! Jump around, sing, "
+            "dance, kiss a baby. Party like it&rsquo;s 2024! Now I know "
+            "that we beat a Philadelphia Eagles team that has spent more "
+            "time in the emergency room than in the end zone this season, "
+            "but damn it, a divisional win is a divisional win, especially "
+            "with all the pain Philly has put us through in recent years. "
+            "After jumping out to a ten point lead in the first half, the "
+            "Eagles hid under the bed for the rest of the game as QB Jayden "
+            "Daniels reminded everyone that he&rsquo;s still really good. "
+            "Despite Washington&rsquo;s procedural woes this year, Daniels "
+            "has been extremely effective when he has been on the field. "
+            "Beat the Rams on the road next week and anything is possible "
+            "in this division. Yes, I&rsquo;m clearly biased. No, I do not "
+            "care. Write your own damn article!",
+
+            "Monday night was one of my most anticipated games of the year, "
+            "the immovable object vs. the unstoppable force. Caleb Williams "
+            "and his Chicago Bears came to town to take on the defending "
+            "champs, and put the entire league on notice. Chicago dominated "
+            "the vaunted Seattle defense, winning in convincing fashion to "
+            "the tune of 34-17. Chicago is now firmly my midseason favorite "
+            "to win the NFC and advance to their first Super Bowl in 20 "
+            "years. Seattle is currently being held hostage from success "
+            "this year by offensive coordinator Brian Fleury, their first "
+            "year man who still somehow does not understand that the "
+            "Seahawks should target WR Jaxon Smith-Njigba 95 times per game "
+            "if they want to win. He is leading the NFL by 259 receiving "
+            "yards, and is currently on pace to break every single major "
+            "receiving record in a season. Seattle still has a chance to "
+            "make it to the playoffs with their elite defense, but they "
+            "need to play lights out with how good the rest of the "
+            "conference is.",
+
+            "So there it is folks, another week, another dollar. Or "
+            "whatever it is. Tune in next week when I write 3500 words "
+            "about how the Commanders went across the country and dominated "
+            "the Rams and won by 50 points. Calling my shot!",
+        ],
+    ),
+    dict(
+        slug="on-the-hill-out-of-the-blue-into-the-black",
+        kind="On the Hill",
+        title="On the Hill",
+        sub="Out of the Blue, Into the Black",
+        author="Henry Houghton",
+        date="Week 8",
+        body=[
+            {"img": [("arch-manning-ole-miss.jpg", "Arch Manning throws on the run as an Ole Miss defender closes in at Darrell K Royal Stadium", "42% 38%")]},
+
+            "8 games down, 4 to go. College football has once again blessed "
+            "us with another action-packed, unpredictable, and drama-filled "
+            "weekend of action. We saw three top-10 ranked teams fall this "
+            "weekend (#2 BYU, #7 Ole Miss, #8 Texas Tech) which further "
+            "blurs what our CFB Playoff picture will look like this "
+            "postseason. While upsets are one of the most important aspects "
+            "in all of college football, could the increase in upsets be a "
+            "result of a more level playing field due to NIL and the "
+            "transfer portal? With only 3 programs still undefeated (#1 "
+            "Miami, #9 UCLA, #10 Utah), this marks the first time since "
+            "1977 that three or fewer teams remain undefeated through 8 "
+            "weeks. If the last few weeks of games have proved anything, "
+            "college football powerhouses are as volatile as ever. To quote "
+            "one of my favorite Neil Young tunes, we are headed out of the "
+            "blue and into the black.",
+
+            "In the midst of all the uncertainty this season, it seems "
+            "there may only be one Power-4 conference that we can "
+            "confidently predict who the conference champion will "
+            "be&hellip; the ACC. Miami has been absolutely dominant so far "
+            "this season and there doesn&rsquo;t look to be a single team "
+            "in the ACC who can hang with the Hurricanes. To be fair, Miami "
+            "hasn&rsquo;t really played anyone that would lead me to "
+            "believe they are the BEST team in football, but they will get "
+            "their first real test of the season next weekend, taking on #5 "
+            "Notre Dame in South Bend. As crazy as this sounds, I "
+            "don&rsquo;t think a win or loss really matters for the Canes "
+            "next week. With such a weak remaining schedule and a potential "
+            "cakewalk to an ACC championship appearance, Miami could lose "
+            "to ND and still be in a great position for a playoff berth.",
+
+            "The CFB Playoff committee once again changed their selection "
+            "criteria this offseason to all Power-4 conference champions "
+            "(SEC, Big Ten, Big 12, and ACC) receiving automatic bids to "
+            "the playoff. And speaking of the Irish, the new selection "
+            "format will offer a special exemption for one of the two "
+            "independent teams left in the FBS (Notre Dame and UConn), "
+            "guaranteeing a spot in the playoff if either team finishes in "
+            "the top-12. Everyone and their mother wants the Irish to join "
+            "a conference already. They constantly sit at the top of the "
+            "polls, play cupcake opponents, and lose postseason games. Yes, "
+            "I understand the Irish played a solid postseason in the "
+            "2024-25 season and made it to the national "
+            "championship&hellip; but this is the only time in my lifetime "
+            "that Notre Dame has shown up to play under the big lights. In "
+            "2020, they faced Alabama in the first round of the CFB Playoff "
+            "only to lose 31-14. In 2018, they played Clemson in the first "
+            "round of the CFB Playoff and got slaughtered 30-3. Saving the "
+            "best for last, in 2012, Manti Te&rsquo;o and the Irish faced "
+            "Alabama in the national championship, losing 42-14. So to "
+            "summarize, in the past 15 seasons, Notre Dame has made the "
+            "playoff 4 times and got blown out in 3 of those games. Why do "
+            "poll voters continue to take these guys seriously? The Irish "
+            "haven&rsquo;t won a championship since Lou Holtz was coaching. "
+            "Rudy was released 33 years ago. I can appreciate the "
+            "historical importance of the program and would like to see "
+            "them back in contention&hellip; but just join a damn "
+            "conference and earn your spot like everyone else!!!",
+
+            "## Game of the Week",
+
+            "(#19) Texas 34 &ndash; (#7) Ole Miss 27",
+
+            "In what felt like a classic SEC matchup, the Texas Longhorns "
+            "hosted the Ole Miss Rebels in a crucial in-conference battle "
+            "on Saturday in Austin. Two highly coveted quarterbacks, two "
+            "teams loaded with Sunday talent, and two squads with "
+            "everything to lose. In what has become the trademarked phrase "
+            "of the SEC and the easiest rage bait for any Big Ten fan: "
+            "&ldquo;It just means more&rdquo; felt like the perfect "
+            "sentiment for Saturday&rsquo;s contest. The lights were "
+            "bright, the fans screamed passionately, and just about "
+            "everything in this game reeked of huge implications. The "
+            "Longhorns have fallen well short of expectations this season, "
+            "but Saturday could&rsquo;ve marked a pivotal turning point in "
+            "their postseason pursuit.",
+
+            "It was truly a tale of two halves at Darrell K Royal Stadium "
+            "this weekend. Normally, that would entail one team coming back "
+            "from a first-half deficit to win, but in this case, Ole "
+            "Miss&rsquo; second half efforts came up just short. Texas QB "
+            "Arch Manning clearly read and took offense to my article a "
+            "couple weeks ago, where I called him &ldquo;concerningly "
+            "average&rdquo;. Manning was surgical in the first half "
+            "highlighted by a 50-yard bomb TD pass to Ryan Wingo and a "
+            "rushing TD of his own, leading Texas to a 24-3 lead going into "
+            "the break. It felt like Ole Miss never even got off the bus. "
+            "Star QB Trinidad Chambliss has led an electrifying offense so "
+            "far this season for the Rebels and has been in conversations "
+            "as one of the best quarterbacks in the country. Unfortunately, "
+            "Chambliss and the Rebs looked like a high school JV team in "
+            "the first half. Maybe that&rsquo;s just a testament to the "
+            "strength of Texas&rsquo; defense, but this game felt like it "
+            "was over even with 30 minutes of football left to play.",
+
+            "I&rsquo;m not sure what Pete Golding told his squad at "
+            "halftime, but damn did they respond! We weren&rsquo;t even 2 "
+            "minutes into the second half when the Rebels&rsquo; defense "
+            "set the tone for the half with a huge strip sack on Manning "
+            "which led to a fumble-recovery TD for Ole Miss. Finally, we "
+            "had a game. Chambliss and the Rebel offense picked up on the "
+            "vibe and completely changed their tune the rest of the game. "
+            "Two quick touchdowns for Ole Miss followed and with 14 minutes "
+            "left in the 4th quarter, we were tied at 24-24! Texas had lost "
+            "all of their steam and completely passed the torch to Ole "
+            "Miss. There was no way the Longhorns were going to choke away "
+            "another lead, right? Texas just lost to Florida two weeks ago "
+            "after starting off the game with a 17-3 lead. Surely, a team "
+            "as good as Texas couldn&rsquo;t choke two in-conference games "
+            "in a 3-week span&hellip;",
+
+            "While Arch looked like a completely different player in the "
+            "first half, his struggles became evident once again in the "
+            "second half. Manning threw an absolutely horrible interception "
+            "into triple-coverage with the game tied at 24. This throw was "
+            "clip #1 in the &lsquo;Quarterbacks for Dummies: What Not To "
+            "Do&rsquo; training guide. Compared to his deep balls earlier "
+            "in the game, I think Arch may have been a little concussed "
+            "after taking a huge hit in the second half from an Ole Miss "
+            "defender. It was that bad. Thankfully, the Texas defense had "
+            "Manning&rsquo;s back and finally held the Rebels to a punt "
+            "after the interception. The Longhorns got the ball back with "
+            "about 10 minutes remaining and the entire field to gain. Texas "
+            "HC Steve Sarkisian finally remembered that his team can run "
+            "the ball and RB Raleek Brown wasted no time when his number "
+            "was called. Faced with a 2nd-and-9 at the Texas 21-yard line, "
+            "Brown was given the handoff and exploded for a 47-yard run, "
+            "putting Texas in Rebel territory. Two more running plays "
+            "followed and backup RB Michael Terry busted out 31 more yards "
+            "to put Texas 1st-and-Goal at the Ole Miss 1-yard line. The "
+            "Longhorns capped off their impressive drive with an incredible "
+            "play call, showing visions of Arch&rsquo;s HOF uncle, Peyton. "
+            "Bunched up under center in an I-formation, Arch dropped back "
+            "to hand the ball off to Brown where the entire stadium "
+            "expected a collision at the goal line. Instead, Arch had faked "
+            "the hand-off on a play action QB keeper and trotted towards "
+            "the end zone without a Rebel defender in sight.",
+
+            "Some late-game theatrics ensued but Ole Miss ended up coming "
+            "just short of a historic comeback. Texas would hold on to win "
+            "a thriller in Austin, 34-27. Both teams now have 2 losses, "
+            "making it do-or-die for the rest of the SEC gauntlet. To make "
+            "matters even worse for both squads, each team has an "
+            "absolutely brutal schedule to finish out the season. I would "
+            "be shocked if either team can find a way to finish 10-2. Texas "
+            "will finish off their season with matchups against Mississippi "
+            "State, #23 Mizzou, #15 LSU, Arkansas, and Texas A&amp;M. Ole "
+            "Miss&rsquo; path isn&rsquo;t any easier as they will face "
+            "Auburn, #3 Georgia, Oklahoma, and Mississippi State.",
+
+            "## Games to Watch: Week 9",
+
+            ["(#17) Florida @ (#3) Georgia",
+             "(#2) Ohio State @ USC",
+             "(#22) Arizona @ (#13) Texas Tech",
+             "(#5) Notre Dame @ Navy",
+             "(#1) Miami @ North Carolina",
+             "Auburn @ (#12) Ole Miss"],
+        ],
+    ),
+    dict(
+        slug="purgatory-in-the-palouse",
+        kind="Column",
+        title="Purgatory in the Palouse",
+        sub="How did Washington State get here, and how does it get out?",
+        author="Noah Labao",
+        date="Week 8",
+        body=[
+            {"img": [("wsu-sideline.jpg", "A Washington State head coach works the sideline with his play sheet", "50% 30%")]},
+
+            "Washington State has never been a blue blood, and it has never "
+            "needed to be. For most of the last three decades, the Cougars "
+            "were a team that could win the conference. They won Pac-10 "
+            "titles in 1997 and 2002, and the 1997 team went all the way to "
+            "Pasadena to face No. 1 Michigan in the Rose Bowl. In 2018 they "
+            "were a hair away from clinching the Pac-12 North. They were "
+            "also the team nobody wanted on the schedule. Visitors flew "
+            "into a regional airport, drove past miles of wheat and walked "
+            "into a 35,000-seat stadium where the wind and the cold did "
+            "half the work. A good team could show up in Pullman expecting "
+            "a win and leave with its season in pieces. For a generation, "
+            "Washington State was the trap game everyone else circled in "
+            "red. Now, at 1-7 and winless in a rebuilt Pac-12, fresh off a "
+            "home loss to Boise State, the Cougars are the ones getting "
+            "circled as an easy win. How did we get here?",
+
+            "The short version starts with Mike Leach. His Air Raid turned "
+            "Pullman into appointment television, and it peaked in 2018, "
+            "when Gardner Minshew threw for a Pac-12-record 4,779 yards and "
+            "the Cougars went a school-record 11-2 and finished tenth in "
+            "the country. Leach left for Mississippi State after the 2019 "
+            "season, and the program hasn&rsquo;t found steady footing "
+            "since. Nick Rolovich got a pandemic-shortened season and seven "
+            "more games before he was fired in October 2021 for refusing "
+            "the state&rsquo;s vaccine mandate. Jake Dickert steadied "
+            "things at 7-6, 5-7 and 8-4 while realignment emptied the "
+            "Pac-12 until only Washington State and Oregon State were left.",
+
+            "December 2024: Quarterback John Mateer, coming off a breakout "
+            "year that powered an 8-1 start, left for Oklahoma, and days "
+            "later Dickert left for Wake Forest before the bowl game. Jimmy "
+            "Rogers, fresh off an unbeaten FCS title at South Dakota State, "
+            "rebuilt the roster on the fly, went 6-6 and left for Iowa "
+            "State a year later. Now it&rsquo;s Kirby Moore, a first-time "
+            "head coach who has beaten only FCS Duquesne through eight "
+            "games. That&rsquo;s four full-time coaches since 2019, and "
+            "every exit took players and momentum out the door with it. The "
+            "losing is a symptom. The pattern is the problem. So what does "
+            "it take to break it?",
+
+            "None of this is a death sentence. Washington State still has "
+            "things most programs in its spot would envy: a fan base that "
+            "keeps making the drive, a brand that still shows up on "
+            "national broadcasts, a conference it can realistically win, "
+            "and a head coach who actually wants to be in Pullman. What it "
+            "doesn&rsquo;t have is a structure that lets any of that last. "
+            "Fixing that starts with money, because in this era everything "
+            "does.",
+
+            "Schools can now pay players directly and the biggest "
+            "departments are spending as fast as the rules allow. "
+            "Washington State isn&rsquo;t going to win a bidding war with "
+            "Oklahoma for a five-star recruit, and we shouldn&rsquo;t try. "
+            "Its edge has always been finding the overlooked 2 or 3 Star "
+            "and turning him into a pro prospect. The problem is that the "
+            "portal now lets richer programs collect those players as soon "
+            "as they break out, which is exactly what happened when Mateer "
+            "left amid reports of a seven-figure offer. The smartest use of "
+            "every NIL and revenue-sharing dollar in Pullman is retention: "
+            "paying to keep the quarterback, the left tackle and the "
+            "breakout receiver the staff already developed, so a good "
+            "season becomes the start of something instead of the end of "
+            "it.",
+
+            "That money has to come from somewhere, and Washington State "
+            "has more of it in its alumni base than its football budget "
+            "suggests. Jamie Kern Lima graduated summa cum laude from WSU "
+            "and later sold IT Cosmetics to L&rsquo;Or&eacute;al for $1.2 "
+            "billion. Edmund Schweitzer, the WSU-trained engineer behind "
+            "Pullman-based Schweitzer Engineering Laboratories, has already "
+            "given tens of millions to the university with his wife and his "
+            "company. Kurt Beecher Dammeier, the founder of Beecher&rsquo;s "
+            "Handmade Cheese, traces his love of food to discovering Cougar "
+            "Gold in Pullman. Sean Tresvant earned two degrees at WSU "
+            "before running marketing for the Jordan Brand and becoming CEO "
+            "of Taco Bell. Paul Allen was a WSU Regents Distinguished "
+            "Alumnus whose name is on the School for Global Animal Health, "
+            "though reaching that estate for athletics is a long shot. "
+            "Almost none of that goodwill has ever been pointed at "
+            "football. The athletic department needs to go after it on "
+            "purpose, with a real collective, a seat at the table for the "
+            "people writing checks, and a clear plan for what their money "
+            "buys. Pitched as an investment in the school&rsquo;s identity "
+            "rather than a bailout, it&rsquo;s a far easier sell.",
+
+            "Then there&rsquo;s the sideline. If Moore keeps underwhelming, "
+            "there are two roads. The first is to move on quickly and chase "
+            "a splash hire to wake up a tired fan base. But the pool of "
+            "coaches with real buzz who would choose a smaller-money league "
+            "is thin, and the last three hires proved that anyone good "
+            "enough to win in Pullman is good enough to be hired away from "
+            "it. A quick trigger would also make it five head coaches in "
+            "eight seasons. The second road is patience, and it&rsquo;s "
+            "probably the smarter one. Moore took over a roster rebuilt on "
+            "the fly, in a brand-new conference, in his first year running "
+            "a program. A real third season, judged on clear benchmarks "
+            "like bowl eligibility, a competitive Pac-12 record and a "
+            "portal class he manages to keep, would give the school a fair "
+            "answer instead of a panicked one. Whoever the coach is, the "
+            "contract matters as much as the hire. Buyouts that make "
+            "leaving expensive and an assistant salary pool that keeps good "
+            "coordinators in town are how a stepping stone becomes a "
+            "destination.",
+
+            "The plan on the field should play to what made Washington "
+            "State dangerous in the first place. Moore built his reputation "
+            "calling plays at Fresno State and Missouri, and an aggressive, "
+            "recognizable offense gives a quarterback a reason to pick "
+            "eastern Washington over a bigger name. The recruiting map "
+            "should start at home. Moore grew up in Prosser, about two and "
+            "a half hours from campus, and he can sell Washington, Idaho "
+            "and Oregon kids on staying close to home and being the face of "
+            "a comeback, a pitch no out-of-region power can match. In the "
+            "portal, the target isn&rsquo;t the most expensive player "
+            "available. It&rsquo;s the overlooked one who wants a starting "
+            "job and a place to prove people wrong, the same profile "
+            "Minshew fit in 2018.",
+
+            "Finally, Washington State has to win the league it actually "
+            "plays in. The rebuilt Pac-12, with Boise State, Fresno State, "
+            "San Diego State and Colorado State, isn&rsquo;t the conference "
+            "of the Rose Bowl era, but a title in it is the clearest path "
+            "back to national relevance and to a seat at the table when "
+            "realignment comes around again. That run starts at home. "
+            "Martin Stadium was once the place good teams dreaded visiting, "
+            "and making Saturdays in Pullman feel that way again, packed, "
+            "loud and miserable for the other side, is where every rebuild "
+            "begins.",
+
+            "Purgatory, after all, isn&rsquo;t the end of the story. "
+            "It&rsquo;s the waiting room. The fans still make the drive and "
+            "&lsquo;Ole Crimson still shows up on ESPN set after set; so if "
+            "you build it, we&rsquo;ll come. What Washington State "
+            "hasn&rsquo;t had since Leach left is the one thing that cost "
+            "nothing back then and costs almost everything now: time.",
+        ],
+    ),
+    dict(
+        slug="rookie-radar-kc-concepcion",
+        kind="Rookie Radar",
+        title="KC Concepcion, WR, Cleveland Browns",
+        author="Noah Labao",
+        date="Week 7",
+        team="browns",
+        body=[
+            {"img": [("concepcion-titans.jpg", "KC Concepcion turns upfield after a catch against the Titans", "45% 35%")]},
+
+            {"quote": "&ldquo;Did I stutter?&rdquo;",
+             "cite": "KC Concepcion"},
+
+            "Denzel Boston had been getting the highlight clips. In "
+            "Nashville, Concepcion got the targets, racking up a total of "
+            "ten, and Tennessee spent the afternoon regretting each one. A "
+            "career-best 129 yards, his first triple-digit game in the NFL. "
+            "Three carries for 23 more, the longest an 18-yard burst in the "
+            "fourth quarter that set up a Browns touchdown. Cleveland won "
+            "27-24 on a walk-off, stayed alone atop the AFC North at 5-2, "
+            "and the rookie came away with a Pepsi Rookie of the Week "
+            "nomination and a place among PFF&rsquo;s 15 highest-graded "
+            "first-year players. The Browns keep on rolling, as another "
+            "wideout on that Dawg Pound offense finally emerges to help "
+            "lighten the load for Deshaun.",
+
+            "## College Bio: NC State (2023 to 2024), Texas A&amp;M (2025)",
+
+            "Unsurprisingly, NC State found out quickly not to blink around "
+            "KC. Concepcion&rsquo;s true freshman season in 2023 rewrote "
+            "the Wolfpack&rsquo;s freshman record book: 71 receptions, 839 "
+            "yards, 10 touchdowns, plus 320 yards on the ground for good "
+            "measure. The ACC named him Rookie of the Year and Offensive "
+            "Rookie of the Year, and the FWAA put him on its Freshman "
+            "All-America team. Year two was leaner (53 catches, 460 yards, "
+            "six scores), so he packed for College Station. Texas A&amp;M "
+            "got the best version of him. In 2025 he caught 61 balls for "
+            "919 yards, topped the SEC with nine receiving touchdowns, "
+            "brought two punts back for scores on 456 return yards, and "
+            "finished fourth in the league with 1,450 all-purpose yards. "
+            "Three seasons, 185 catches, 2,218 yards, 25 receiving "
+            "touchdowns.",
+
+            "## High School Recruiting Profile: Julius L. Chambers HS "
+            "(Charlotte, NC)",
+
+            "The story starts in Rochester, New York, and picks up speed in "
+            "Charlotte, where his family moved when he was three. At "
+            "Chambers he collected two state rings, the 2019 and 2020 North "
+            "Carolina 4AA titles, and as a junior posted 36 catches, 458 "
+            "yards, eight receiving scores, and three punt-return "
+            "touchdowns. Scouting on Concepcion was drastic and oftentimes "
+            "inconsistent between mainstream ranking organizations. Rivals "
+            "saw a four-star and the No. 8 player in the state. Other "
+            "services had him as a three-star buried past No. 500 "
+            "nationally. NC State took the chance, and one season later the "
+            "debate was over.",
+
+            "Size isn&rsquo;t the selling point at 6-foot, 190 pounds. The "
+            "first two steps are. College scouts kept coming back to his "
+            "release off the line as one of the quickest in the class.",
+
+            "## Scheme Fit: Why He Works in Cleveland",
+
+            "As of right now, the Browns are blessed to have a WR room that "
+            "schematically shouldn&rsquo;t be there &ndash; a productive "
+            "multi-role wide receiver corps. Boston takes the top off, "
+            "while Concepcion lives underneath, where a crossing route can "
+            "turn into a footrace. Tennessee saw both halves of the plan on "
+            "Sunday, as Cleveland called concept after concept over the "
+            "middle and let his acceleration handle the rest. The handoffs "
+            "matter too. His college coaches used him as a runner and "
+            "returner, the Browns have started doing the same, and that "
+            "gives a run-heavy offense one more way to get the ball to its "
+            "best athletes. Through seven games he has 30 catches for 315 "
+            "yards, in a role that keeps getting bigger.",
+
+            "## Similarity Comp: Percy Harvin",
+
+            "In 2009, Minnesota took Percy Harvin 22nd overall; seventeen "
+            "years later, Cleveland grabbed Concepcion two picks later. The "
+            "overlap doesn&rsquo;t stop at the draft board, as Harvin came "
+            "out at 5-foot-11 and roughly 185 pounds, a 4.41 burner who did "
+            "his damage as a receiver, a ball carrier, and a return man, "
+            "and he parlayed that resume into Offensive Rookie of the Year. "
+            "Concepcion leans more receiver than runner (Harvin carried it "
+            "nearly 200 times at Florida), yet the job description reads "
+            "the same. Get him the ball in space. Hand it to him once or "
+            "twice. Make the first defender guess. Cleveland&rsquo;s Week 7 "
+            "game plan looked like it was drawn from Harvin&rsquo;s old "
+            "Vikings tape.",
+
+            "## On The Radar",
+
+            "A pair of rookies who also made noise in Week 7:",
+
+            ["Spencer Fano, OT, Cleveland Browns &mdash; Week 7: the "
+            "week&rsquo;s best PFF run-blocking grade in the league at "
+            "92.4, opening the lanes for Cleveland&rsquo;s surge on the "
+            "ground.",
+             "Caleb Douglas, WR, Miami Dolphins &mdash; Week 7: two catches, "
+            "two touchdowns. Our Week 1 watchlist pick doesn&rsquo;t need "
+            "many touches."],
+        ],
+    ),
+    dict(
+        slug="bake-or-shake-week-7",
+        kind="Bake or Shake",
+        title="Bake or Shake",
+        sub="Mayfield 7:1",
+        author="Nate Kjormoe",
+        date="Week 7",
+        team="buccaneers",
+        body=[
+            {"img": [("nate-mayfield-jersey.jpg", "Nate Kjormoe in a creamsicle Mayfield number 6 jersey, shot from behind", "50% 30%")]},
+
+            {"quote": "&ldquo;And on the 7th week, he rose again.&rdquo;",
+             "cite": "Mayfield 7:1"},
+
+            "I sat down last Sunday to watch good ol&rsquo; Baker Mayfield "
+            "make his return to the gridiron after his three-week absence. "
+            "As I attempted to find my journalistic nature, I grabbed a "
+            "notebook and planned to take some extensive, detailed notes on "
+            "the game. Recording every dropback, pass, completion, "
+            "incompletion, etc., that Baker made that afternoon.",
+
+            "Then I remembered&hellip;",
+
+            "This is BAKE or SHAKE!",
+
+            "We don&rsquo;t take notes here, we don&rsquo;t deeply pore "
+            "over the stats, and we certainly do not do simple math while "
+            "watching Baker Mayfield play fucking football!",
+
+            "Hell, we don&rsquo;t even make rational decisions when "
+            "watching Baker play football.",
+
+            "So here we are again, zero notes and pure belief in the return "
+            "of Baker Mayfield and hope for this Tampa Bay team. Now, as we "
+            "dive into Baker&rsquo;s Week 7 performance, let&rsquo;s do a "
+            "quick review of the numbers.",
+
+            "Baker threw for a respectable 64 passing yards&hellip; ah "
+            "shit, another SHAKE?",
+
+            "Not on my watch.",
+
+            "While 64 yards might not jump off the page, there is more to "
+            "this story than meets the eye. The story on October 25th, "
+            "2026, was of a team that finally learned to play as a unit. "
+            "The Buccaneers&rsquo; offensive line had one of its strongest "
+            "performances of the season in Week 7. Their line dominated the "
+            "Panthers&rsquo; defensive front from start to finish, helping "
+            "Tampa rush for 258 yards, including 171 yards before contact, "
+            "and 3 rushing touchdowns!",
+
+            "IF IT&rsquo;S NOT BROKE, DON&rsquo;T FUCKING FIX IT!",
+
+            "With Tampa&rsquo;s O-line dominating in the trenches of "
+            "Verdun, and their lead back Bucky Irving rushing for 106 yards "
+            "on 24 carries, why the hell does Baker need to throw the damn "
+            "ball?",
+
+            "For Baker, it&rsquo;s hard to succeed when the goalposts are "
+            "always moving. Oh, how easily people forget what Baker has "
+            "accomplished throughout his career. And this week, he returned "
+            "in just three weeks from a severe thumb injury and did what he "
+            "needed to do.",
+
+            "And what did he do? Glad you asked!",
+
+            "Baker Mayfield threw his 64 complimentary passing yards with a "
+            "109.7 passer rating! That outperformed Brock Purdy! You know, "
+            "the guy some people apparently think is the second coming of "
+            "Joe Montana!",
+
+            "Baker also threw for a touchdown, maneuvered when needed, "
+            "didn&rsquo;t take a single sack, and had 0 turnovers "
+            "(interceptions&hellip; or fumbles! I knew you would ask).",
+
+            "Baker did not need to throw for 300 yards and 3 touchdowns in "
+            "this game. His team had their leaders back, knew to trust in "
+            "his return, and played three phases of amazing football. Hell, "
+            "the defense got in on the fun with five sacks, two "
+            "interceptions, and a defensive touchdown of their own!",
+
+            "Incredible how one man can turn around the energy of a team.",
+
+            "Coulda swore there was a reason they paid him 165 million "
+            "dollars?",
+
+            "OH RIGHT!",
+
+            "Because he&rsquo;s the heart of the fucking team, and when "
+            "he&rsquo;s on the field, the boys in red and orange know they "
+            "can run through a wall, because they know Baker would!",
+
+            "And that, my friends, is exactly what the Buccaneers did. They "
+            "ran through a wall, and another, and another after that, until "
+            "the clock hit 0:00 and they had crumbled the Carolina Panthers "
+            "to rubble. Defeating them 43-13.",
+
+            "That&rsquo;s a 30-point victory on Baker&rsquo;s return.",
+
+            "A quiet night for Baker, maybe, but there were fireworks my "
+            "friends.",
+
+            "With just 12 seconds remaining in the first half, Baker, "
+            "rather than taking the easy way out and throwing quickly from "
+            "the pocket, scrambled to his right. With the eye of the tiger, "
+            "he located Tez Johnson in the end zone for a 14-yard dagger "
+            "with only 4 seconds left. Smothering the Panthers&rsquo; hopes "
+            "and dreams and converting them to the truth of Baker Mayfield.",
+
+            "Last week I called upon Tampa&rsquo;s team to show up for "
+            "Baker, and for the first time this season, they did.",
+
+            "But what was most important is that Mr. Mayfield himself came "
+            "back! He toughed out the pain, pushed aside the drama, and did "
+            "what he was born to do: play football. His team came to play "
+            "for him, especially his O-line, who buried that personal "
+            "vendetta of theirs I mentioned last week and finally blocked "
+            "for their leader.",
+
+            "Did I not say:",
+
+            {"quote": "&ldquo;If Tampa Bay can figure out how to protect its "
+            "quarterback for more than three seconds&hellip; there&rsquo;s "
+            "no reason this season can&rsquo;t turn around.&rdquo;",
+             "cite": "Bake or Shake, Weeks 1&ndash;3"},
+
+            "And they certainly fucking did on Sunday afternoon.",
+
+            "Moving forward, I expect nothing but the best from Baker. With "
+            "a team that&rsquo;s finally backing him up and his thumb "
+            "healing, the sky isn&rsquo;t even the limit for this "
+            "cast-down, unsung hero.",
+
+            "As the great Commissioner Gordon once said&hellip; "
+            "kinda&hellip;",
+
+            {"quote": "&ldquo;Baker isn&rsquo;t the hero Tampa Bay deserves, but "
+            "he&rsquo;s the one it needs right now.&rdquo;",
+             "cite": "Commissioner Gordon"},
+
+            "I stand behind Baker Mayfield moving into Week 8 against the "
+            "Falcons. And he is once again going to prove the doubters "
+            "wrong and deliver us our second BAKE of the season!",
+
+            "Oh, did I not already mention? As if you couldn&rsquo;t tell.",
+
+            "Week 7 Verdict: THAT&rsquo;S A MF BAKEEE!",
+
+            "<em>Ya boi, Nathanael Alan Kjormoe</em>",
+
+            "<em>Ed. Note: Moving forward, Baker Mayfield will remain my "
+            "starting fantasy QB. I&rsquo;m 5&ndash;2, and rain or shine, "
+            "Baker will start. Week 7: 6.66 points. Calling a BOOM in Week "
+            "8 now.</em>",
+        ],
+    ),
+    dict(
+        slug="week-7-rundown",
+        kind="State of the Football",
+        title="State of the Football",
+        sub="Week 7",
+        author="Adam Long",
+        date="Week 7",
+        body=[
+            {"img": [("vikings-takeaway.jpg", "Minnesota defenders celebrate a takeaway against the Colts", "50% 34%")]},
+
+            "The time is 10:33PM, the date is October 25th, 2026. We have "
+            "made it to the good old days, my friends. We are now fully "
+            "entrenched, elbow-deep into the real meat of the NFL season, "
+            "and I for one could not be happier. Most teams in the league "
+            "now squarely fit into one of three boxes. We have the real "
+            "contenders, the teams that I and most others predict will be "
+            "able to make strong runs into January. We have the Who Knows? "
+            "clubs, the teams who could either make it into the dance via a "
+            "wild card spot or finish the season losing ten straight. "
+            "Finally, we have the cannon fodder, the teams who purely exist "
+            "so the contenders can make their resumes look just a touch "
+            "better come playoff time.",
+
+            "I am in a delightful mood this evening as I sit down to pen "
+            "this particular recap, as this week just so happened to be one "
+            "of my favorites of the year. It was the Commanders&rsquo; Bye "
+            "Week, of course! I was very glad to not have to subject myself "
+            "to the self-flagellation that comes with the title of Diehard "
+            "Commanders Fan, if only for one Sunday. So without further "
+            "ado, let&rsquo;s talk ball.",
+
+            "A real clash of the titans in Chicago kicked off the week, "
+            "with the Bears emerging victorious over the visiting Patriots. "
+            "If you&rsquo;d like to take a gander at my full take on "
+            "Thursday&rsquo;s action, go <a "
+            "href='/posts/tnf-recap-patriots-bears'>here</a>. Sunday "
+            "started bright and early in the beautiful city of Paris, "
+            "France, where QB Aaron Rodgers led his Steelers to victory "
+            "over the freefalling New Orleans Saints. This was the first "
+            "NFL game ever to be played in France, and the timing could not "
+            "possibly have been any better. Paris is just beautiful this "
+            "time of year. Church facades burning in the sunrise, bird "
+            "songs accompanied by the wailing of sirens and gunshots. "
+            "Lovely stuff. The Steelers finally got a strong showing from "
+            "their expensive defense, holding Shough and the Saints to a "
+            "measly ten points. Rodgers and RB Jaylen Warren did just "
+            "enough to secure the W and improve to a surprising 5-2 mark on "
+            "the year.",
+
+            "The 49ers went down to Georgia, not for a fiddling contest, "
+            "but to play the Dirty Birds in Atlanta. Two teams on "
+            "completely different trajectories in this one coming into "
+            "Sunday. The Falcons were coming off a tough loss to the Bears "
+            "in which they were outmatched in every phase, and held a 2-4 "
+            "record. The Niners were coming off a close win against the "
+            "Commanders, but had won six straight and held one of the last "
+            "remaining undefeated records. Pretty easy one to pick, right? "
+            "Wrong. San Francisco was unable to get anything going against "
+            "the Falcons, who were propelled to victory by way of their "
+            "stout defense and a strong showing from QB Michael Penix Jr. "
+            "and WR Drake London. The substation has claimed numerous big "
+            "names in San Francisco so far this season, and the injuries "
+            "finally proved too much for the 49ers to overcome.",
+
+            "In Cincinnati, the battle of Skyline Chili vs. Chesapeake Bay "
+            "Crabcakes went down, a proxy war in the age-old clash between "
+            "Bengal and Raven. Baltimore QB Lamar Jackson did not play yet "
+            "again, and Cincinnati rolled to a three score victory due to "
+            "the strength of their defense and a return to form for QB Joe "
+            "Burrow and their offense. They scored all five of their "
+            "touchdowns in the second half, a blazing hot finish for one of "
+            "the most balanced teams in the league. Baltimore did not have "
+            "any answers for Cincinnati&rsquo;s passing attack, and QB "
+            "Snoop Huntley was unable to move the ball effectively in the "
+            "red area against a Bengal defense that has been better than "
+            "expected this year. Huntley did set a new career high mark for "
+            "passing yards, but it was too little, too late.",
+
+            "Down to the Carolinas we go, where the upstart Panthers hosted "
+            "the cellar-dwelling Tampa Bay Buccaneers. Carolina QB Bryce "
+            "Young has been one of the best signal callers in the league so "
+            "far this season, but he was absolutely suffocated by the "
+            "Bucs&rsquo; defense, and the Panthers were decimated utterly "
+            "and completely at home. A 30-point loss at home to a division "
+            "rival with one win is not a good look. Tampa Bay did return QB "
+            "Baker Mayfield in this contest, who had missed the last few "
+            "games with a thumb injury, but it was the ferocity of this "
+            "defense and the Buccaneer running game that left Charlotte "
+            "burning. RB Bucky Irving continues to excel, he has 300+ "
+            "rushing yards and three scores in his last three games. This "
+            "Tampa Bay team could still be sneaky down the stretch in a "
+            "very confounding division.",
+
+            "The New York Football Giants traveled south to Houston, where "
+            "RB Cam Skattebo figured out how to hold onto the football with "
+            "both hands in overtime. The red-hot Texans could not handle "
+            "the Giants&rsquo; rushing attack, and the three-headed monster "
+            "of Skattebo, Tracy, and Singletary propelled NYG to an upset "
+            "victory. New York actually looks relatively competent under "
+            "the guidance of QB JJ McCarthy. Eighteen kind of looks elite? "
+            "So don&rsquo;t take my word for anything, I guess. This Giants "
+            "front seven is honestly probably good enough to win a Super "
+            "Bowl, and the rest of the team is rounding out nicely as well "
+            "as the season goes on. This is what I was afraid of when "
+            "Harbaugh came to town. Super Bowl? No, probably not. NFC East "
+            "winner? Sigh.. probably.",
+
+            "In the Twin Cities, the Colts and Vikings squared off in one "
+            "of the most boring games I have ever had the displeasure of "
+            "watching. The Vikings offense still sucks, and RB Aaron Jones "
+            "aggravated a knee injury that will sideline him for at least "
+            "the next few weeks. Luckily for Minnesota, this is one of the "
+            "most insane defenses I have ever seen, and can absolutely "
+            "bring the Vikings their first ever Lombardi Trophy if the "
+            "offense is even league-average. I know you can&rsquo;t give "
+            "out MVP awards to coaches, but defensive coordinator Brian "
+            "Flores would get my vote in a world where they gave me one. "
+            "For Indianapolis, take solace in the sacking of GM Chris "
+            "Ballard, because right now that&rsquo;s pretty much all "
+            "you&rsquo;ve got. Minnesota is now the sole threat to the 1972 "
+            "Miami Dolphins with the only undefeated record left in the "
+            "league at 6-0, and the Colts are in hell.",
+
+            "Take a look at my recap of my Game of the Week <a "
+            "href='/posts/week-7-dolphins-jets'>here</a>. Yep. I know. "
+            "Dolphins/Jets was the best one this week? Yes. It was awesome. "
+            "Shut up.",
+
+            "On to the witching hour! Or I guess just the late slate. Can "
+            "Scott Hanson come up with a cooler name for the late window "
+            "games? Seems like there&rsquo;s a lot of meat left on that "
+            "bone for him. Browns vs. Titans was honestly pretty exciting, "
+            "and Cam Ward actually threw for more than 75 yards! 181 today. "
+            "The kid is heating up! He has only thrown for 200+ passing "
+            "yards once this season in seven games. Yikes. The Browns got a "
+            "victory on a field goal as time expired, propelled by a "
+            "breakout game from rookie WR KC Concepcion. Cleveland "
+            "possesses an embarrassment of riches in young talent on both "
+            "sides of the football, as Concepcion and fellow rookie WR "
+            "Denzel Boston both look incredible in year one. The Browns are "
+            "now 5-2, and it&rsquo;s no longer a fluke. Their defense is "
+            "genuinely elite, led by a very strong core of guys on rookie "
+            "deals. If QB Deshaun Watson can just not suck complete ass, "
+            "this team can be a perennial contender. Big ask, I know.",
+
+            "Denver vs. Arizona was surprising to me for a number of "
+            "reasons, chief among them being Bronco QB Bo Nix learned how "
+            "to play football again. A 62-yard TD sprint from Nix "
+            "highlighted his big day, a day where Denver scored 30 points "
+            "and Sean Payton finally got the offense rocking again. I was "
+            "less surprised by the final score, as Arizona is certifiably "
+            "Not Good and I think Denver is certifiably Good. Not much to "
+            "say on the Cardinal side, outside of the fact that I think "
+            "it&rsquo;s cool when a tight end leads the league in "
+            "receptions, so shout out to Arizona TE Trey McBride. And shout "
+            "out to all the tight ends out there, Happy National Tight Ends "
+            "Day!",
+
+            "A very interesting game in Detroit, where the Packers lost to "
+            "the Lions on a last second field goal. I&rsquo;m not going to "
+            "say a peep about the officiating in this one. Not one single "
+            "word. The fact that NFL referees feel like they need to prove "
+            "themselves to the nth degree this year after labor disputes in "
+            "the offseason is not only destroying the public&rsquo;s faith "
+            "in the integrity of the game, but also making a lot of "
+            "professional football borderline unwatchable. I&rsquo;m all "
+            "for labor disputes, but holy shit, the zebras need to relax. "
+            "The amount of costly penalties is hurting the product. "
+            "It&rsquo;s something every fan knows, and this year is the "
+            "worst it&rsquo;s ever been. Add in the broad legalization and "
+            "commercialization of sports gambling taking center stage on "
+            "every single commercial break, and it is getting genuinely "
+            "difficult to refute theories that Vegas is actually calling. "
+            "Roger Goodell, fix these officials. THEY ARE RUINING THE GAME. "
+            "Anyway, Green Bay got robbed due to two of the stupidest "
+            "roughing calls I have ever seen and Detroit improved to 4-2.",
+
+            "The Los Angeles Rams rolled over the Las Vegas Raiders in a "
+            "game that would&rsquo;ve effectively ended the Rams&rsquo; "
+            "season if they had lost. I am sad about the Raiders, it seems "
+            "like a lifetime ago that they were 3-0 and vibes in the desert "
+            "were high. They are now 3-4, and after getting blown out by "
+            "the Rams today and the Patriots a few weeks ago, it might be "
+            "time to see what you have in first overall pick QB Fernando "
+            "Mendoza? Kirko Chainz is still playing well, but with the "
+            "rapid regression of the defense, there&rsquo;s really not a "
+            "lot of options on the table for Vegas, specifically with the "
+            "Broncos and Chiefs both excelling within their division. Rams, "
+            "good job I guess? You beat up on a bad team like you were "
+            "supposed to. Do you think you&rsquo;re special or something? "
+            "Try beating a real team, like the Cardinals.",
+
+            "Finally, Sunday night had the Kansas City Chiefs flying to the "
+            "PNW to take on the defending champs. The Chiefs entered this "
+            "contest at 5-0 riding the hot hand (or foot, I guess) of RB "
+            "Kenneth Walker III, the Seahawks entered on a two game losing "
+            "skid due to costly turnovers from their QB Sam Darnold. In "
+            "short, the Chiefs were completely outmatched in every single "
+            "aspect of the game of football in this one. This Seahawks team "
+            "looked identical to the team that blew everyone out in the "
+            "playoffs last year. Darnold played effectively (outside of the "
+            "end zone pick), JSN is JSN (JBest SPlayer in the NLeague), and "
+            "this defense is the best in the league. I would give all of my "
+            "money to DraftKings if it meant getting to watch Mike "
+            "Macdonald&rsquo;s defense against Brian Flores&rsquo; defense "
+            "in the NFC championship this year. That would be so awesome. "
+            "That would probably end like 9-3 or something, and I would "
+            "love every minute of it.",
+
+            "Despite looking relatively competent offensively early in the "
+            "Monday night matchup, the Philadelphia Eagles have thrown in "
+            "the towel. Seems like GM Howie Roseman finally missed when he "
+            "paid DT Jalen Carter and DT Jordan Davis a combined $230 "
+            "million, as this whole defense is checked out. Props to Dallas "
+            "for getting the primetime win, I guess. Dak looked pretty "
+            "good, and Dallas was able to run the ball extremely well (200+ "
+            "yards!) on a team that has no fire. I fully expect a reckoning "
+            "in Philly, and soon. The Sirianni experiment worked out great "
+            "for you, Eagles fans, but now is the time to turn over a new "
+            "leaf.",
+
+            "Another week of ball in the books. Thanks again for following "
+            "along, we&rsquo;ll see you next week, same time, same place.",
+        ],
+    ),
+    dict(
+        slug="week-7-dolphins-jets",
+        kind="Game of the Week",
+        title="Miami 28, New York 25",
+        author="Adam Long",
+        date="Week 7",
+        teams=("dolphins", "jets"),
+        records=("1-5", "2-5"),
+        venue="MetLife Stadium, East Rutherford, New Jersey",
+        body=[
+            {"img": [("dolphins-td-metlife.jpg", "Ollie Gordon II raises both arms after a touchdown at MetLife Stadium", "50% 30%")]},
+
+            "Yes, I&rsquo;m just as surprised as you are. I didn&rsquo;t "
+            "think I was going to write one of these about either of these "
+            "teams all season, and now we&rsquo;ve got a good old fashioned "
+            "two for one. When you think offensive explosions, surely you "
+            "think about perennial Pro Bowl names like Malik Willis, Caleb "
+            "Douglas, and Omar Cooper Jr. I am so happy for Dolphins fans "
+            "that they no longer have to live in a world where their "
+            "favorite team is winless. Although I&rsquo;m not sure "
+            "they&rsquo;re so thrilled, as this is clearly a season for "
+            "Miami where every win means a worse shot at the Jeremiah Smith "
+            "sweepstakes. But to hell with tank talk, let&rsquo;s talk "
+            "Sunday&rsquo;s victory. Fins Up!",
+
+            "Our heroes in teal and orange got off to a fast start, as QB "
+            "Malik Willis marched his team down the field and scored on a "
+            "quick strike to rookie WR Caleb Douglas. Dolphins&rsquo; RB "
+            "Ollie Gordon II is an angry runner, and he has filled in very "
+            "nicely for De&rsquo;Von Achane in Miami&rsquo;s backfield. He "
+            "had a long, powerful run that moved the chains and helped "
+            "start the Fins off strong.",
+
+            "It did not take long for the Jets to respond, though, as QB "
+            "Geno Smith hit rookie WR Omar Cooper Jr. on a long ball that "
+            "got New York into the red area. Smith fired a rocket to TE "
+            "Mason Taylor a few plays later that had the score all knotted "
+            "up at sevens. Three drives so far in this one, and three "
+            "straight touchdowns to open the game, as Miami drove back down "
+            "the field and scored on a 1-yard Gordon II touchdown dive to "
+            "go up by a touchdown.",
+
+            "On the ensuing Jet possession, Smith made a poor decision to "
+            "throw the football to the incorrect team and thus squandered "
+            "solid New York field position. Luckily for Gang Green, Miami "
+            "also squandered their opportunity and had to give the ball "
+            "back to Smith. After a Jet punt, the Dolphins had the ball "
+            "with a few minutes left in the half and an opportunity to "
+            "steal a touchdown before the stoppage in play. Malik Willis "
+            "put the entire state of Florida on his back on this drive, "
+            "where he converted multiple fourth downs with his legs before "
+            "powering his way into the end zone to put Miami up 21-7 at the "
+            "half.",
+
+            "Two punts for both teams followed halftime, and a doink ended "
+            "a Jets drive that actually had their offense moving the chains "
+            "quite well. When they got the ball back, Cooper Jr. reminded "
+            "everyone that he has arrived as a true WR1 in this league in "
+            "his first year as a pro. Sorry Garrett Wilson, #11 is the best "
+            "player in this receiver room, he has been on an absolute tear "
+            "this year and shows no signs of slowing down. He had another "
+            "huge play on this drive, an incredible concentration catch "
+            "that set the Jets up nicely. Fast forward a few plays later, "
+            "and Smith hit (Guess who!) Cooper Jr. in the flat to get the "
+            "Jets back into the game with a touchdown.",
+
+            "After another Miami punt, Smith once again had his offense "
+            "rolling, slinging the ball around the yard like vintage Favre. "
+            "The Jets nearly scored on an RB Braelon Allen scamper that was "
+            "ruled down at the one, but a penalty pushed them back to the "
+            "five, and the Jets were unable to convert after Smith took a "
+            "bad sack. New York tacked on a field goal to cut the Dolphin "
+            "lead to 21-17.",
+
+            "Both offenses failed to score on their next drive, as multiple "
+            "players fell victim to the architecture of MetLife Stadium. "
+            "One of the main questions I would imagine architects ask "
+            "themselves when building a football stadium is &ldquo;Is the "
+            "sun going to get in anyone&rsquo;s eyes during the "
+            "game?&rdquo; But apparently I&rsquo;m much smarter than most "
+            "of these architects, as this is an issue that is much more "
+            "annoying than you would initially think. Anyway, Miami got the "
+            "ball back with five minutes remaining and a chance to ice the "
+            "game with a touchdown and grab their first W of the season. "
+            "What did Malik Willis do? He avoided a sack and threw a sick "
+            "sideline pass to Douglas, who broke a tackle and sprinted down "
+            "the sidelines to put the icing on the cake for the Fins. "
+            "Douglas was dealing with an injury at the beginning of the "
+            "year, but he looks as advertised and will certainly be a focal "
+            "point for a Dolphin offense that has been largely unable to "
+            "get it up so far this season.",
+
+            "But wait! It&rsquo;s not over yet! Smith captained his offense "
+            "back down the field and hit Taylor again on a 50-50 ball in "
+            "the end zone that the big tight end was able to secure to keep "
+            "the Jets&rsquo; hopes alive. After an extra shot at the "
+            "two-point conversion, the Jets converted on a quick pass from "
+            "Smith to&hellip; who else? Mason Taylor!",
+
+            "Fins&rsquo; ball with two minutes left. Gordon was rolling "
+            "through the New York run defense, but was stopped short of the "
+            "first down marker on a run that would&rsquo;ve effectively "
+            "ended the game. 4th and 1 now, and Miami HC Jeff Hafley had a "
+            "decision to make. Punt the ball back to Geno with time to "
+            "score, or trust your quarterback, who had been hooping all "
+            "game, to get the win? Hafley chose the latter. Willis dove "
+            "through the line on a sneak and won the game for Miami, their "
+            "first green mark on the year.",
+
+            "Congrats Dolphins, and congrats to all the NFL fans that "
+            "actually tuned into this one expecting a stinker and getting "
+            "handsomely rewarded with a great football game. I can&rsquo;t "
+            "imagine I&rsquo;ll be revisiting these teams at any point this "
+            "year, so Dolphins/Jets fans, drink it up.",
+        ],
+    ),
+    dict(
         slug="tnf-recap-patriots-bears",
         kind="Thursday Night Recap",
         title="Caleb Williams is the Best Quarterback in the NFL Right Now",
