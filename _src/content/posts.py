@@ -186,7 +186,7 @@ POSTS = [
             "Richardson postgame, a cathartic moment for a young man who "
             "has done everything right throughout his career and might "
             "finally be getting the most important thing when it comes to "
-            "quarterbacking, a front office who believes in him. The season "
+            "quarterbacking: a front office who believes in him. The season "
             "has been over for a long time for both of these teams, but one "
             "has to wonder if the Sirianni Era is done in the City of "
             "Brotherly Love.",
@@ -220,7 +220,7 @@ POSTS = [
             "zone. Get your heads out of the gutter, you sick bastards). "
             "Fernando Mendoza is innocent of all wrongdoing because he is a "
             "very easy guy to root for and his offensive line is made out "
-            "of EcoFriendly Recyclable Bath &amp; Tissue Paper (trademark). "
+            "of EcoFriendly Recyclable Bath &amp; Tissue Paper&trade;. "
             "Also his best receiver is a 4&rsquo;9&rdquo; running back. "
             "Anyway, the Chargers get a win in Week 14 and successfully "
             "avoid the #1 overall pick in the draft. Probably.",
@@ -283,7 +283,7 @@ POSTS = [
             "all the ingredients to an all-timer. Green Bay jumped out to a "
             "commanding 23-6 lead, but as all Packer fans know, no lead is "
             "safe when your head coach is Matt LaFleur. And (c&rsquo;mon, "
-            "say it with me!) NO ONE CIRCLES THE WAGONS LIKE THE "
+            "say it with me!) NOBODY CIRCLES THE WAGONS LIKE THE "
             "BUFFALLOOOOO BILLLLS!!!!!! QB Josh Allen finally remembered "
             "that he was Josh Allen after struggling recently, and put "
             "together a performance befitting a player of his caliber. "
