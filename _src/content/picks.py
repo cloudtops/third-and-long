@@ -15,48 +15,40 @@
 # bar. Score is written winner-first, exactly as it should print. Six picks
 # fill the grid at three rows of two; four and eight also sit evenly. Keep the
 # names in the same order across games so the cards read as a set.
+#
+# Add result="Club 24-17" once a game is played and the next build folds it
+# into the pick record.
 
 TITLE = "Staff Primetime Predictions"
-WEEK = "Week 6"
+WEEK = "Week 14"
 
 GAMES = [
     dict(
         slot="Thursday Night Football",
-        game="Seahawks 3-2 at Broncos 3-2",
-        result="Broncos 17-14",
+        game="Vikings 9-3 at Patriots 7-5",
+        result="Vikings 10-9",
         picks="""
-        Chase Mooney, Seahawks, 21-17
-        Noah Irving, Seahawks, 16-13
-        Daniel Brents, Broncos, 17-13
-        Noah Labao, Seahawks, 27-21
-        Henry Houghton, Seahawks, 23-17
-        Adam Long, Seahawks, 33-24
+        Chase Mooney, Vikings, 27-23
+        Noah Irving, Patriots, 23-20
+        Daniel Brents, Vikings, 17-14
+        Noah Labao, Vikings, 16-13
+        Henry Houghton, Vikings, 23-16
+        Nate Kjormoe, Vikings, 23-20
+        Adam Long, Vikings, 23-10
         """,
     ),
     dict(
         slot="Sunday Night Football",
-        game="Cowboys 2-3 at Packers 3-2",
-        result="Packers 23-13",
+        game="Bills 10-2 at Packers 7-5",
+        result="Bills 40-37",
         picks="""
-        Chase Mooney, Packers, 24-17
-        Noah Irving, Cowboys, 27-24
-        Daniel Brents, Cowboys, 30-21
-        Noah Labao, Packers, 27-24
-        Henry Houghton, Cowboys, 31-24
-        Adam Long, Packers, 30-21
-        """,
-    ),
-    dict(
-        slot="Monday Night Football",
-        game="Commanders 1-3-1 at 49ers 5-0",
-        result="49ers 23-17",
-        picks="""
-        Chase Mooney, 49ers, 24-10
-        Noah Irving, 49ers, 31-13
-        Daniel Brents, 49ers, 28-24
-        Noah Labao, 49ers, 28-13
-        Henry Houghton, 49ers, 34-23
-        Adam Long, Commanders, 31-27
+        Chase Mooney, Bills, 26-24
+        Noah Irving, Bills, 30-20
+        Daniel Brents, Bills, 33-30
+        Noah Labao, Bills, 33-24
+        Henry Houghton, Bills, 30-23
+        Nate Kjormoe, Bills, 27-20
+        Adam Long, Bills, 35-33
         """,
     ),
 ]

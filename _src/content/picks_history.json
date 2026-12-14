@@ -112,5 +112,946 @@
     "31-27"
    ]
   ]
+ },
+ {
+  "week": "Week 7",
+  "slot": "Thursday Night Football",
+  "game": "Patriots 4-2 at Bears 4-2",
+  "result": "Bears 30-24",
+  "picks": [
+   [
+    "Chase Mooney",
+    "patriots",
+    "27-23"
+   ],
+   [
+    "Noah Irving",
+    "bears",
+    "30-24"
+   ],
+   [
+    "Daniel Brents",
+    "patriots",
+    "24-23"
+   ],
+   [
+    "Noah Labao",
+    "bears",
+    "23-16"
+   ],
+   [
+    "Henry Houghton",
+    "bears",
+    "30-21"
+   ],
+   [
+    "Nate Kjormoe",
+    "bears",
+    "28-20"
+   ],
+   [
+    "Adam Long",
+    "bears",
+    "35-29"
+   ]
+  ]
+ },
+ {
+  "week": "Week 7",
+  "slot": "Sunday Night Football",
+  "game": "Chiefs 5-0 at Seahawks 3-3",
+  "result": "Seahawks 20-3",
+  "picks": [
+   [
+    "Chase Mooney",
+    "seahawks",
+    "23-17"
+   ],
+   [
+    "Noah Irving",
+    "chiefs",
+    "24-20"
+   ],
+   [
+    "Daniel Brents",
+    "chiefs",
+    "23-17"
+   ],
+   [
+    "Noah Labao",
+    "chiefs",
+    "24-21"
+   ],
+   [
+    "Henry Houghton",
+    "seahawks",
+    "23-20"
+   ],
+   [
+    "Nate Kjormoe",
+    "seahawks",
+    "20-17"
+   ],
+   [
+    "Adam Long",
+    "chiefs",
+    "20-19"
+   ]
+  ]
+ },
+ {
+  "week": "Week 7",
+  "slot": "Monday Night Football",
+  "game": "Cowboys 2-4 at Eagles 2-4",
+  "result": "Cowboys 38-21",
+  "picks": [
+   [
+    "Chase Mooney",
+    "cowboys",
+    "24-17"
+   ],
+   [
+    "Noah Irving",
+    "cowboys",
+    "27-20"
+   ],
+   [
+    "Daniel Brents",
+    "cowboys",
+    "24-15"
+   ],
+   [
+    "Noah Labao",
+    "cowboys",
+    "24-20"
+   ],
+   [
+    "Henry Houghton",
+    "cowboys",
+    "24-19"
+   ],
+   [
+    "Nate Kjormoe",
+    "cowboys",
+    "27-13"
+   ],
+   [
+    "Adam Long",
+    "cowboys",
+    "24-13"
+   ]
+  ]
+ },
+ {
+  "week": "Week 8",
+  "slot": "Thursday Night Football",
+  "game": "Panthers 3-3 at Packers 4-3",
+  "result": "Packers 27-19",
+  "picks": [
+   [
+    "Chase Mooney",
+    "packers",
+    "24-14"
+   ],
+   [
+    "Noah Irving",
+    "packers",
+    "28-17"
+   ],
+   [
+    "Daniel Brents",
+    "packers",
+    "24-20"
+   ],
+   [
+    "Noah Labao",
+    "packers",
+    "27-21"
+   ],
+   [
+    "Henry Houghton",
+    "packers",
+    "27-18"
+   ],
+   [
+    "Nate Kjormoe",
+    "packers",
+    "27-21"
+   ],
+   [
+    "Adam Long",
+    "panthers",
+    "34-30"
+   ]
+  ]
+ },
+ {
+  "week": "Week 8",
+  "slot": "Sunday Night Football",
+  "game": "Eagles 2-5 at Commanders 1-4-1",
+  "result": "Commanders 27-10",
+  "picks": [
+   [
+    "Chase Mooney",
+    "commanders",
+    "17-6"
+   ],
+   [
+    "Noah Irving",
+    "commanders",
+    "27-13"
+   ],
+   [
+    "Daniel Brents",
+    "commanders",
+    "20-15"
+   ],
+   [
+    "Noah Labao",
+    "commanders",
+    "23-17"
+   ],
+   [
+    "Henry Houghton",
+    "commanders",
+    "30-23"
+   ],
+   [
+    "Nate Kjormoe",
+    "commanders",
+    "24-21"
+   ],
+   [
+    "Adam Long",
+    "commanders",
+    "45-0"
+   ]
+  ]
+ },
+ {
+  "week": "Week 8",
+  "slot": "Monday Night Football",
+  "game": "Bears 5-2 at Seahawks 4-3",
+  "result": "Bears 34-17",
+  "picks": [
+   [
+    "Chase Mooney",
+    "seahawks",
+    "34-28"
+   ],
+   [
+    "Noah Irving",
+    "seahawks",
+    "24-23"
+   ],
+   [
+    "Daniel Brents",
+    "bears",
+    "30-24"
+   ],
+   [
+    "Noah Labao",
+    "seahawks",
+    "31-27"
+   ],
+   [
+    "Henry Houghton",
+    "bears",
+    "27-19"
+   ],
+   [
+    "Nate Kjormoe",
+    "seahawks",
+    "31-17"
+   ],
+   [
+    "Adam Long",
+    "seahawks",
+    "22-16"
+   ]
+  ]
+ },
+ {
+  "week": "Week 9",
+  "slot": "Thursday Night Football",
+  "game": "Jaguars 5-2 at Ravens 4-4",
+  "result": "Jaguars 33-10",
+  "picks": [
+   [
+    "Chase Mooney",
+    "jaguars",
+    "20-13"
+   ],
+   [
+    "Noah Irving",
+    "jaguars",
+    "27-17"
+   ],
+   [
+    "Daniel Brents",
+    "jaguars",
+    "31-16"
+   ],
+   [
+    "Noah Labao",
+    "jaguars",
+    "27-13"
+   ],
+   [
+    "Henry Houghton",
+    "jaguars",
+    "26-17"
+   ],
+   [
+    "Nate Kjormoe",
+    "jaguars",
+    "28-13"
+   ],
+   [
+    "Adam Long",
+    "jaguars",
+    "33-21"
+   ]
+  ]
+ },
+ {
+  "week": "Week 9",
+  "slot": "Sunday Night Football",
+  "game": "Buccaneers 3-5 at Bears 6-2",
+  "result": "Bears 27-24",
+  "picks": [
+   [
+    "Chase Mooney",
+    "bears",
+    "34-17"
+   ],
+   [
+    "Noah Irving",
+    "bears",
+    "30-10"
+   ],
+   [
+    "Daniel Brents",
+    "bears",
+    "24-21"
+   ],
+   [
+    "Noah Labao",
+    "bears",
+    "26-20"
+   ],
+   [
+    "Henry Houghton",
+    "bears",
+    "27-16"
+   ],
+   [
+    "Nate Kjormoe",
+    "buccaneers",
+    "27-24"
+   ],
+   [
+    "Adam Long",
+    "bears",
+    "29-17"
+   ]
+  ]
+ },
+ {
+  "week": "Week 9",
+  "slot": "Monday Night Football",
+  "game": "Bills 6-1 at Vikings 6-1",
+  "result": "Bills 23-6",
+  "picks": [
+   [
+    "Chase Mooney",
+    "bills",
+    "17-13"
+   ],
+   [
+    "Noah Irving",
+    "bills",
+    "24-9"
+   ],
+   [
+    "Daniel Brents",
+    "vikings",
+    "21-17"
+   ],
+   [
+    "Noah Labao",
+    "bills",
+    "23-20"
+   ],
+   [
+    "Henry Houghton",
+    "bills",
+    "26-23"
+   ],
+   [
+    "Nate Kjormoe",
+    "bills",
+    "24-13"
+   ],
+   [
+    "Adam Long",
+    "bills",
+    "22-19"
+   ]
+  ]
+ },
+ {
+  "week": "Week 10",
+  "slot": "Thursday Night Football",
+  "game": "Commanders 2-5-1 at Giants 5-2-1",
+  "result": "Commanders 24-21",
+  "picks": [
+   [
+    "Chase Mooney",
+    "giants",
+    "21-17"
+   ],
+   [
+    "Noah Irving",
+    "commanders",
+    "27-24"
+   ],
+   [
+    "Daniel Brents",
+    "commanders",
+    "27-20"
+   ],
+   [
+    "Noah Labao",
+    "commanders",
+    "24-21"
+   ],
+   [
+    "Henry Houghton",
+    "giants",
+    "23-17"
+   ],
+   [
+    "Nate Kjormoe",
+    "commanders",
+    "23-20"
+   ],
+   [
+    "Adam Long",
+    "commanders",
+    "31-26"
+   ]
+  ]
+ },
+ {
+  "week": "Week 10",
+  "slot": "Sunday Night Football",
+  "game": "Steelers 6-2 at Bengals 6-2",
+  "result": "Bengals 38-18",
+  "picks": [
+   [
+    "Chase Mooney",
+    "bengals",
+    "24-14"
+   ],
+   [
+    "Noah Irving",
+    "bengals",
+    "30-20"
+   ],
+   [
+    "Daniel Brents",
+    "steelers",
+    "21-17"
+   ],
+   [
+    "Noah Labao",
+    "steelers",
+    "27-17"
+   ],
+   [
+    "Henry Houghton",
+    "bengals",
+    "30-17"
+   ],
+   [
+    "Nate Kjormoe",
+    "bengals",
+    "27-20"
+   ],
+   [
+    "Adam Long",
+    "bengals",
+    "38-20"
+   ]
+  ]
+ },
+ {
+  "week": "Week 10",
+  "slot": "Monday Night Football",
+  "game": "Chargers 0-8 at Ravens 4-5",
+  "result": "Chargers 23-20",
+  "picks": [
+   [
+    "Chase Mooney",
+    "ravens",
+    "24-17"
+   ],
+   [
+    "Noah Irving",
+    "ravens",
+    "17-13"
+   ],
+   [
+    "Daniel Brents",
+    "ravens",
+    "21-10"
+   ],
+   [
+    "Noah Labao",
+    "chargers",
+    "21-20"
+   ],
+   [
+    "Henry Houghton",
+    "chargers",
+    "23-17"
+   ],
+   [
+    "Nate Kjormoe",
+    "chargers",
+    "20-17"
+   ],
+   [
+    "Adam Long",
+    "ravens",
+    "17-11"
+   ]
+  ]
+ },
+ {
+  "week": "Week 11",
+  "slot": "Thursday Night Football",
+  "game": "Colts 3-7 at Texans 3-6",
+  "result": "Texans 26-3",
+  "picks": [
+   [
+    "Chase Mooney",
+    "texans",
+    "17-7"
+   ],
+   [
+    "Noah Irving",
+    "texans",
+    "23-13"
+   ],
+   [
+    "Daniel Brents",
+    "texans",
+    "31-17"
+   ],
+   [
+    "Noah Labao",
+    "texans",
+    "31-10"
+   ],
+   [
+    "Henry Houghton",
+    "texans",
+    "27-17"
+   ],
+   [
+    "Nate Kjormoe",
+    "texans",
+    "27-17"
+   ],
+   [
+    "Adam Long",
+    "texans",
+    "31-20"
+   ]
+  ]
+ },
+ {
+  "week": "Week 11",
+  "slot": "Sunday Night Football",
+  "game": "Vikings 7-2 at 49ers 8-1",
+  "result": "49ers 35-10",
+  "picks": [
+   [
+    "Chase Mooney",
+    "vikings",
+    "27-20"
+   ],
+   [
+    "Noah Irving",
+    "49ers",
+    "23-17"
+   ],
+   [
+    "Noah Labao",
+    "vikings",
+    "28-20"
+   ],
+   [
+    "Henry Houghton",
+    "vikings",
+    "27-23"
+   ],
+   [
+    "Nate Kjormoe",
+    "vikings",
+    "23-20"
+   ],
+   [
+    "Adam Long",
+    "vikings",
+    "38-17"
+   ]
+  ]
+ },
+ {
+  "week": "Week 11",
+  "slot": "Monday Night Football",
+  "game": "Bengals 7-2 at Commanders 3-5-1",
+  "result": "Commanders 22-20",
+  "picks": [
+   [
+    "Chase Mooney",
+    "bengals",
+    "24-17"
+   ],
+   [
+    "Noah Irving",
+    "bengals",
+    "38-27"
+   ],
+   [
+    "Daniel Brents",
+    "bengals",
+    "30-24"
+   ],
+   [
+    "Noah Labao",
+    "bengals",
+    "33-14"
+   ],
+   [
+    "Henry Houghton",
+    "bengals",
+    "33-20"
+   ],
+   [
+    "Nate Kjormoe",
+    "bengals",
+    "30-21"
+   ],
+   [
+    "Adam Long",
+    "commanders",
+    "38-33"
+   ]
+  ]
+ },
+ {
+  "week": "Week 12",
+  "slot": "Sunday Night Football",
+  "game": "Raiders 4-7 at Browns 6-4",
+  "result": "Raiders 00-00",
+  "picks": [
+   [
+    "Chase Mooney",
+    "browns",
+    "24-21"
+   ],
+   [
+    "Noah Irving",
+    "browns",
+    "20-16"
+   ],
+   [
+    "Daniel Brents",
+    "raiders",
+    "27-20"
+   ],
+   [
+    "Noah Labao",
+    "browns",
+    "21-13"
+   ],
+   [
+    "Henry Houghton",
+    "browns",
+    "23-20"
+   ],
+   [
+    "Nate Kjormoe",
+    "raiders",
+    "23-20"
+   ],
+   [
+    "Adam Long",
+    "raiders",
+    "24-20"
+   ]
+  ]
+ },
+ {
+  "week": "Week 12",
+  "slot": "Monday Night Football",
+  "game": "Panthers 5-5 at Buccaneers 3-7",
+  "result": "Panthers 38-00",
+  "picks": [
+   [
+    "Chase Mooney",
+    "panthers",
+    "21-20"
+   ],
+   [
+    "Noah Irving",
+    "buccaneers",
+    "26-20"
+   ],
+   [
+    "Daniel Brents",
+    "buccaneers",
+    "17-14"
+   ],
+   [
+    "Noah Labao",
+    "buccaneers",
+    "24-20"
+   ],
+   [
+    "Henry Houghton",
+    "panthers",
+    "26-23"
+   ],
+   [
+    "Nate Kjormoe",
+    "buccaneers",
+    "27-23"
+   ],
+   [
+    "Adam Long",
+    "panthers",
+    "24-16"
+   ]
+  ]
+ },
+ {
+  "week": "Week 13",
+  "slot": "Thursday Night Football",
+  "game": "Chiefs 8-3 at Rams 7-4",
+  "result": "Chiefs 17-10",
+  "picks": [
+   [
+    "Chase Mooney",
+    "rams",
+    "30-24"
+   ],
+   [
+    "Noah Irving",
+    "chiefs",
+    "30-27"
+   ],
+   [
+    "Daniel Brents",
+    "chiefs",
+    "21-17"
+   ],
+   [
+    "Noah Labao",
+    "rams",
+    "28-20"
+   ],
+   [
+    "Henry Houghton",
+    "rams",
+    "27-20"
+   ],
+   [
+    "Nate Kjormoe",
+    "chiefs",
+    "27-17"
+   ],
+   [
+    "Adam Long",
+    "chiefs",
+    "27-23"
+   ]
+  ]
+ },
+ {
+  "week": "Week 13",
+  "slot": "Sunday Night Football",
+  "game": "Texans 5-6 at Steelers 7-4",
+  "result": "Steelers 13-10",
+  "picks": [
+   [
+    "Chase Mooney",
+    "steelers",
+    "21-14"
+   ],
+   [
+    "Noah Irving",
+    "texans",
+    "24-13"
+   ],
+   [
+    "Daniel Brents",
+    "texans",
+    "17-10"
+   ],
+   [
+    "Noah Labao",
+    "texans",
+    "20-14"
+   ],
+   [
+    "Henry Houghton",
+    "steelers",
+    "20-18"
+   ],
+   [
+    "Nate Kjormoe",
+    "texans",
+    "23-17"
+   ],
+   [
+    "Adam Long",
+    "texans",
+    "27-23"
+   ]
+  ]
+ },
+ {
+  "week": "Week 13",
+  "slot": "Monday Night Football",
+  "game": "Cowboys 5-7 at Seahawks 6-5",
+  "result": "Seahawks 36-10",
+  "picks": [
+   [
+    "Chase Mooney",
+    "seahawks",
+    "17-13"
+   ],
+   [
+    "Noah Irving",
+    "seahawks",
+    "30-27"
+   ],
+   [
+    "Daniel Brents",
+    "seahawks",
+    "24-20"
+   ],
+   [
+    "Noah Labao",
+    "seahawks",
+    "21-20"
+   ],
+   [
+    "Henry Houghton",
+    "cowboys",
+    "30-27"
+   ],
+   [
+    "Nate Kjormoe",
+    "seahawks",
+    "31-23"
+   ],
+   [
+    "Adam Long",
+    "seahawks",
+    "26-20"
+   ]
+  ]
+ },
+ {
+  "week": "Week 14",
+  "slot": "Thursday Night Football",
+  "game": "Vikings 9-3 at Patriots 7-5",
+  "result": "Vikings 10-9",
+  "picks": [
+   [
+    "Chase Mooney",
+    "vikings",
+    "27-23"
+   ],
+   [
+    "Noah Irving",
+    "patriots",
+    "23-20"
+   ],
+   [
+    "Daniel Brents",
+    "vikings",
+    "17-14"
+   ],
+   [
+    "Noah Labao",
+    "vikings",
+    "16-13"
+   ],
+   [
+    "Henry Houghton",
+    "vikings",
+    "23-16"
+   ],
+   [
+    "Nate Kjormoe",
+    "vikings",
+    "23-20"
+   ],
+   [
+    "Adam Long",
+    "vikings",
+    "23-10"
+   ]
+  ]
+ },
+ {
+  "week": "Week 14",
+  "slot": "Sunday Night Football",
+  "game": "Bills 10-2 at Packers 7-5",
+  "result": "Bills 40-37",
+  "picks": [
+   [
+    "Chase Mooney",
+    "bills",
+    "26-24"
+   ],
+   [
+    "Noah Irving",
+    "bills",
+    "30-20"
+   ],
+   [
+    "Daniel Brents",
+    "bills",
+    "33-30"
+   ],
+   [
+    "Noah Labao",
+    "bills",
+    "33-24"
+   ],
+   [
+    "Henry Houghton",
+    "bills",
+    "30-23"
+   ],
+   [
+    "Nate Kjormoe",
+    "bills",
+    "27-20"
+   ],
+   [
+    "Adam Long",
+    "bills",
+    "35-33"
+   ]
+  ]
  }
 ]
