@@ -292,6 +292,24 @@ POSTS = [
             "record, good for best in the conference. The Bills are back, "
             "baby! As long as they don&rsquo;t have to play Nix or Mahomes "
             "in the playoffs, they should be fine.",
+
+            "Finally, the Jacksonville Jaguars played a gracious host to "
+            "the Pittsburgh Steelers on Monday Night Football. Not too "
+            "gracious though, as they beat the living hell out of the "
+            "Steelers, a three-score game that was never really close after "
+            "the first quarter. A Florida downpour dampened the ability of "
+            "Steeler QB Mason Rudolph, who was largely ineffective in the "
+            "rain. His counterpart in Jags&rsquo; QB Trevor Lawrence was no "
+            "better, failing to eclipse 200 passing yards and throwing an "
+            "interception. Lawrence is more innocent than Rudolph, as the "
+            "Jaguars running game did enough to keep things out of reach "
+            "for Pittsburgh. After a sleepy few weeks, Jacksonville "
+            "reasserts themselves as playoff contenders, even considering "
+            "how badly this team has been hamstrung by injuries. Pittsburgh "
+            "is frisky but will probably miss out on postseason festivities.",
+
+            "Alrighty, that&rsquo;s all from me this week, folks. See you "
+            "next week!",
         ],
     ),
     dict(

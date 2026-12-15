@@ -54,6 +54,7 @@ GAMES = [
     dict(
         slot="Monday Night Football",
         game="Steelers 8-4 at Jaguars 8-4",
+        result="Jaguars 27-9",
         picks="""
         Chase Mooney, Jaguars, 28-16
         Noah Irving, Jaguars, 27-13
