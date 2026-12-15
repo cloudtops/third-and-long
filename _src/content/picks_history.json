@@ -1053,5 +1053,48 @@
     "35-33"
    ]
   ]
+ },
+ {
+  "week": "Week 14",
+  "slot": "Monday Night Football",
+  "game": "Steelers 8-4 at Jaguars 8-4",
+  "result": "",
+  "picks": [
+   [
+    "Chase Mooney",
+    "jaguars",
+    "28-16"
+   ],
+   [
+    "Noah Irving",
+    "jaguars",
+    "27-13"
+   ],
+   [
+    "Daniel Brents",
+    "jaguars",
+    "24-17"
+   ],
+   [
+    "Noah Labao",
+    "jaguars",
+    "21-16"
+   ],
+   [
+    "Henry Houghton",
+    "jaguars",
+    "24-20"
+   ],
+   [
+    "Nate Kjormoe",
+    "steelers",
+    "23-17"
+   ],
+   [
+    "Adam Long",
+    "steelers",
+    "26-20"
+   ]
+  ]
  }
 ]

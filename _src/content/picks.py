@@ -51,4 +51,17 @@ GAMES = [
         Adam Long, Bills, 35-33
         """,
     ),
+    dict(
+        slot="Monday Night Football",
+        game="Steelers 8-4 at Jaguars 8-4",
+        picks="""
+        Chase Mooney, Jaguars, 28-16
+        Noah Irving, Jaguars, 27-13
+        Daniel Brents, Jaguars, 24-17
+        Noah Labao, Jaguars, 21-16
+        Henry Houghton, Jaguars, 24-20
+        Nate Kjormoe, Steelers, 23-17
+        Adam Long, Steelers, 26-20
+        """,
+    ),
 ]
