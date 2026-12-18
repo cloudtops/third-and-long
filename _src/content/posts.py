@@ -28,6 +28,132 @@
 
 POSTS = [
     dict(
+        slug="bake-or-shake-week-14",
+        kind="Bake or Shake",
+        title="Bake or Shake",
+        author="Nate Kjormoe",
+        date="Week 14",
+        team="buccaneers",
+        card_band=830,
+        body=[
+            {"img": [("mayfield-week-14.jpg", "Baker Mayfield celebrating with both arms raised in a red Buccaneers jersey", "48% 25%")]},
+
+            "High tidy, Christ almighty, who the hell is he?",
+
+            "He&rsquo;s goddamn, bing bam, Baker Fucking Mayfield!!!!",
+
+            "For weeks I&rsquo;ve been praying, lighting that Baker Mayfield "
+            "candle, and just hoping for a true-to-form dominant "
+            "performance from Baker Mayfield. And folks, I got myself that "
+            "game in Week 14.",
+
+            "Fucking finally!",
+
+            "The Baker Mayfield-led Buccaneers went into Baltimore this "
+            "past Sunday and made a statement for the ages! Continuing the "
+            "Ravens&rsquo; abysmal losing streak, stacking on loss number 8 "
+            "this past week. And they did it on the mighty shoulders of Mr. "
+            "Mayfield himself.",
+
+            "This game wasn&rsquo;t a 0-completion BAKE, it wasn&rsquo;t a "
+            "run-first win with Baker as the supporting cast BAKE. It was "
+            "1000%, no questions asked, the truest and sweetest BAKE from "
+            "the man himself I ever did see. And no one can take that away "
+            "from me&hellip; I mean Baker.",
+
+            "Baker&rsquo;s stat line for this game was nothing less than "
+            "incredible. Baker completed 35/47 passes at a 74.5% completion "
+            "percentage, for 306 total yards and 4 touchdown passes! "
+            "That&rsquo;s a 119.6 passer rating, which ranked 7th for Week "
+            "14 out of 30 starting QBs.",
+
+            "But who&rsquo;s counting? ME! I&rsquo;m fucking counting!",
+
+            "Now, the stats do really jump off the page when reading them. "
+            "But they don&rsquo;t even compare to how Baker jumped off the "
+            "screen watching him live. These are the types of games that "
+            "made me fall in love with the gridiron hero. He was, shall I "
+            "say&hellip; Electric!",
+
+            "Although Baker did take 6 sacks in the game, he was pressured "
+            "a total of 16 times, managing to avoid being sacked on 10 of "
+            "those occasions. My boy was scrambling like Sunday morning "
+            "eggs at your local Denny&rsquo;s. And the most impressive "
+            "escape came in the second quarter with the Buccaneers trailing "
+            "by 9. 2nd &amp; goal, big man Roquan Smith came barreling down "
+            "on Baker and wrapped his grubby hands around Baker&rsquo;s "
+            "leg, and took him awkwardly to the ground for another "
+            "sack&hellip;",
+
+            "HA HA HA, you fucking thought, Roquan!",
+
+            "As Baker was being pulled to the ground, he made a play that "
+            "if it wasn&rsquo;t coming from him, I wouldn&rsquo;t have "
+            "believed really happened. Roquan Smith had ahold of "
+            "Baker&rsquo;s lower leg around the 16-yard line. While falling "
+            "backward, with his leg fully engulfed, Baker managed to "
+            "deliver a piss missile to Ted Hurst.",
+
+            "Well, it was more of a lob if I&rsquo;m being honest. But it "
+            "didn&rsquo;t matter because Ted Hurst straight Mossed Kyle "
+            "Hamilton, coming down with both feet inbounds for the "
+            "touchdown! Bringing the score to 9-7 and keeping the Bucs in "
+            "the game.",
+
+            "Now, this play was impressive, damn impressive. But the most "
+            "impressive play came with 7 seconds left on the clock, when "
+            "Baker accomplished the impossible. For the first time in "
+            "franchise history, Baker threw a game-winning touchdown with "
+            "no time remaining in regulation.",
+
+            "Baker did THAT! Not Tom Brady, greatest of all time. Not Brad "
+            "Johnson, first Super Bowl-winning QB in franchise history. And "
+            "certainly not Jameis Winston, most quotable QB to ever play "
+            "the game. Nope, it was Baker Mayfield!",
+
+            "The play itself is the perfect reflection of Baker&rsquo;s "
+            "career. From the start, there was adversity, but Baker "
+            "perseveres and overcomes, always. The pocket collapsed faster "
+            "than a homecoming queen&rsquo;s self-esteem after getting "
+            "stood up at the dance. Forcing Baker to roll to his left with "
+            "not a lot of options. But have no fear, Baker is here. The man "
+            "pointed, directing his TE Cade Otton to the corner. Baker "
+            "hesitated, dialing in his last-minute calculations for optimal "
+            "trajectory. And Baker fired, this time a true piss missile, so "
+            "precise that only Cade Otton could catch it. And to "
+            "Otton&rsquo;s credit, what a fucking catch!",
+
+            "And just like that, the clock hit zeroes and Baker walked off "
+            "with the game-winning drive and touchdown, once again stealing "
+            "the hearts and minds of all true football fans. Keep in mind "
+            "the Buccaneers faced a 9-point deficit on three separate "
+            "occasions throughout this game, including in the fourth "
+            "quarter.",
+
+            "But when the lights shine brightest and the pressure is "
+            "highest, Baker Mayfield, well, he just shines brighter.",
+
+            "I called this in my Week 13 column, stating, &ldquo;I foresee "
+            "a stronger, high-scoring BAKE this upcoming Sunday against the "
+            "Ravens!&rdquo; And I was fucking spot on!",
+
+            "So, I know ball, and you don&rsquo;t.",
+
+            "Go touch grass, kick rocks, and read a book. Because Baker is "
+            "FUCKING BACK!",
+
+            "Week 14 official verdict&hellip;&hellip;. BAKEEEEEEEE",
+
+            "<em>Ya Boi, Nathanael Kjormoe</em>",
+
+            "<em>Ed. Note: What is going on with Bucky Irving? A crash-out "
+            "of all crash-outs for sure! Some Brandon Aiyuk shit "
+            "we&rsquo;re witnessing. And without Bucky, Baker will truly be "
+            "tested. But I know he will rise above. Calling it now: the "
+            "Bucs will make the playoffs despite this Bucky situation.</em>",
+        ],
+    ),
+    dict(
         slug="state-of-the-football-week-14",
         kind="State of the Football",
         title="State of the Football",
