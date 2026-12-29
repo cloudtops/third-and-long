@@ -28,6 +28,504 @@
 
 POSTS = [
     dict(
+        slug="state-of-the-football-week-16",
+        kind="State of the Football",
+        title="State of the Football",
+        sub="Week 16",
+        author="Adam Long",
+        date="Week 16",
+        card_band=730,
+        body=[
+            {"img": [("glenn-week-16.jpg", "Aaron Glenn addressing the Jets in the locker room after beating New England", "50% 38%")]},
+
+            "Season&rsquo;s greetings everyone! Apologies for last "
+            "week&rsquo;s hiatus, we have been busy with family and friends "
+            "here at 3rd &amp; Long. Let&rsquo;s jump into a very exciting "
+            "week of action as we draw ever nearer to the postseason.",
+
+            "Week 16 kicked off on Christmas Eve, a grudge match between "
+            "the Texans and Eagles. Houston ended up getting the win late "
+            "in the fourth quarter on a CJ Stroud pass to Texan newcomer WR "
+            "Marvin Harrison Jr. MHJ has been a welcome addition to the "
+            "receiving corps in Houston, joining WR Nico Collins and WR "
+            "Tank Dell as Stroud&rsquo;s primary targets. All that being "
+            "said, this game had zero real implications as both teams were "
+            "eliminated from contention before opening kickoff.",
+
+            "Christmas Day saw three fantastic matchups, starting off with "
+            "the Chicago Bears beating their hated rival Green Bay Packers "
+            "at home at Soldier Field. Bears QB Caleb Williams did enough "
+            "to command his team to victory, leaning on a powerful run game "
+            "and taking advantage of opportunities against Green "
+            "Bay&rsquo;s beleaguered defense. Packers&rsquo; QB Jordan Love "
+            "was admirable, throwing touchdown passes to WRs Matthew Golden "
+            "and Sabion Williams, but ultimately was not able to do enough "
+            "to propel the Green and Gold&rsquo;s offense to victory. "
+            "Chicago improves to 12-3, one game back of the #1 seed in the "
+            "NFC, and the Packers playoff chances have cratered at 8-7.",
+
+            "Next up was a potential AFC Championship preview between two "
+            "of the hottest teams in football, the Buffalo Bills and the "
+            "Denver Broncos. Despite their seeming inability to lose "
+            "one-score games (Denver had won 18 straight games of such a "
+            "margin, the longest streak in league history), the Bills "
+            "emerged victorious by a score of 24-20. Buffalo QB Josh Allen "
+            "has stormed back into MVP talks after a shaky middle of his "
+            "campaign, and has this team trending in the right direction. "
+            "With this win, Buffalo establishes themselves as the best team "
+            "in the conference and has a better chance to win the Super "
+            "Bowl this year than at any other point in the Allen Era.",
+
+            "Finally, Christmas concluded with another marquee matchup "
+            "between NFC West rivals Seahawks and Rams. Essentially a "
+            "win-and-in game, Seattle throttled the kneecapped Ram offense "
+            "by way of their league-leading defense, and got enough "
+            "mistake-free football from their QB Sam Darnold to emerge "
+            "victorious. Seattle improves to 10-5 and once again looks like "
+            "the team we saw dominate opponents en route to winning the "
+            "championship in 2025. WR Jaxon Smith-Njigba needs 266 more "
+            "yards to get to 2000 receiving yards on the year, an "
+            "unfathomable mark that would likely earn JSN his "
+            "second-straight Offensive Player of the Year trophy. For the "
+            "Rams, the season will end prematurely, especially considering "
+            "the lofty aspirations that they had in August. This has quite "
+            "simply been one of the most disappointing campaigns by any NFL "
+            "team all season.",
+
+            "The Bengals met with the Colts on Saturday, a game that "
+            "finally saw a return to form for their offense who put up 41 "
+            "points against a Colts team that has solidified their status "
+            "as a league bottom-dweller after looking frisky for a minute "
+            "there. The Bengals defense had QB Anthony Richardson Sr. in "
+            "hell, who threw four interceptions and gave his team no chance "
+            "to beat a superior opponent. As disappointing as it is for "
+            "Colts fans after his up and down career looked to be turning a "
+            "corner as of late, Richardson is not the answer in Indy. "
+            "Cincinnati gets a much-needed win that should in all "
+            "likelihood punch their first ticket to the postseason since "
+            "2022.",
+
+            "Saturday night pitted the Commanders against the Vikings, "
+            "which ended much closer than many of us expected. As a "
+            "Commanders fan, our loss against the hapless Falcons last week "
+            "put the nail in the coffin for our postseason aspirations, at "
+            "least in my head. However, these Commanders may be the most "
+            "confusing team of all time. Washington got a close win against "
+            "Minnesota in Week 16, and have beaten the following teams this "
+            "season: Seahawks (playoff team), Bengals (playoff team), "
+            "Vikings (playoff team), and Giants (likely playoff team). "
+            "Consider their losses: Falcons (four wins), Titans (three "
+            "wins), Eagles (four wins), and Colts (four wins). Just a "
+            "baffling season for Washington, who now actually have a "
+            "fighting chance to reach the postseason if they can knock off "
+            "the Jaguars next week.",
+
+            "An AFC North clash followed, a chilly battle between the "
+            "Browns and Ravens. Baltimore QB Jacoby Brissett earned his "
+            "first win as a Raven as he led his team to an overtime "
+            "victory, knocking off the Browns and putting Cleveland&rsquo;s "
+            "playoff hopes in jeopardy. The Ravens were able to get their "
+            "first win in seven attempts by way of their power run game, and "
+            "despite being the Ravens, were able to successfully protect a "
+            "double-digit fourth quarter lead. The Browns need to win out "
+            "against the Colts and Bengals to have a shot at any February "
+            "festivities.",
+
+            "Down in Atlanta, the Falcons plummeted back to earth following "
+            "their stunning victory over the Washington Commanders. They "
+            "were beaten resoundingly by a frisky Tampa Bay team, who got a "
+            "feel-good victory of 26-9. QB Baker Mayfield was extremely "
+            "impressive early, completing his first 13 straight passing "
+            "attempts, and the Bucs rode Mayfield&rsquo;s efficient "
+            "performance as well as a strong start from RB Sean Tucker to "
+            "victory. I&rsquo;m confounded by the Falcons decision to start "
+            "QB Daniel Jones in this game after the performance of Andy "
+            "Dalton last week. Obviously, both of these teams have been "
+            "eliminated from playoff contention, but this is still the NFL, "
+            "where players put their bodies on the line to fight for wins "
+            "each and every week. Nobody is realistically trying to lose "
+            "games (Dolphins notwithstanding), which makes the decision to "
+            "switch to Jones so befuddling. Daniel Jones was abhorrent on "
+            "Sunday, and the Falcons will enter the murky 2027 offseason "
+            "waters in hell.",
+
+            "Moving right along to Saints/Cardinals. You excited for this "
+            "one? Me neither. The Saints did show signs of life in this "
+            "game, beating the absolute piss out of Arizona by a score of "
+            "41-16. Backup QB Spencer Rattler was surprisingly explosive, "
+            "throwing for nearly 300 yards and three scores without an "
+            "interception. Cardinals QB Carson Beck played as "
+            "Rattler&rsquo;s inversion, throwing three picks and completing "
+            "less than half of his passing attempts. These Cardinals look "
+            "like they have less fight in them than any team in football "
+            "right now, and must once again go back to the drawing board as "
+            "it relates to the quarterback position. Welcome to Glendale, "
+            "Darian Mensah!",
+
+            "The Panthers and Steelers met in Pittsburgh, a game that was a "
+            "lot more lopsided than the scoreboard may have indicated. "
+            "Carolina won 16-6, but held Pittsburgh scoreless until the "
+            "fourth quarter. The Panthers were propelled to victory by "
+            "their All Pro RB Chuba Hubbard, who amassed yet another 100+ "
+            "yard game, and WR Tet McMillan, who eclipsed the century mark "
+            "as well. The bigger story for Carolina was their suffocating "
+            "defense, who capitalized on the opportunity to play against a "
+            "young quarterback making his first career start. Steelers QB "
+            "Will (or Phil, depending on who you ask) Howard threw four "
+            "interceptions and completed 38% of his passes. Not ideal. "
+            "Pittsburgh finds themselves in real danger of missing out on "
+            "the postseason after a stellar start to the year. Maybe "
+            "Rodgers was right?",
+
+            "In what was the funniest result of the week, the New York Jets "
+            "defeated the New England Patriots 34-0. Yep, no typos in that "
+            "sentence. After an injury to QB Geno Smith, Jets backup QB "
+            "Cade Klubnik entered the game and dropped his nuts on the "
+            "table for the ensuing three quarters. This was a &ldquo;burn "
+            "the tape&rdquo; day for New England in every aspect of the "
+            "phrase. NYJ HC Aaron Glenn thoroughly outcoached his "
+            "counterpart Mike Vrabel in every phase of the game, and the "
+            "Patriots had zero answers for a Jets team that actually looks "
+            "kind of good lately? Glenn should remain coach of the Jets for "
+            "the next decade purely based on his decision in this game to "
+            "run a fake punt on 4th and 1 up 31 points on a division rival.",
+
+            "The Chargers and Dolphins met in South Florida on Sunday, a "
+            "matchup between two AFC powerhouses with real stakes on the "
+            "table. The Chargers won the game but lost the war, improving "
+            "to three wins while the Dolphins held onto their one. This "
+            "result all but cemented Miami&rsquo;s position at the top of "
+            "the draft order for next year, where they will have the "
+            "opportunity to select Jeremiah Smith, but will likely select a "
+            "quarterback instead. With the Chargers winning, their draft "
+            "spot falls from second to third, which will result in them "
+            "missing out on Smith who has essentially already been selected "
+            "at the second spot. Congratulations to the Tennessee Titans "
+            "for winning this game.",
+
+            "Speaking of the Titans, they put up a fight against the "
+            "Raiders but fell short, which is exactly what you want if you "
+            "are a fan in Nashville. Not to rehash the above paragraph, but "
+            "this loss should ensure that Mr. Smith Goes to Nashville in "
+            "the offseason, which should catapult Cam Ward to superstardom. "
+            "For Vegas, another solid showing from their first overall "
+            "pick, QB Fernando Mendoza. He is just a fun player to watch "
+            "and makes this Raiders team very easy to root for. Hopefully "
+            "Vegas&rsquo; front office can put together some pieces on "
+            "defense in the offseason to help turn the Raiders into "
+            "contenders in the future.",
+
+            "The most surprising result of the week in my opinion was the "
+            "Chiefs&rsquo; double-digit win over the San Francisco 49ers. "
+            "I&rsquo;ve spent the majority of the last month or so giving "
+            "the 49ers a ton of credit for being the best team in football, "
+            "and lambasting the Chiefs&rsquo; lack of any sort of ability "
+            "to produce offensively. I don&rsquo;t really think this game "
+            "means much in the grand scheme, as the 49ers are still "
+            "probably the best team in football and the Chiefs will always "
+            "be the Chiefs when they have #15 on the field. That being "
+            "said, I will sentence San Francisco to the #2 spot in my power "
+            "rankings based on this performance. If the 49ers win every "
+            "game in the NFC playoffs by 50 points to get to the Super Bowl "
+            "and have to face Kansas City, I will pick the Chiefs without "
+            "hesitation. Mahomes owns Kyle Shanahan, there is simply no way "
+            "around it.",
+
+            "Sunday night pitted the Cowboys against the Jaguars, this game "
+            "played out almost exactly as I expected. Dallas&rsquo; offense "
+            "played well enough to earn them a win, but they were hamstrung "
+            "by their hilariously bad defense and atrocious coaching staff. "
+            "Nothing else to say about the Cowboys that I haven&rsquo;t "
+            "already said, I&rsquo;ve used all the negative adjectives I "
+            "know so far this season. For Jacksonville, 11 wins is 11 wins, "
+            "even if it hasn&rsquo;t been pretty lately. This is still a "
+            "very good team, and will have a real shot to make it to the "
+            "Super Bowl if they can get past Buffalo in an otherwise weak "
+            "AFC.",
+
+            "Finally, the last game of our very busy week was a matchup "
+            "between two NFC playoff teams, the Lions and Giants. Detroit "
+            "jumped out to a 14-0 lead before halftime, on scoring plays "
+            "from RB Jahmyr Gibbs and RB Jahmyr Gibbs. Surprise! Gibbs now "
+            "has 23 total touchdowns on the year and is the main reason "
+            "that Detroit finds themselves with a 12-3 record and a very "
+            "good chance to make it deep into the playoffs. The Giants "
+            "stumbling here against a great opponent shouldn&rsquo;t really "
+            "cost them, as they have essentially already punched their "
+            "playoff ticket. They need a multitude of things to go wrong in "
+            "weeks 17 and 18 for them to miss out on the knockout "
+            "rounds&hellip; I for one have my fingers crossed.",
+
+            "Thanks for tuning in for another edition of State of the "
+            "Football, folks. See you next week!",
+        ],
+    ),
+    dict(
+        slug="rookie-radar-cade-klubnik",
+        kind="Rookie Radar",
+        title="Cade Klubnik, QB, New York Jets",
+        author="Noah Labao",
+        date="Week 16",
+        team="jets",
+        body=[
+            {"img": [("klubnik-week-16.jpg", "Cade Klubnik rolling out to throw against the Patriots at MetLife Stadium", "40% 30%")]},
+
+            "Geno Smith left in the first quarter with a knee injury. That "
+            "put a fourth-round rookie in his third NFL appearance in "
+            "charge of the offense against a division rival. For a moment, "
+            "it looked like it might be a long afternoon at MetLife "
+            "Stadium.",
+
+            "It wasn&rsquo;t. Cade Klubnik completed 18 of 27 passes for "
+            "260 yards and two touchdowns, both to Garrett Wilson. He "
+            "didn&rsquo;t throw an interception, and he finished with a "
+            "122.5 passer rating. The Jets led 17-0 at halftime, their "
+            "biggest halftime lead over New England since 1999, and won "
+            "34-0. New York outgained the Patriots 450 to 97, the biggest "
+            "yardage gap by any team in a game this season.",
+
+            "## College Bio: Clemson Tigers (2022 to 2025)",
+
+            "Clemson signed Klubnik as a five-star recruit and he arrived "
+            "young, still 17 according to the Jets&rsquo; front office. As "
+            "a freshman backup he was named MVP of the 2022 ACC "
+            "Championship Game, then took over as the full-time starter. He "
+            "led the Tigers to the College Football Playoff in 2024 and "
+            "finished his career 26-14 as a starter, the fifth Clemson "
+            "quarterback to start 40 games. His final season didn&rsquo;t "
+            "help his draft stock: 2,943 yards, 16 touchdowns and six "
+            "interceptions as Clemson started 3-5 before winning its last "
+            "four games. The Jets were still interested enough to trade up "
+            "for him at No. 110.",
+
+            "## High School Recruiting Profile: Westlake HS (Austin, TX)",
+
+            "Westlake has a long quarterback history. Drew Brees went "
+            "there. So did Nick Foles. Klubnik broke both of their school "
+            "records, with 7,426 passing yards and 86 touchdown passes, and "
+            "he led Westlake to three straight state championships from "
+            "2019 to 2021. The Jets have pointed out that he went 30-0 as a "
+            "starter in high school.",
+
+            "He&rsquo;s listed at 6-foot-2 and 207 pounds.",
+
+            "## Scheme Fit: Why He Works in New York",
+
+            "The Jets don&rsquo;t need Klubnik to be a savior. They need a "
+            "quarterback who can keep the offense on schedule while the "
+            "defense, led by fellow rookie David Bailey, controls the game. "
+            "That&rsquo;s what happened against New England. He made quick "
+            "decisions, stayed away from bad throws, and kept getting the "
+            "ball to Wilson, who had seven catches for 126 yards. With "
+            "Smith&rsquo;s status unclear and the Jets having won four of "
+            "five, the rookie may get more snaps soon.",
+
+            "## Similarity Comp: Nick Foles",
+
+            "Fittingly, the comparison is a Westlake graduate. Nick Foles "
+            "built his career as the backup who was ready when called on, "
+            "most memorably when he took over for an injured starter and "
+            "led Philadelphia to a Super Bowl title. Klubnik&rsquo;s first "
+            "meaningful action came the same way: an injury, a short warmup "
+            "and a calm performance. He&rsquo;s a long way from a Super "
+            "Bowl, but on Sunday he was the quarterback the Jets needed.",
+
+            "## On The Radar",
+
+            "Who else stood out among the rookies in Week 16:",
+
+            ["Caleb Douglas, WR, Miami Dolphins &mdash; Week 16: 8 catches "
+            "for 180 yards, including a 71-yard catch-and-run, in a 22-20 "
+            "loss to the Chargers. That set Miami&rsquo;s single-game "
+            "record for a rookie receiver. He was our Week 1 watchlist "
+            "pick.",
+             "David Bailey, EDGE, New York Jets &mdash; Week 16: played "
+            "through a hamstring injury while chasing Jevon Kearse&rsquo;s "
+            "rookie sack record of 14.5. He entered the game with 13, "
+            "needing two to break it, and came up short.",
+             "Gabe Jacas, LB, New England Patriots &mdash; Week 16: started "
+            "the week with 5.5 sacks, 14 quarterback hits and an "
+            "interception. He&rsquo;s the only rookie with at least five "
+            "sacks and an interception, but he was on the losing end of the "
+            "shutout."],
+        ],
+    ),
+    dict(
+        slug="rookie-radar-fernando-mendoza",
+        kind="Rookie Radar",
+        title="Fernando Mendoza, QB, Las Vegas Raiders",
+        author="Noah Labao",
+        date="Week 15",
+        team="raiders",
+        body=[
+            {"img": [("mendoza-week-15.jpg", "Fernando Mendoza hurdling a diving Broncos defender in Las Vegas", "48% 30%")]},
+
+            "What went right: 17 of 24 passing for 224 yards and two "
+            "touchdowns. Four carries for 70 yards, including a 56-yard "
+            "touchdown run, the third-longest rushing touchdown by a rookie "
+            "quarterback in NFL history. In all, 294 yards and three "
+            "touchdowns, and a fourth-quarter lead over Denver.",
+
+            "What went wrong: one interception, and a 30-24 lead that "
+            "didn&rsquo;t hold. The Broncos won 31-30.",
+
+            "That split is what Fernando Mendoza&rsquo;s rookie year has "
+            "looked like. The No. 1 overall pick took a beating early in "
+            "the season and won his first game only in Week 12. In this "
+            "rematch with Denver, though, he looked like the player the "
+            "Raiders thought they were drafting. He was efficient as a "
+            "passer, dangerous as a runner and calm enough to put his team "
+            "ahead late. He was nominated for Pepsi Rookie of the Week. The "
+            "award went to Sonny Styles for the second week in a row.",
+
+            "## College Bio: California (2022 to 2024), Indiana (2025)",
+
+            "Mendoza&rsquo;s college career is an example of how much a "
+            "transfer can change things. He redshirted at Cal in 2022, "
+            "played the next two seasons in Berkeley, and then transferred "
+            "to Indiana. In Bloomington he became the best player in the "
+            "country. He threw for 3,535 yards and 41 touchdowns in 2025, "
+            "won Indiana&rsquo;s first Heisman Trophy, and led a 16-0 team "
+            "to the national championship with a win over Miami in his "
+            "hometown. Las Vegas took him first overall.",
+
+            "## High School Recruiting Profile: Christopher Columbus HS "
+            "(Miami, FL)",
+
+            "Big schools didn&rsquo;t see a future Heisman winner. His "
+            "original college commitment was to Yale, and only later did he "
+            "sign with Cal. As a senior at Christopher Columbus he led the "
+            "Explorers to an 11-3 record and the Class 8A state semifinals, "
+            "and he finished his high school career with 2,222 passing "
+            "yards and 29 touchdowns. That&rsquo;s solid production, not "
+            "the kind that gets a quarterback mentioned as a future No. 1 "
+            "pick.",
+
+            "## Scheme Fit: Why He Works in Las Vegas",
+
+            "The Raiders&rsquo; offense has had to protect a rookie "
+            "quarterback who has been sacked far too often, including six "
+            "times in his first win. The answer has been to keep him on "
+            "schedule with quick, efficient throws, and Denver showed what "
+            "happens when he adds his legs to that. The 56-yard run turned "
+            "a broken play into points, and his completion rate stayed "
+            "above 70 percent. A young secondary is helping too. Fellow "
+            "rookies Jermod McCoy, Hezekiah Masses and Treydan Stukes have "
+            "combined for eight interceptions, and McCoy had two of them "
+            "against Denver.",
+
+            "## Similarity Comp: Jameis Winston",
+
+            "Jameis Winston is the last quarterback before Mendoza to "
+            "collect the full set: a Heisman Trophy, a national "
+            "championship and the No. 1 overall pick. He did it at Florida "
+            "State in 2013, becoming the youngest Heisman winner ever, and "
+            "Tampa Bay drafted him first in 2015. His rookie season showed "
+            "both sides of his game. He set several Buccaneers rookie "
+            "records and made the Pro Bowl, and he also took risks that "
+            "sometimes cost him. Mendoza&rsquo;s season against Denver had "
+            "the same mix: a 56-yard touchdown run, a fourth-quarter lead "
+            "and one interception in a one-point loss. If he can keep the "
+            "big plays and cut down on the costly ones, he&rsquo;ll have a "
+            "better shot at a long run as a starter than Winston got.",
+
+            "## On The Radar",
+
+            "The other rookies who stood out in Week 15:",
+
+            ["Sonny Styles, LB, Washington Commanders &mdash; Week 15: our "
+            "Week 14 headliner won Rookie of the Week again with 20 "
+            "tackles, two tackles for loss, and a fumble return of 57 yards "
+            "for a touchdown in a 22-21 loss to Atlanta.",
+             "Zachariah Branch, WR, Atlanta Falcons &mdash; Week 15: 3 "
+            "catches for 81 yards and his first career touchdown in the "
+            "same game, with Drake London out of the lineup.",
+             "Arvell Reese, LB, New York Giants &mdash; Week 15: our Week 9 "
+            "headliner earned another Rookie of the Week nomination."],
+        ],
+    ),
+    dict(
+        slug="rookie-radar-sonny-styles",
+        kind="Rookie Radar",
+        title="Sonny Styles, LB, Washington Commanders",
+        author="Noah Labao",
+        date="Week 14",
+        team="commanders",
+        body=[
+            {"img": [("styles-week-14.jpg", "Sonny Styles running back an interception in a Washington home jersey", "62% 35%")]},
+
+            "Sonny Styles grew up with an NFL linebacker at the dinner "
+            "table. His father, Lorenzo Styles, played the position in the "
+            "league, and in Week 14 the son gave Washington the kind of "
+            "game his dad would have recognized. Eight tackles, a tackle "
+            "for loss, two passes defensed and an interception he returned "
+            "33 yards, the most interception return yardage by any player "
+            "that week. The Commanders needed every bit of it to beat "
+            "Houston 22-19 in overtime. The league named him NFC Defensive "
+            "Player of the Week, and fans followed by voting him Pepsi "
+            "Rookie of the Week.",
+
+            "## College Bio: Ohio State Buckeyes (2022 to 2025)",
+
+            "Styles came to Columbus as a safety and left as one of the "
+            "best linebackers in the country. The move made sense once you "
+            "saw him: a 6-foot-4 defensive back who kept getting bigger "
+            "without losing his speed. He was part of the 2024 national "
+            "championship team and finished his final season with 85 "
+            "tackles. Scouts came away most impressed by how rarely he "
+            "whiffed, just two missed tackles in 2025 by one count. "
+            "Washington made him the No. 7 overall pick.",
+
+            "## High School Recruiting Profile: Pickerington Central HS "
+            "(Pickerington, OH)",
+
+            "There was nothing under-the-radar about this one. When he "
+            "committed to Ohio State, ESPN had him as the No. 9 prospect in "
+            "the country, the top safety in his class and the No. 1 recruit "
+            "in Ohio. He finished his prep career at Pickerington Central "
+            "with 88 tackles and six interceptions. His older brother, "
+            "Lorenzo Styles Jr., also played defensive back.",
+
+            "## Scheme Fit: Why He Works in Washington",
+
+            "A safety&rsquo;s instincts in a linebacker&rsquo;s body is "
+            "exactly what a modern defense wants in the middle of the "
+            "field, and Washington has leaned on it from Week 1. Through 13 "
+            "games he had already piled up 110 tackles, six tackles for "
+            "loss, two interceptions and eight passes defensed. Those "
+            "numbers cover every job a linebacker has: stopping the run, "
+            "getting into the backfield and covering tight ends and running "
+            "backs. Washington&rsquo;s playoff hopes are slim, but its "
+            "defense has a centerpiece for the next decade.",
+
+            "## Similarity Comp: Fred Warner",
+
+            "San Francisco&rsquo;s Fred Warner changed how teams think "
+            "about the position. He played a hybrid safety-linebacker role "
+            "in college and turned that range into a career as the "
+            "league&rsquo;s model coverage linebacker. Styles took a "
+            "similar path, starting at safety and growing into the second "
+            "level, and he plays with the same comfort in space. Warner "
+            "made the role look effortless. Styles is already making it "
+            "look normal.",
+
+            "## On The Radar",
+
+            "Three other rookies who stood out in Week 14:",
+
+            ["Ted Hurst III, WR, Tampa Bay Buccaneers &mdash; Week 14: "
+            "career highs across the board with 6 catches for 75 yards and "
+            "two touchdowns in a 33-32 win at Baltimore.",
+             "Kaelon Black, RB, San Francisco 49ers &mdash; Week 14: 6 "
+            "carries for 54 yards and a touchdown in a 27-12 win over the "
+            "Rams. He was our Week 1 watchlist pick and is still producing "
+            "in a reserve role.",
+             "Carnell Tate, WR, Tennessee Titans &mdash; Week 14: another "
+            "Pepsi Rookie of the Week nomination for our Week 4 "
+            "headliner."],
+        ],
+    ),
+    dict(
         slug="bake-or-shake-week-14",
         kind="Bake or Shake",
         title="Bake or Shake",
