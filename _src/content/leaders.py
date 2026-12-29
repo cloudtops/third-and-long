@@ -29,47 +29,47 @@
 # "1,204" and "12 (T-1st)" all work as values. List as many or as few per
 # category as you like. A misspelled team stops the build and names it.
 
-WEEK = "After Week 14"
+WEEK = "After Week 16"
 
 LEADERS = """
 
 Passing Yards
-1. Joe Burrow (CIN), 3,759
-2. Jordan Love (GB), 3,662
-3. Kirk Cousins (MIN), 3,616
+1. Jordan Love (GB), 4,147
+2. Joe Burrow (CIN), 4,133
+3. Kirk Cousins (MIN), 4,109
 
 Passing TDs
-1. Joe Burrow (CIN), 30
-2. Brock Purdy (SF), 29
-3. Dak Prescott (DAL), 28
+1. Joe Burrow (CIN), 36
+2. Brock Purdy (SF), 32
+T-3. Bryce Young (CAR), Dak Prescott (DAL), Jordan Love (GB), 31
 
 Rushing Yards
-1. Jahmyr Gibbs (DET), 1,337
-2. James Cook (BUF), 1,326
-3. Chuba Hubbard (CAR), 1,254
+1. Jahmyr Gibbs (DET), 1,564
+2. James Cook (BUF), 1,497
+3. Chuba Hubbard (CAR), 1,478
 
 Rushing TDs
-1. Jahmyr Gibbs (DET), 17
-2. Chuba Hubbard (CAR), 15
-3. James Cook (BUF), 13
+1. Jahmyr Gibbs (DET), 20
+2. Chuba Hubbard (CAR), 18
+3. D&rsquo;Andre Swift (CHI), 14
 
 Receiving Yards
-1. Jaxon Smith-Njigba (SEA), 1,548
-2. CeeDee Lamb (DAL), 1,341
-3. Ja&rsquo;Marr Chase (CIN), 1,176
+1. Jaxon Smith-Njigba (SEA), 1,734
+2. CeeDee Lamb (DAL), 1,434
+3. Chris Olave (NO), 1,333
 
 Receiving TDs
-1. Jaxon Smith-Njigba (SEA), 14
-T-2. CeeDee Lamb (DAL), George Kittle (SF), Christian Watson (GB), 10
-T-5. Isaiah Likely (NYG), Amon-Ra St. Brown (DET), 9
+1. Jaxon Smith-Njigba (SEA), 16
+T-2. George Kittle (SF), Christian Watson (GB), 11
+4. CeeDee Lamb (DAL), 10
 
 Team DVOA
-1. San Francisco 49ers, 38.8%
-2. Buffalo Bills, 25.2%
-3. Seattle Seahawks, 22.4%
+1. San Francisco 49ers, 32.6%
+2. Seattle Seahawks, 25.2%
+3. Buffalo Bills, 21.3%
 
 Sacks
-1. Boye Mafe (CIN), 13.5
-2. David Bailey (NYJ), 12.5
-3. Greg Rousseau (BUF), 12.0
+T-1. Boye Mafe (CIN), TJ Watt (PIT), 13.5
+3. David Bailey (NYJ), 13.0
+4. Will Anderson Jr. (HOU), 12.5
 """

@@ -20,49 +20,35 @@
 # into the pick record.
 
 TITLE = "Staff Primetime Predictions"
-WEEK = "Week 14"
+WEEK = "Week 16"
 
 GAMES = [
     dict(
         slot="Thursday Night Football",
-        game="Vikings 9-3 at Patriots 7-5",
-        result="Vikings 10-9",
+        game="Texans 5-9 at Eagles 4-10",
+        result="Texans 17-13",
         picks="""
-        Chase Mooney, Vikings, 27-23
-        Noah Irving, Patriots, 23-20
-        Daniel Brents, Vikings, 17-14
-        Noah Labao, Vikings, 16-13
-        Henry Houghton, Vikings, 23-16
-        Nate Kjormoe, Vikings, 23-20
-        Adam Long, Vikings, 23-10
+        Chase Mooney, Texans, 20-17
+        Noah Irving, Texans, 20-13
+        Daniel Brents, Texans, 17-10
+        Noah Labao, Texans, 23-13
+        Henry Houghton, Texans, 23-16
+        Nate Kjormoe, Eagles, 23-14
+        Adam Long, Texans, 27-17
         """,
     ),
     dict(
-        slot="Sunday Night Football",
-        game="Bills 10-2 at Packers 7-5",
-        result="Bills 40-37",
+        slot="Christmas Night Football",
+        game="Rams 8-6 at Seahawks 9-5",
+        result="Seahawks 20-13",
         picks="""
-        Chase Mooney, Bills, 26-24
-        Noah Irving, Bills, 30-20
-        Daniel Brents, Bills, 33-30
-        Noah Labao, Bills, 33-24
-        Henry Houghton, Bills, 30-23
-        Nate Kjormoe, Bills, 27-20
-        Adam Long, Bills, 35-33
-        """,
-    ),
-    dict(
-        slot="Monday Night Football",
-        game="Steelers 8-4 at Jaguars 8-4",
-        result="Jaguars 27-9",
-        picks="""
-        Chase Mooney, Jaguars, 28-16
-        Noah Irving, Jaguars, 27-13
-        Daniel Brents, Jaguars, 24-17
-        Noah Labao, Jaguars, 21-16
-        Henry Houghton, Jaguars, 24-20
-        Nate Kjormoe, Steelers, 23-17
-        Adam Long, Steelers, 26-20
+        Chase Mooney, Seahawks, 17-14
+        Noah Irving, Seahawks, 23-17
+        Daniel Brents, Seahawks, 30-24
+        Noah Labao, Seahawks, 27-20
+        Henry Houghton, Rams, 25-19
+        Nate Kjormoe, Seahawks, 28-13
+        Adam Long, Seahawks, 29-20
         """,
     ),
 ]

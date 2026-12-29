@@ -1096,5 +1096,177 @@
     "26-20"
    ]
   ]
+ },
+ {
+  "week": "Week 15",
+  "slot": "Sunday Night Football",
+  "game": "Lions 10-3 at Vikings 10-3",
+  "result": "Lions 27-24",
+  "picks": [
+   [
+    "Chase Mooney",
+    "vikings",
+    "27-20"
+   ],
+   [
+    "Noah Irving",
+    "vikings",
+    "23-20"
+   ],
+   [
+    "Daniel Brents",
+    "lions",
+    "21-17"
+   ],
+   [
+    "Noah Labao",
+    "lions",
+    "24-21"
+   ],
+   [
+    "Henry Houghton",
+    "vikings",
+    "27-24"
+   ],
+   [
+    "Nate Kjormoe",
+    "lions",
+    "27-21"
+   ],
+   [
+    "Adam Long",
+    "vikings",
+    "29-26"
+   ]
+  ]
+ },
+ {
+  "week": "Week 15",
+  "slot": "Monday Night Football",
+  "game": "Patriots 7-6 at Chiefs 9-4",
+  "result": "Patriots 23-20",
+  "picks": [
+   [
+    "Chase Mooney",
+    "chiefs",
+    "31-14"
+   ],
+   [
+    "Noah Irving",
+    "chiefs",
+    "31-16"
+   ],
+   [
+    "Daniel Brents",
+    "chiefs",
+    "24-17"
+   ],
+   [
+    "Noah Labao",
+    "chiefs",
+    "28-14"
+   ],
+   [
+    "Henry Houghton",
+    "chiefs",
+    "27-16"
+   ],
+   [
+    "Nate Kjormoe",
+    "chiefs",
+    "24-13"
+   ],
+   [
+    "Adam Long",
+    "chiefs",
+    "27-13"
+   ]
+  ]
+ },
+ {
+  "week": "Week 16",
+  "slot": "Thursday Night Football",
+  "game": "Texans 5-9 at Eagles 4-10",
+  "result": "Texans 17-13",
+  "picks": [
+   [
+    "Chase Mooney",
+    "texans",
+    "20-17"
+   ],
+   [
+    "Noah Irving",
+    "texans",
+    "20-13"
+   ],
+   [
+    "Daniel Brents",
+    "texans",
+    "17-10"
+   ],
+   [
+    "Noah Labao",
+    "texans",
+    "23-13"
+   ],
+   [
+    "Henry Houghton",
+    "texans",
+    "23-16"
+   ],
+   [
+    "Nate Kjormoe",
+    "eagles",
+    "23-14"
+   ],
+   [
+    "Adam Long",
+    "texans",
+    "27-17"
+   ]
+  ]
+ },
+ {
+  "week": "Week 16",
+  "slot": "Christmas Night Football",
+  "game": "Rams 8-6 at Seahawks 9-5",
+  "result": "Seahawks 20-13",
+  "picks": [
+   [
+    "Chase Mooney",
+    "seahawks",
+    "17-14"
+   ],
+   [
+    "Noah Irving",
+    "seahawks",
+    "23-17"
+   ],
+   [
+    "Daniel Brents",
+    "seahawks",
+    "30-24"
+   ],
+   [
+    "Noah Labao",
+    "seahawks",
+    "27-20"
+   ],
+   [
+    "Henry Houghton",
+    "rams",
+    "25-19"
+   ],
+   [
+    "Nate Kjormoe",
+    "seahawks",
+    "28-13"
+   ],
+   [
+    "Adam Long",
+    "seahawks",
+    "29-20"
+   ]
+  ]
  }
 ]

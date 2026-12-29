@@ -5,6 +5,10 @@
   <url><loc>https://third-and-long.vercel.app/2025-midseason</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/2025-preseason</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/2024-midseason</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://third-and-long.vercel.app/posts/state-of-the-football-week-16</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://third-and-long.vercel.app/posts/rookie-radar-cade-klubnik</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://third-and-long.vercel.app/posts/rookie-radar-fernando-mendoza</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://third-and-long.vercel.app/posts/rookie-radar-sonny-styles</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/posts/bake-or-shake-week-14</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/posts/state-of-the-football-week-14</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/posts/bake-or-shake-week-13</loc><changefreq>monthly</changefreq></url>
@@ -59,12 +63,12 @@
   <url><loc>https://third-and-long.vercel.app/posts/nirv-wsu-cougar-football</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/posts/week-1-bills-texans</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/posts/week-1-texas-ohio-state</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://third-and-long.vercel.app/series/bake-or-shake</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/series/state-of-the-football</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://third-and-long.vercel.app/series/rookie-radar</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://third-and-long.vercel.app/series/bake-or-shake</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/series/game-of-the-week</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/series/on-the-hill</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/series/column</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://third-and-long.vercel.app/series/rookie-radar</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/series/thursday-night-recap</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/series/guest-column</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/series/the-nirv-column</loc><changefreq>monthly</changefreq></url>
@@ -82,6 +86,8 @@
   <url><loc>https://third-and-long.vercel.app/rankings/week-12</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/rankings/week-13</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/rankings/week-14</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://third-and-long.vercel.app/rankings/week-15</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://third-and-long.vercel.app/rankings/week-16</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/teams</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/teams/49ers</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://third-and-long.vercel.app/teams/bears</loc><changefreq>monthly</changefreq></url>
